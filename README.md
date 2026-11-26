@@ -1,0 +1,11 @@
+# Gas-Pressure-Constrained Distribution System Restoration With Gas-Side Cold Load Pickup
+
+Supplementary material for the manuscript of the same title, submitted to *IEEE Transactions on Power Systems*.
+
+H. Wang, Z. Wu, W. Gu, and S. Yao
+
+## Contents
+
+- [supplement.pdf](supplement.pdf): nomenclature; furnace-population details of the gas-side cold load pickup kernel (Appendix A); electric calibration (Appendix B); pipe pressure-drop relation and chord tabulation (Appendix C); benchmark, interface, rolling-variant, and diagnostic details (Appendix D); supplementary results, including solver status, minute-level replay, and the excluded looped case (Appendix E).
+
+Equation numbers without a letter refer to the manuscript.
