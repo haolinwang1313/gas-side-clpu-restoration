@@ -6,6 +6,6 @@ H. Wang, Z. Wu, W. Gu, and S. Yao
 
 ## Contents
 
-- [supplement.pdf](supplement.pdf): nomenclature; furnace-population details of the gas-side cold load pickup kernel (Appendix A); electric calibration (Appendix B); pipe pressure-drop relation and chord tabulation (Appendix C); benchmark, interface, rolling-variant, and diagnostic details (Appendix D); supplementary results, including solver status, minute-level replay, and the excluded looped case (Appendix E).
+- [supplement.pdf](supplement.pdf): nomenclature; furnace-population details of the gas-side cold load pickup kernel (Appendix A); electric calibration (Appendix B); pipe pressure-drop relation and chord tabulation (Appendix C); benchmark, interface, rolling-variant, and diagnostic details (Appendix D); supplementary results, including solver status with a cross-check against HiGHS, and minute-level replay (Appendix E).
 
 Equation numbers without a letter refer to the manuscript.
