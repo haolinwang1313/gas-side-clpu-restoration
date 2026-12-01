@@ -2,7 +2,7 @@
 
 Supplementary material for the manuscript of the same title, submitted to *IEEE Transactions on Power Systems*.
 
-H. Wang, Z. Wu, S. Yao, and W. Gu
+H. Wang, Z. Wu, S. Yao, W. Gu, and Y. Liu
 
 ## Contents
 
