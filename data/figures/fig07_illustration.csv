@@ -1,0 +1,1324 @@
+case_id,method,ens_kwh,panel,time_h,zone,node,pressure_kpa,homes
+Case 097,electric-only restoration,0.0,a,0.0,1,49,6.678534319615835,
+Case 097,electric-only restoration,0.0,a,0.0,1,50,6.025306773598298,
+Case 097,electric-only restoration,0.0,a,0.0,1,51,5.35193393329174,
+Case 097,electric-only restoration,0.0,a,0.0,1,52,4.652195295687101,
+Case 097,electric-only restoration,0.0,a,0.0,1,53,3.913692661430686,
+Case 097,electric-only restoration,0.0,a,0.0,1,54,3.0972175871394696,
+Case 097,electric-only restoration,0.0,a,0.0,1,55,5.663440582512378,
+Case 097,electric-only restoration,0.0,a,0.0,1,56,5.010951686521407,
+Case 097,electric-only restoration,0.0,a,0.0,1,57,4.34022977359557,
+Case 097,electric-only restoration,0.0,a,0.0,1,58,3.6466214758298054,
+Case 097,electric-only restoration,0.0,a,0.0,1,59,2.9220279773344227,
+Case 097,electric-only restoration,0.0,a,0.0,1,60,2.1489175438534955,
+Case 097,electric-only restoration,0.0,a,0.0,1,61,4.843667351788321,
+Case 097,electric-only restoration,0.0,a,0.0,1,62,4.186097075381509,
+Case 097,electric-only restoration,0.0,a,0.0,1,63,3.5100856031404186,
+Case 097,electric-only restoration,0.0,a,0.0,1,64,2.8109353068957894,
+Case 097,electric-only restoration,0.0,a,0.0,1,65,2.080472513434957,
+Case 097,electric-only restoration,0.0,a,0.0,1,66,1.3010080303880884,
+Case 097,electric-only restoration,0.0,a,0.0,1,67,3.9933186356007297,
+Case 097,electric-only restoration,0.0,a,0.0,1,68,3.3303930801158197,
+Case 097,electric-only restoration,0.0,a,0.0,1,69,2.6488052409405696,
+Case 097,electric-only restoration,0.0,a,0.0,1,70,1.9438105914675152,
+Case 097,electric-only restoration,0.0,a,0.0,1,71,1.2071562022022795,
+Case 097,electric-only restoration,0.0,a,0.0,1,72,0.4209863074387501,
+Case 097,electric-only restoration,0.0,a,0.0,1,73,3.102219088067224,
+Case 097,electric-only restoration,0.0,a,0.0,1,74,2.4335871294531684,
+Case 097,electric-only restoration,0.0,a,0.0,1,75,1.746055380916351,
+Case 097,electric-only restoration,0.0,a,0.0,1,76,1.0348290526164612,
+Case 097,electric-only restoration,0.0,a,0.0,1,77,0.2915703445099016,
+Case 097,electric-only restoration,0.0,a,0.0,1,78,-0.5017547240093646,
+Case 097,electric-only restoration,0.0,a,0.0,1,79,2.149380907946855,
+Case 097,electric-only restoration,0.0,a,0.0,1,80,1.474537385881886,
+Case 097,electric-only restoration,0.0,a,0.0,1,81,0.7805332668101282,
+Case 097,electric-only restoration,0.0,a,0.0,1,82,0.06251870211163632,
+Case 097,electric-only restoration,0.0,a,0.0,1,83,-0.6879369904466687,
+Case 097,electric-only restoration,0.0,a,0.0,1,84,-1.4890626412398875,
+Case 097,electric-only restoration,0.0,a,0.0,1,85,1.0641065695929215,
+Case 097,electric-only restoration,0.0,a,0.0,1,86,0.3820458935031899,
+Case 097,electric-only restoration,0.0,a,0.0,1,87,-0.31948141816072845,
+Case 097,electric-only restoration,0.0,a,0.0,1,88,-1.0453896481335232,
+Case 097,electric-only restoration,0.0,a,0.0,1,89,-1.8042180626785378,
+Case 097,electric-only restoration,0.0,a,0.0,1,90,-2.614423030467595,
+Case 097,electric-only restoration,0.0,a,0.0,1,91,6.6071715053855025,
+Case 097,electric-only restoration,0.0,a,0.0,1,92,5.960435890338153,
+Case 097,electric-only restoration,0.0,a,0.0,1,93,5.295701098548448,
+Case 097,electric-only restoration,0.0,a,0.0,1,94,4.60836359792097,
+Case 097,electric-only restoration,0.0,a,0.0,1,95,3.8904089287250483,
+Case 097,electric-only restoration,0.0,a,0.0,1,96,3.124482945630235,
+Case 097,electric-only restoration,0.0,a,0.0,1,97,2.2086386927553954,
+Case 097,electric-only restoration,0.0,a,0.0,1,98,5.804378629395676,
+Case 097,electric-only restoration,0.0,a,0.0,1,99,5.152755433911013,
+Case 097,electric-only restoration,0.0,a,0.0,1,100,4.482934533838046,
+Case 097,electric-only restoration,0.0,a,0.0,1,101,3.790270078783914,
+Case 097,electric-only restoration,0.0,a,0.0,1,102,3.066675972941967,
+Case 097,electric-only restoration,0.0,a,0.0,1,103,2.2946472505365882,
+Case 097,electric-only restoration,0.0,a,0.0,1,104,1.2916657008110284,
+Case 097,electric-only restoration,0.0,a,0.0,1,105,4.974560321715791,
+Case 097,electric-only restoration,0.0,a,0.0,1,106,4.317806695019287,
+Case 097,electric-only restoration,0.0,a,0.0,1,107,3.6426454345942836,
+Case 097,electric-only restoration,0.0,a,0.0,1,108,2.944386041152919,
+Case 097,electric-only restoration,0.0,a,0.0,1,109,2.214866894653356,
+Case 097,electric-only restoration,0.0,a,0.0,1,110,1.4364241473665835,
+Case 097,electric-only restoration,0.0,a,0.0,1,111,0.3398316976107561,
+Case 097,electric-only restoration,0.0,a,0.0,1,112,4.110083273393936,
+Case 097,electric-only restoration,0.0,a,0.0,1,113,3.447898236729229,
+Case 097,electric-only restoration,0.0,a,0.0,1,114,2.7670815917477243,
+Case 097,electric-only restoration,0.0,a,0.0,1,115,2.0628953124663028,
+Case 097,electric-only restoration,0.0,a,0.0,1,116,1.3270974512841582,
+Case 097,electric-only restoration,0.0,a,0.0,1,117,0.5418553147132706,
+Case 097,electric-only restoration,0.0,a,0.0,1,118,-0.657394649224134,
+Case 097,electric-only restoration,0.0,a,0.0,1,119,3.1969051979736305,
+Case 097,electric-only restoration,0.0,a,0.0,1,120,2.5288842528949202,
+Case 097,electric-only restoration,0.0,a,0.0,1,121,1.8419890442450526,
+Case 097,electric-only restoration,0.0,a,0.0,1,122,1.1314301785726866,
+Case 097,electric-only restoration,0.0,a,0.0,1,123,0.38887896417502493,
+Case 097,electric-only restoration,0.0,a,0.0,1,124,-0.4036794613143253,
+Case 097,electric-only restoration,0.0,a,0.0,1,125,-1.7201501389494163,
+Case 097,electric-only restoration,0.0,a,0.0,1,126,2.2005437064281197,
+Case 097,electric-only restoration,0.0,a,0.0,1,127,1.526036648810346,
+Case 097,electric-only restoration,0.0,a,0.0,1,128,0.8323831825730016,
+Case 097,electric-only restoration,0.0,a,0.0,1,129,0.11473645083705095,
+Case 097,electric-only restoration,0.0,a,0.0,1,130,-0.6353291839763945,
+Case 097,electric-only restoration,0.0,a,0.0,1,131,-1.436031974557959,
+Case 097,electric-only restoration,0.0,a,0.0,1,132,-2.9019502933782437,
+Case 097,electric-only restoration,0.0,b,0.125,,,-2.9019502933782437,
+Case 097,electric-only restoration,0.0,b,0.375,,,-2.5617306528155788,
+Case 097,electric-only restoration,0.0,b,0.625,,,-2.3784427929368945,
+Case 097,electric-only restoration,0.0,b,0.875,,,-2.197926202846969,
+Case 097,electric-only restoration,0.0,b,1.125,,,-2.037823897449426,
+Case 097,electric-only restoration,0.0,b,1.375,,,-1.884777723663658,
+Case 097,electric-only restoration,0.0,b,1.625,,,-1.756463797316424,
+Case 097,electric-only restoration,0.0,b,1.875,,,-1.6386972977277463,
+Case 097,electric-only restoration,0.0,b,2.125,,,-1.5139682317150147,
+Case 097,electric-only restoration,0.0,b,2.375,,,-1.4007321273544184,
+Case 097,electric-only restoration,0.0,b,2.625,,,-1.299020443748463,
+Case 097,electric-only restoration,0.0,b,2.875,,,-1.1660946122682208,
+Case 097,electric-only restoration,0.0,b,3.125,,,-1.05690051711691,
+Case 097,electric-only restoration,0.0,b,3.375,,,-0.9219872379647437,
+Case 097,electric-only restoration,0.0,b,3.625,,,-0.8351105750334992,
+Case 097,electric-only restoration,0.0,b,3.875,,,-0.7457018512368521,
+Case 097,electric-only restoration,0.0,b,4.125,,,-0.6325709535078696,
+Case 097,electric-only restoration,0.0,b,4.375,,,-0.5360869825723141,
+Case 097,electric-only restoration,0.0,b,4.625,,,-0.44383319693325357,
+Case 097,electric-only restoration,0.0,b,4.875,,,-0.3187056450657209,
+Case 097,electric-only restoration,0.0,b,5.125,,,-0.18292187863189754,
+Case 097,electric-only restoration,0.0,b,5.375,,,-0.05338338872754803,
+Case 097,electric-only restoration,0.0,b,5.625,,,0.1092783989037604,
+Case 097,electric-only restoration,0.0,b,5.875,,,0.2413174717894654,
+Case 097,electric-only restoration,0.0,b,6.125,,,0.3864566243955539,
+Case 097,electric-only restoration,0.0,b,6.375,,,0.5482734366416433,
+Case 097,electric-only restoration,0.0,b,6.625,,,0.7003096092382745,
+Case 097,electric-only restoration,0.0,b,6.875,,,0.8587210042471961,
+Case 097,electric-only restoration,0.0,b,7.125,,,0.9979421488496167,
+Case 097,electric-only restoration,0.0,b,7.375,,,1.1572438361749804,
+Case 097,electric-only restoration,0.0,b,7.625,,,1.3336641029300238,
+Case 097,electric-only restoration,0.0,b,7.875,,,1.4974216884172205,
+Case 097,electric-only restoration,0.0,b,8.125,,,1.6506359070612375,
+Case 097,electric-only restoration,0.0,b,8.375,,,1.794992401857054,
+Case 097,electric-only restoration,0.0,b,8.625,,,1.961141092446949,
+Case 097,electric-only restoration,0.0,b,8.875,,,2.089543427624258,
+Case 097,electric-only restoration,0.0,b,9.125,,,2.251725041673952,
+Case 097,electric-only restoration,0.0,b,9.375,,,2.350767104419978,
+Case 097,electric-only restoration,0.0,b,9.625,,,2.4765323025432084,
+Case 097,electric-only restoration,0.0,b,9.875,,,2.5955293606170953,
+Case 097,electric-only restoration,0.0,b,10.125,,,2.7426534054814344,
+Case 097,electric-only restoration,0.0,b,10.375,,,2.8563364914312386,
+Case 097,electric-only restoration,0.0,b,10.625,,,3.026114479637639,
+Case 097,electric-only restoration,0.0,b,10.875,,,3.1513493737972147,
+Case 097,electric-only restoration,0.0,b,11.125,,,3.290176659612925,
+Case 097,electric-only restoration,0.0,b,11.375,,,3.4067469549042997,
+Case 097,electric-only restoration,0.0,b,11.625,,,3.561515436576345,
+Case 097,electric-only restoration,0.0,b,11.875,,,3.6762378598040013,
+Case 097,electric-only restoration,0.0,b,12.125,,,3.769679674994912,
+Case 097,electric-only restoration,0.0,b,12.375,,,3.87798390498943,
+Case 097,electric-only restoration,0.0,b,12.625,,,3.9566289812157276,
+Case 097,electric-only restoration,0.0,b,12.875,,,4.026991084143631,
+Case 097,electric-only restoration,0.0,b,13.125,,,4.1115106232417435,
+Case 097,electric-only restoration,0.0,b,13.375,,,4.170690944723,
+Case 097,electric-only restoration,0.0,b,13.625,,,4.228979136815566,
+Case 097,electric-only restoration,0.0,b,13.875,,,4.313137050023875,
+Case 097,electric-only restoration,0.0,b,14.125,,,4.322284938029372,
+Case 097,electric-only restoration,0.0,b,14.375,,,4.394545652697696,
+Case 097,electric-only restoration,0.0,b,14.625,,,4.43414361620252,
+Case 097,electric-only restoration,0.0,b,14.875,,,4.480494608282507,
+Case 097,electric-only restoration,0.0,b,15.125,,,4.478917229120297,
+Case 097,electric-only restoration,0.0,b,15.375,,,4.5382246400218635,
+Case 097,electric-only restoration,0.0,b,15.625,,,4.537061356386675,
+Case 097,electric-only restoration,0.0,b,15.875,,,4.589536230763816,
+Case 097,electric-only restoration,0.0,b,16.125,,,4.585688549660646,
+Case 097,electric-only restoration,0.0,b,16.375,,,4.62684156223497,
+Case 097,electric-only restoration,0.0,b,16.625,,,4.650810299978176,
+Case 097,electric-only restoration,0.0,b,16.875,,,4.671189610417513,
+Case 097,electric-only restoration,0.0,b,17.125,,,4.709918129582348,
+Case 097,electric-only restoration,0.0,b,17.375,,,4.720673474555573,
+Case 097,electric-only restoration,0.0,b,17.625,,,4.775300834617246,
+Case 097,electric-only restoration,0.0,b,17.875,,,4.774836576185124,
+Case 097,electric-only restoration,0.0,b,18.125,,,4.826550697450081,
+Case 097,electric-only restoration,0.0,b,18.375,,,4.8417820578791275,
+Case 097,electric-only restoration,0.0,b,18.625,,,4.86670202985131,
+Case 097,electric-only restoration,0.0,b,18.875,,,4.873683733208736,
+Case 097,electric-only restoration,0.0,b,19.125,,,4.912029226900686,
+Case 097,electric-only restoration,0.0,b,19.375,,,4.881514567230418,
+Case 097,electric-only restoration,0.0,b,19.625,,,4.923003960622125,
+Case 097,electric-only restoration,0.0,b,19.875,,,4.911600093371662,
+Case 097,electric-only restoration,0.0,b,20.125,,,4.933248242392455,
+Case 097,electric-only restoration,0.0,b,20.375,,,4.95026238965443,
+Case 097,electric-only restoration,0.0,b,20.625,,,4.922322750610571,
+Case 097,electric-only restoration,0.0,b,20.875,,,4.97357757834878,
+Case 097,electric-only restoration,0.0,b,21.125,,,4.976253276998972,
+Case 097,electric-only restoration,0.0,b,21.375,,,4.982689966134719,
+Case 097,electric-only restoration,0.0,b,21.625,,,4.983240181519815,
+Case 097,electric-only restoration,0.0,b,21.875,,,4.992379773759786,
+Case 097,electric-only restoration,0.0,b,22.125,,,4.994374914604959,
+Case 097,electric-only restoration,0.0,b,22.375,,,5.020584430321703,
+Case 097,electric-only restoration,0.0,b,22.625,,,4.983435802978846,
+Case 097,electric-only restoration,0.0,b,22.875,,,4.995868383593491,
+Case 097,electric-only restoration,0.0,b,23.125,,,4.997662871392112,
+Case 097,electric-only restoration,0.0,b,23.375,,,5.014378076933811,
+Case 097,electric-only restoration,0.0,b,23.625,,,5.015910523179713,
+Case 097,electric-only restoration,0.0,b,23.875,,,5.007122642481842,
+Case 097,electric-only restoration,0.0,b,24.125,,,4.997098085496876,
+Case 097,electric-only restoration,0.0,b,24.375,,,5.022128645167291,
+Case 097,electric-only restoration,0.0,b,24.625,,,5.010402753887917,
+Case 097,electric-only restoration,0.0,b,24.875,,,5.009260051881492,
+Case 097,electric-only restoration,0.0,b,25.125,,,5.024662935385246,
+Case 097,electric-only restoration,0.0,b,25.375,,,5.0049731422690735,
+Case 097,electric-only restoration,0.0,b,25.625,,,5.02601096873916,
+Case 097,electric-only restoration,0.0,b,25.875,,,5.008392933755798,
+Case 097,electric-only restoration,0.0,b,26.125,,,5.028051689244822,
+Case 097,electric-only restoration,0.0,b,26.375,,,4.992287859658065,
+Case 097,electric-only restoration,0.0,b,26.625,,,5.031034987924266,
+Case 097,electric-only restoration,0.0,b,26.875,,,5.02490233735923,
+Case 097,electric-only restoration,0.0,b,27.125,,,5.018158695370451,
+Case 097,electric-only restoration,0.0,b,27.375,,,5.00986776918207,
+Case 097,electric-only restoration,0.0,b,27.625,,,5.016289825670796,
+Case 097,electric-only restoration,0.0,b,27.875,,,5.021945408273375,
+Case 097,electric-only restoration,0.0,b,28.125,,,5.0191742578398575,
+Case 097,electric-only restoration,0.0,b,28.375,,,5.014279838811759,
+Case 097,electric-only restoration,0.0,b,28.625,,,5.008915739905653,
+Case 097,electric-only restoration,0.0,b,28.875,,,5.037027092982687,
+Case 097,electric-only restoration,0.0,b,29.125,,,5.0310111104808275,
+Case 097,electric-only restoration,0.0,b,29.375,,,5.023092236113698,
+Case 097,electric-only restoration,0.0,b,29.625,,,5.005482786416056,
+Case 097,electric-only restoration,0.0,b,29.875,,,5.017973007752652,
+Case 097,electric-only restoration,0.0,b,30.125,,,5.027984234427188,
+Case 097,electric-only restoration,0.0,b,30.375,,,5.019894465870972,
+Case 097,electric-only restoration,0.0,b,30.625,,,5.028116205004845,
+Case 097,electric-only restoration,0.0,b,30.875,,,5.013707779835571,
+Case 097,electric-only restoration,0.0,b,31.125,,,5.016672181261003,
+Case 097,electric-only restoration,0.0,b,31.375,,,5.020815761479873,
+Case 097,electric-only restoration,0.0,b,31.625,,,5.024234973670065,
+Case 097,electric-only restoration,0.0,b,31.875,,,5.022601814348504,
+Case 097,electric-only restoration,0.0,b,32.125,,,5.027244767757148,
+Case 097,electric-only restoration,0.0,b,32.375,,,5.005108500954636,
+Case 097,electric-only restoration,0.0,b,32.625,,,5.015590738714141,
+Case 097,electric-only restoration,0.0,b,32.875,,,5.047334281516992,
+Case 097,electric-only restoration,0.0,b,33.125,,,5.008858938760909,
+Case 097,electric-only restoration,0.0,b,33.375,,,5.0076152598460055,
+Case 097,electric-only restoration,0.0,b,33.625,,,5.032318562756096,
+Case 097,electric-only restoration,0.0,b,33.875,,,5.036031627921427,
+Case 097,electric-only restoration,0.0,b,34.125,,,5.02192621353598,
+Case 097,electric-only restoration,0.0,b,34.375,,,5.020459768805242,
+Case 097,electric-only restoration,0.0,b,34.625,,,5.024882148338867,
+Case 097,electric-only restoration,0.0,b,34.875,,,5.002679781215424,
+Case 097,electric-only restoration,0.0,b,35.125,,,5.031693417230217,
+Case 097,electric-only restoration,0.0,b,35.375,,,5.0231235939682675,
+Case 097,electric-only restoration,0.0,b,35.625,,,5.01144338937707,
+Case 097,electric-only restoration,0.0,b,35.875,,,5.0304355188769145,
+Case 097,electric-only restoration,0.0,b,36.125,,,5.019643476235434,
+Case 097,electric-only restoration,0.0,b,36.375,,,5.0181071221740865,
+Case 097,electric-only restoration,0.0,b,36.625,,,5.027540641417725,
+Case 097,electric-only restoration,0.0,b,36.875,,,5.017477862052832,
+Case 097,electric-only restoration,0.0,b,37.125,,,5.014705743423532,
+Case 097,electric-only restoration,0.0,b,37.375,,,5.022883482514662,
+Case 097,electric-only restoration,0.0,b,37.625,,,5.0256659931302465,
+Case 097,electric-only restoration,0.0,b,37.875,,,5.025027067517225,
+Case 097,electric-only restoration,0.0,b,38.125,,,5.019089740331941,
+Case 097,electric-only restoration,0.0,b,38.375,,,5.021840884301832,
+Case 097,electric-only restoration,0.0,b,38.625,,,5.028846815137501,
+Case 097,electric-only restoration,0.0,b,38.875,,,5.014992002932067,
+Case 097,electric-only restoration,0.0,b,39.125,,,5.0319470156702035,
+Case 097,electric-only restoration,0.0,b,39.375,,,5.010733544235954,
+Case 097,electric-only restoration,0.0,b,39.625,,,5.028353040460232,
+Case 097,electric-only restoration,0.0,b,39.875,,,5.021797549065249,
+Case 097,electric-only restoration,0.0,b,40.125,,,5.008963414899488,
+Case 097,electric-only restoration,0.0,b,40.375,,,5.02781050228173,
+Case 097,electric-only restoration,0.0,b,40.625,,,5.025845617487071,
+Case 097,electric-only restoration,0.0,b,40.875,,,5.014793332472427,
+Case 097,electric-only restoration,0.0,b,41.125,,,5.044214891821578,
+Case 097,electric-only restoration,0.0,b,41.375,,,5.018062050950348,
+Case 097,electric-only restoration,0.0,b,41.625,,,4.994638949730076,
+Case 097,electric-only restoration,0.0,b,41.875,,,5.0448245950416135,
+Case 097,electric-only restoration,0.0,b,42.125,,,5.013636854923775,
+Case 097,electric-only restoration,0.0,b,42.375,,,5.00934243125499,
+Case 097,electric-only restoration,0.0,b,42.625,,,5.0362172550502615,
+Case 097,electric-only restoration,0.0,b,42.875,,,5.038615641012653,
+Case 097,electric-only restoration,0.0,b,43.125,,,5.006872528826935,
+Case 097,electric-only restoration,0.0,b,43.375,,,5.011026747827566,
+Case 097,electric-only restoration,0.0,b,43.625,,,5.035078836083845,
+Case 097,electric-only restoration,0.0,b,43.875,,,5.0185568402072205,
+Case 097,electric-only restoration,0.0,b,44.125,,,5.040291025930763,
+Case 097,electric-only restoration,0.0,b,44.375,,,5.025395481634248,
+Case 097,electric-only restoration,0.0,b,44.625,,,5.034017215525698,
+Case 097,electric-only restoration,0.0,b,44.875,,,5.0483040778014185,
+Case 097,electric-only restoration,0.0,b,45.125,,,5.028187735748137,
+Case 097,electric-only restoration,0.0,b,45.375,,,5.0213617931951875,
+Case 097,electric-only restoration,0.0,b,45.625,,,5.056418503687903,
+Case 097,electric-only restoration,0.0,b,45.875,,,5.034713691833061,
+Case 097,electric-only restoration,0.0,b,46.125,,,5.039544107670088,
+Case 097,electric-only restoration,0.0,b,46.375,,,5.046087449357022,
+Case 097,electric-only restoration,0.0,b,46.625,,,5.015923231929462,
+Case 097,electric-only restoration,0.0,b,46.875,,,5.0489869097635625,
+Case 097,electric-only restoration,0.0,b,47.125,,,5.038898412587013,
+Case 097,electric-only restoration,0.0,b,47.375,,,5.041114928443215,
+Case 097,electric-only restoration,0.0,b,47.625,,,5.022966838792068,
+Case 097,electric-only restoration,0.0,b,47.875,,,5.047132107980342,
+Case 097,electric-only restoration,0.0,c,0.0,,,,4536
+Case 097,electric-only restoration,0.0,c,0.25,,,,4536
+Case 097,electric-only restoration,0.0,c,0.5,,,,4536
+Case 097,electric-only restoration,0.0,c,0.75,,,,4536
+Case 097,electric-only restoration,0.0,c,1.0,,,,4536
+Case 097,electric-only restoration,0.0,c,1.25,,,,4536
+Case 097,electric-only restoration,0.0,c,1.5,,,,4536
+Case 097,electric-only restoration,0.0,c,1.75,,,,4536
+Case 097,electric-only restoration,0.0,c,2.0,,,,4536
+Case 097,electric-only restoration,0.0,c,2.25,,,,4536
+Case 097,electric-only restoration,0.0,c,2.5,,,,4536
+Case 097,electric-only restoration,0.0,c,2.75,,,,4536
+Case 097,electric-only restoration,0.0,c,3.0,,,,4536
+Case 097,electric-only restoration,0.0,c,3.25,,,,4536
+Case 097,electric-only restoration,0.0,c,3.5,,,,4536
+Case 097,electric-only restoration,0.0,c,3.75,,,,4536
+Case 097,electric-only restoration,0.0,c,4.0,,,,4536
+Case 097,electric-only restoration,0.0,c,4.25,,,,4536
+Case 097,electric-only restoration,0.0,c,4.5,,,,4536
+Case 097,electric-only restoration,0.0,c,4.75,,,,4536
+Case 097,electric-only restoration,0.0,c,5.0,,,,4536
+Case 097,electric-only restoration,0.0,c,5.25,,,,4536
+Case 097,electric-only restoration,0.0,c,5.5,,,,4536
+Case 097,electric-only restoration,0.0,c,5.75,,,,4536
+Case 097,electric-only restoration,0.0,c,6.0,,,,4536
+Case 097,electric-only restoration,0.0,c,6.25,,,,4536
+Case 097,electric-only restoration,0.0,c,6.5,,,,4536
+Case 097,electric-only restoration,0.0,c,6.75,,,,4536
+Case 097,electric-only restoration,0.0,c,7.0,,,,4536
+Case 097,electric-only restoration,0.0,c,7.25,,,,4536
+Case 097,electric-only restoration,0.0,c,7.5,,,,4536
+Case 097,electric-only restoration,0.0,c,7.75,,,,4536
+Case 097,electric-only restoration,0.0,c,8.0,,,,4536
+Case 097,electric-only restoration,0.0,c,8.25,,,,4536
+Case 097,electric-only restoration,0.0,c,8.5,,,,4536
+Case 097,electric-only restoration,0.0,c,8.75,,,,4536
+Case 097,electric-only restoration,0.0,c,9.0,,,,4536
+Case 097,electric-only restoration,0.0,c,9.25,,,,4536
+Case 097,electric-only restoration,0.0,c,9.5,,,,4536
+Case 097,electric-only restoration,0.0,c,9.75,,,,4536
+Case 097,electric-only restoration,0.0,c,10.0,,,,4536
+Case 097,electric-only restoration,0.0,c,10.25,,,,4536
+Case 097,electric-only restoration,0.0,c,10.5,,,,4536
+Case 097,electric-only restoration,0.0,c,10.75,,,,4536
+Case 097,electric-only restoration,0.0,c,11.0,,,,4536
+Case 097,electric-only restoration,0.0,c,11.25,,,,4536
+Case 097,electric-only restoration,0.0,c,11.5,,,,4536
+Case 097,electric-only restoration,0.0,c,11.75,,,,4536
+Case 097,electric-only restoration,0.0,c,12.0,,,,4536
+Case 097,electric-only restoration,0.0,c,12.25,,,,4536
+Case 097,electric-only restoration,0.0,c,12.5,,,,4536
+Case 097,electric-only restoration,0.0,c,12.75,,,,4536
+Case 097,electric-only restoration,0.0,c,13.0,,,,4536
+Case 097,electric-only restoration,0.0,c,13.25,,,,4536
+Case 097,electric-only restoration,0.0,c,13.5,,,,4536
+Case 097,electric-only restoration,0.0,c,13.75,,,,4536
+Case 097,electric-only restoration,0.0,c,14.0,,,,4536
+Case 097,electric-only restoration,0.0,c,14.25,,,,4536
+Case 097,electric-only restoration,0.0,c,14.5,,,,4536
+Case 097,electric-only restoration,0.0,c,14.75,,,,4536
+Case 097,electric-only restoration,0.0,c,15.0,,,,4536
+Case 097,electric-only restoration,0.0,c,15.25,,,,4536
+Case 097,electric-only restoration,0.0,c,15.5,,,,4536
+Case 097,electric-only restoration,0.0,c,15.75,,,,4536
+Case 097,electric-only restoration,0.0,c,16.0,,,,4536
+Case 097,electric-only restoration,0.0,c,16.25,,,,4536
+Case 097,electric-only restoration,0.0,c,16.5,,,,4536
+Case 097,electric-only restoration,0.0,c,16.75,,,,4536
+Case 097,electric-only restoration,0.0,c,17.0,,,,4536
+Case 097,electric-only restoration,0.0,c,17.25,,,,4536
+Case 097,electric-only restoration,0.0,c,17.5,,,,4536
+Case 097,electric-only restoration,0.0,c,17.75,,,,4536
+Case 097,electric-only restoration,0.0,c,18.0,,,,4536
+Case 097,electric-only restoration,0.0,c,18.25,,,,4536
+Case 097,electric-only restoration,0.0,c,18.5,,,,4536
+Case 097,electric-only restoration,0.0,c,18.75,,,,4536
+Case 097,electric-only restoration,0.0,c,19.0,,,,4536
+Case 097,electric-only restoration,0.0,c,19.25,,,,4536
+Case 097,electric-only restoration,0.0,c,19.5,,,,4536
+Case 097,electric-only restoration,0.0,c,19.75,,,,4536
+Case 097,electric-only restoration,0.0,c,20.0,,,,4536
+Case 097,electric-only restoration,0.0,c,20.25,,,,4536
+Case 097,electric-only restoration,0.0,c,20.5,,,,4536
+Case 097,electric-only restoration,0.0,c,20.75,,,,4536
+Case 097,electric-only restoration,0.0,c,21.0,,,,4536
+Case 097,electric-only restoration,0.0,c,21.25,,,,4536
+Case 097,electric-only restoration,0.0,c,21.5,,,,4536
+Case 097,electric-only restoration,0.0,c,21.75,,,,4536
+Case 097,electric-only restoration,0.0,c,22.0,,,,4536
+Case 097,electric-only restoration,0.0,c,22.25,,,,4536
+Case 097,electric-only restoration,0.0,c,22.5,,,,4536
+Case 097,electric-only restoration,0.0,c,22.75,,,,4536
+Case 097,electric-only restoration,0.0,c,23.0,,,,4536
+Case 097,electric-only restoration,0.0,c,23.25,,,,4536
+Case 097,electric-only restoration,0.0,c,23.5,,,,4536
+Case 097,electric-only restoration,0.0,c,23.75,,,,4536
+Case 097,electric-only restoration,0.0,c,24.0,,,,4536
+Case 097,electric-only restoration,0.0,c,24.25,,,,4536
+Case 097,electric-only restoration,0.0,c,24.5,,,,4536
+Case 097,electric-only restoration,0.0,c,24.75,,,,4536
+Case 097,electric-only restoration,0.0,c,25.0,,,,4536
+Case 097,electric-only restoration,0.0,c,25.25,,,,4536
+Case 097,electric-only restoration,0.0,c,25.5,,,,4536
+Case 097,electric-only restoration,0.0,c,25.75,,,,4536
+Case 097,electric-only restoration,0.0,c,26.0,,,,4536
+Case 097,electric-only restoration,0.0,c,26.25,,,,4536
+Case 097,electric-only restoration,0.0,c,26.5,,,,4536
+Case 097,electric-only restoration,0.0,c,26.75,,,,4536
+Case 097,electric-only restoration,0.0,c,27.0,,,,4536
+Case 097,electric-only restoration,0.0,c,27.25,,,,4536
+Case 097,electric-only restoration,0.0,c,27.5,,,,4536
+Case 097,electric-only restoration,0.0,c,27.75,,,,4536
+Case 097,electric-only restoration,0.0,c,28.0,,,,4536
+Case 097,electric-only restoration,0.0,c,28.25,,,,4536
+Case 097,electric-only restoration,0.0,c,28.5,,,,4536
+Case 097,electric-only restoration,0.0,c,28.75,,,,4536
+Case 097,electric-only restoration,0.0,c,29.0,,,,4536
+Case 097,electric-only restoration,0.0,c,29.25,,,,4536
+Case 097,electric-only restoration,0.0,c,29.5,,,,4536
+Case 097,electric-only restoration,0.0,c,29.75,,,,4536
+Case 097,electric-only restoration,0.0,c,30.0,,,,4536
+Case 097,electric-only restoration,0.0,c,30.25,,,,4536
+Case 097,electric-only restoration,0.0,c,30.5,,,,4536
+Case 097,electric-only restoration,0.0,c,30.75,,,,4536
+Case 097,electric-only restoration,0.0,c,31.0,,,,4536
+Case 097,electric-only restoration,0.0,c,31.25,,,,4536
+Case 097,electric-only restoration,0.0,c,31.5,,,,4536
+Case 097,electric-only restoration,0.0,c,31.75,,,,4536
+Case 097,electric-only restoration,0.0,c,32.0,,,,4536
+Case 097,electric-only restoration,0.0,c,32.25,,,,4536
+Case 097,electric-only restoration,0.0,c,32.5,,,,4536
+Case 097,electric-only restoration,0.0,c,32.75,,,,4536
+Case 097,electric-only restoration,0.0,c,33.0,,,,4536
+Case 097,electric-only restoration,0.0,c,33.25,,,,4536
+Case 097,electric-only restoration,0.0,c,33.5,,,,4536
+Case 097,electric-only restoration,0.0,c,33.75,,,,4536
+Case 097,electric-only restoration,0.0,c,34.0,,,,4536
+Case 097,electric-only restoration,0.0,c,34.25,,,,4536
+Case 097,electric-only restoration,0.0,c,34.5,,,,4536
+Case 097,electric-only restoration,0.0,c,34.75,,,,4536
+Case 097,electric-only restoration,0.0,c,35.0,,,,4536
+Case 097,electric-only restoration,0.0,c,35.25,,,,4536
+Case 097,electric-only restoration,0.0,c,35.5,,,,4536
+Case 097,electric-only restoration,0.0,c,35.75,,,,4536
+Case 097,electric-only restoration,0.0,c,36.0,,,,4536
+Case 097,electric-only restoration,0.0,c,36.25,,,,4536
+Case 097,electric-only restoration,0.0,c,36.5,,,,4536
+Case 097,electric-only restoration,0.0,c,36.75,,,,4536
+Case 097,electric-only restoration,0.0,c,37.0,,,,4536
+Case 097,electric-only restoration,0.0,c,37.25,,,,4536
+Case 097,electric-only restoration,0.0,c,37.5,,,,4536
+Case 097,electric-only restoration,0.0,c,37.75,,,,4536
+Case 097,electric-only restoration,0.0,c,38.0,,,,4536
+Case 097,electric-only restoration,0.0,c,38.25,,,,4536
+Case 097,electric-only restoration,0.0,c,38.5,,,,4536
+Case 097,electric-only restoration,0.0,c,38.75,,,,4536
+Case 097,electric-only restoration,0.0,c,39.0,,,,4536
+Case 097,electric-only restoration,0.0,c,39.25,,,,4536
+Case 097,electric-only restoration,0.0,c,39.5,,,,4536
+Case 097,electric-only restoration,0.0,c,39.75,,,,4536
+Case 097,electric-only restoration,0.0,c,40.0,,,,4536
+Case 097,electric-only restoration,0.0,c,40.25,,,,4536
+Case 097,electric-only restoration,0.0,c,40.5,,,,4536
+Case 097,electric-only restoration,0.0,c,40.75,,,,4536
+Case 097,electric-only restoration,0.0,c,41.0,,,,4536
+Case 097,electric-only restoration,0.0,c,41.25,,,,4536
+Case 097,electric-only restoration,0.0,c,41.5,,,,4536
+Case 097,electric-only restoration,0.0,c,41.75,,,,4536
+Case 097,electric-only restoration,0.0,c,42.0,,,,4536
+Case 097,electric-only restoration,0.0,c,42.25,,,,4536
+Case 097,electric-only restoration,0.0,c,42.5,,,,4536
+Case 097,electric-only restoration,0.0,c,42.75,,,,4536
+Case 097,electric-only restoration,0.0,c,43.0,,,,4536
+Case 097,electric-only restoration,0.0,c,43.25,,,,4536
+Case 097,electric-only restoration,0.0,c,43.5,,,,4536
+Case 097,electric-only restoration,0.0,c,43.75,,,,4536
+Case 097,electric-only restoration,0.0,c,44.0,,,,4536
+Case 097,electric-only restoration,0.0,c,44.25,,,,4536
+Case 097,electric-only restoration,0.0,c,44.5,,,,4536
+Case 097,electric-only restoration,0.0,c,44.75,,,,4536
+Case 097,electric-only restoration,0.0,c,45.0,,,,4536
+Case 097,electric-only restoration,0.0,c,45.25,,,,4536
+Case 097,electric-only restoration,0.0,c,45.5,,,,4536
+Case 097,electric-only restoration,0.0,c,45.75,,,,4536
+Case 097,electric-only restoration,0.0,c,46.0,,,,4536
+Case 097,electric-only restoration,0.0,c,46.25,,,,4536
+Case 097,electric-only restoration,0.0,c,46.5,,,,4536
+Case 097,electric-only restoration,0.0,c,46.75,,,,4536
+Case 097,electric-only restoration,0.0,c,47.0,,,,4536
+Case 097,electric-only restoration,0.0,c,47.25,,,,4536
+Case 097,electric-only restoration,0.0,c,47.5,,,,4536
+Case 097,electric-only restoration,0.0,c,47.75,,,,4536
+Case 097,electric-only restoration,0.0,c,48.0,,,,4536
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,b,0.125,,,6.538257285726805,
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,b,0.375,,,6.326259660997767,
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,b,0.625,,,5.941457417628201,
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,b,0.875,,,4.3238723797274545,
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,b,1.125,,,3.3019247922735104,
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,b,1.375,,,3.333557299036674,
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,b,1.625,,,3.111515304912441,
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,b,1.875,,,1.6736303463920237,
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,b,2.125,,,1.7826364340573546,
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,b,2.375,,,1.862843888930519,
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,b,2.625,,,1.9433923244432678,
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,b,2.875,,,2.011400008757287,
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,b,3.125,,,2.0823672209931074,
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,b,3.375,,,2.146150830979238,
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,b,3.625,,,2.208397837750553,
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,b,3.875,,,2.2732381810915716,
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,b,4.125,,,2.3418312925247844,
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,b,4.375,,,2.4017560090949663,
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,b,4.625,,,2.4564600128213296,
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,b,4.875,,,2.518868749479879,
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,b,5.125,,,2.572095499225255,
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,b,5.375,,,2.6289987736319307,
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,b,5.625,,,2.685118321068616,
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,b,5.875,,,2.7494631756352956,
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,b,6.125,,,2.8152762545871948,
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,b,6.375,,,2.8859986815704404,
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,b,6.625,,,2.967981916541657,
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,b,6.875,,,3.040413748437578,
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,b,7.125,,,3.124254817099285,
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,b,7.375,,,2.626156212389107,
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,b,7.625,,,2.7342400601574757,
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,b,7.875,,,2.8239007461826273,
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,b,8.125,,,2.921343056201987,
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,b,8.375,,,3.0271292344769165,
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,b,8.625,,,3.120374903585171,
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,b,8.875,,,1.7401198693964388,
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,b,9.125,,,1.8732523081184789,
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,b,9.375,,,1.9512942460927731,
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,b,9.625,,,2.058236683497517,
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,b,9.875,,,2.1552866729088054,
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,b,10.125,,,2.250519521779031,
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,b,10.375,,,2.3366053255486867,
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,b,10.625,,,2.418037170536088,
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,b,10.875,,,2.4907082343983302,
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,b,11.125,,,2.559475280637743,
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,b,11.375,,,2.6289852344625957,
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,b,11.625,,,2.6954411047925553,
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,b,11.875,,,2.764708204703039,
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,b,12.125,,,2.8362985452459153,
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,b,12.375,,,2.906651827134279,
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,b,12.625,,,2.9802749533400115,
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,b,12.875,,,3.044526124636446,
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,b,13.125,,,3.1139899553564265,
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,b,13.375,,,1.4984261107324819,
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,b,13.625,,,1.5806207524635456,
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,b,13.875,,,1.662029007753984,
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,b,14.125,,,1.7403095983258299,
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,b,14.375,,,1.8163671323858002,
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,b,14.625,,,1.908924539824249,
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,b,14.875,,,1.9886173099999853,
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,b,15.125,,,2.0790190728037006,
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,b,15.375,,,2.16570144219644,
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,b,15.625,,,2.2413920899724076,
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,b,15.875,,,2.3345603605462872,
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,b,16.125,,,2.409268996221701,
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,b,16.375,,,2.483356770479755,
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,b,16.625,,,2.5670356274908603,
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,b,16.875,,,2.6414645575985074,
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,b,17.125,,,2.727203896978289,
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,b,17.375,,,2.8020876410934057,
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,b,17.625,,,2.886793293198442,
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,b,17.875,,,2.965632412880291,
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,b,18.125,,,3.0474900435186085,
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,b,18.375,,,3.122075667345319,
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,b,18.625,,,2.051298799719997,
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,b,18.875,,,2.1506051634121874,
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,b,19.125,,,2.232718965198502,
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,b,19.375,,,2.3433721807052885,
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,b,19.625,,,2.409715107830294,
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,b,19.875,,,2.5216718117289028,
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,b,20.125,,,2.584777937330635,
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,b,20.375,,,2.6762562119293274,
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,b,20.625,,,2.769652049557991,
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,b,20.875,,,2.8599792920120386,
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,b,21.125,,,2.9342283476284914,
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,b,21.375,,,3.0314675470743944,
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,b,21.625,,,3.107202377312135,
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,b,21.875,,,3.211685771749063,
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,b,22.125,,,3.29034441369655,
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,b,22.375,,,3.3800101688035165,
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,b,22.625,,,3.439828360717266,
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,b,22.875,,,3.5229751149890993,
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,b,23.125,,,3.592519404172391,
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,b,23.375,,,3.6499338162050483,
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,b,23.625,,,3.7024245596111554,
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,b,23.875,,,3.759328710455883,
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,b,24.125,,,3.811107970306478,
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,b,24.375,,,3.859352034213935,
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,b,24.625,,,3.9013108218929533,
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,b,24.875,,,3.94498273101384,
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,b,25.125,,,3.980783984012827,
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,b,25.375,,,4.034484653542004,
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,b,25.625,,,4.068571168505574,
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,b,25.875,,,4.095604911273927,
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,b,26.125,,,4.137925107724536,
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,b,26.375,,,4.17936569393214,
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,b,26.625,,,4.197341281422055,
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,b,26.875,,,4.249245619381855,
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,b,27.125,,,4.266204423497768,
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,b,27.375,,,4.307580552476473,
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,b,27.625,,,4.350797425899653,
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,b,27.875,,,4.371153196444854,
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,b,28.125,,,4.413358507909395,
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,b,28.375,,,4.43827604927309,
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,b,28.625,,,4.4793419236179295,
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,b,28.875,,,4.5014628145534825,
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,b,29.125,,,4.527633125165102,
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,b,29.375,,,4.57527710299188,
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,b,29.625,,,4.579517007627022,
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,b,29.875,,,4.62513316159935,
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,b,30.125,,,4.636601875945331,
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,b,30.375,,,4.651613187788893,
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,b,30.625,,,4.6822595718895,
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,b,30.875,,,4.6932759773151735,
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,b,31.125,,,4.704348523894495,
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,b,31.375,,,4.719050401916448,
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,b,31.625,,,4.7351268186206,
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,b,31.875,,,4.753107627599236,
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,b,32.125,,,4.762589131440526,
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,b,32.375,,,4.787012564931171,
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,b,32.625,,,4.801273434115042,
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,b,32.875,,,4.821505302797527,
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,b,33.125,,,4.821756285477282,
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,b,33.375,,,4.8372014298312545,
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,b,33.625,,,4.861939168837552,
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,b,33.875,,,4.867277899875756,
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,b,34.125,,,4.879086018760108,
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,b,34.375,,,4.890166785448948,
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,b,34.625,,,4.898546766633763,
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,b,34.875,,,4.911555063837589,
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,b,35.125,,,4.913952810276502,
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,b,35.375,,,4.924607214073456,
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,b,35.625,,,4.938531590909759,
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,b,35.875,,,4.9343306892336125,
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,b,36.125,,,4.944643344060768,
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,b,36.375,,,4.952384507379218,
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,b,36.625,,,4.945353191169531,
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,b,36.875,,,4.959528892999275,
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,b,37.125,,,4.96232494367273,
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,b,37.375,,,4.9674447852479355,
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,b,37.625,,,4.968534032666056,
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,b,37.875,,,4.9639640434945,
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,b,38.125,,,4.976807340531004,
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,b,38.375,,,4.9797047606722975,
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,b,38.625,,,4.982721961924992,
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,b,38.875,,,4.97370198868533,
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,b,39.125,,,4.987390547360556,
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,b,39.375,,,4.98120062620653,
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,b,39.625,,,4.9940861032493915,
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,b,39.875,,,4.990677540505981,
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,b,40.125,,,4.993376065357258,
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,b,40.375,,,5.004557832200441,
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,b,40.625,,,4.999182263175577,
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,b,40.875,,,5.000123262442351,
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,b,41.125,,,4.999918435122398,
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,b,41.375,,,5.009893934002478,
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,b,41.625,,,5.010373747719627,
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,b,41.875,,,5.011782994595161,
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,b,42.125,,,5.006756615524269,
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,b,42.375,,,5.007169191763803,
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,b,42.625,,,5.009618346684418,
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,b,42.875,,,5.01586636464382,
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,b,43.125,,,5.012709677023208,
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,b,43.375,,,5.021387801686575,
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,b,43.625,,,5.001763757278799,
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,b,43.875,,,5.019344370048879,
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,b,44.125,,,5.021237396216873,
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,b,44.375,,,5.015566900876171,
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,b,44.625,,,5.019142617560344,
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,b,44.875,,,5.017750432125802,
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,b,45.125,,,5.0234679140700615,
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,b,45.375,,,5.019246732413468,
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,b,45.625,,,5.018314347110831,
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,b,45.875,,,5.025150717432314,
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,b,46.125,,,5.020951015493573,
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,b,46.375,,,5.02560492675893,
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,b,46.625,,,5.025524115393858,
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,b,46.875,,,5.025158173980595,
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,b,47.125,,,5.023283615390934,
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,b,47.375,,,5.025919331807482,
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,b,47.625,,,5.024194863367669,
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,b,47.875,,,5.027708457060588,
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,c,0.0,,,,208
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,c,0.25,,,,572
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,c,0.5,,,,1066
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,c,0.75,,,,1547
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,c,1.0,,,,2021
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,c,1.25,,,,2437
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,c,1.5,,,,2801
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,c,1.75,,,,3249
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,c,2.0,,,,3249
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,c,2.25,,,,3249
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,c,2.5,,,,3249
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,c,2.75,,,,3249
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,c,3.0,,,,3249
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,c,3.25,,,,3249
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,c,3.5,,,,3249
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,c,3.75,,,,3249
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,c,4.0,,,,3249
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,c,4.25,,,,3249
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,c,4.5,,,,3249
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,c,4.75,,,,3249
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,c,5.0,,,,3249
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,c,5.25,,,,3249
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,c,5.5,,,,3249
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,c,5.75,,,,3249
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,c,6.0,,,,3249
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,c,6.25,,,,3249
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,c,6.5,,,,3249
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,c,6.75,,,,3249
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,c,7.0,,,,3249
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,c,7.25,,,,3613
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,c,7.5,,,,3613
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,c,7.75,,,,3613
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,c,8.0,,,,3613
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,c,8.25,,,,3613
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,c,8.5,,,,3613
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,c,8.75,,,,3951
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,c,9.0,,,,3951
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,c,9.25,,,,3951
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,c,9.5,,,,3951
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,c,9.75,,,,3951
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,c,10.0,,,,3951
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,c,10.25,,,,3951
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,c,10.5,,,,3951
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,c,10.75,,,,3951
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,c,11.0,,,,3951
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,c,11.25,,,,3951
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,c,11.5,,,,3951
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,c,11.75,,,,3951
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,c,12.0,,,,3951
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,c,12.25,,,,3951
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,c,12.5,,,,3951
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,c,12.75,,,,3951
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,c,13.0,,,,3951
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,c,13.25,,,,4263
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,c,13.5,,,,4263
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,c,13.75,,,,4263
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,c,14.0,,,,4263
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,c,14.25,,,,4263
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,c,14.5,,,,4263
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,c,14.75,,,,4263
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,c,15.0,,,,4263
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,c,15.25,,,,4263
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,c,15.5,,,,4263
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,c,15.75,,,,4263
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,c,16.0,,,,4263
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,c,16.25,,,,4263
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,c,16.5,,,,4263
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,c,16.75,,,,4263
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,c,17.0,,,,4263
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,c,17.25,,,,4263
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,c,17.5,,,,4263
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,c,17.75,,,,4263
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,c,18.0,,,,4263
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,c,18.25,,,,4263
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,c,18.5,,,,4536
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,c,18.75,,,,4536
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,c,19.0,,,,4536
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,c,19.25,,,,4536
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,c,19.5,,,,4536
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,c,19.75,,,,4536
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,c,20.0,,,,4536
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,c,20.25,,,,4536
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,c,20.5,,,,4536
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,c,20.75,,,,4536
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,c,21.0,,,,4536
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,c,21.25,,,,4536
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,c,21.5,,,,4536
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,c,21.75,,,,4536
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,c,22.0,,,,4536
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,c,22.25,,,,4536
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,c,22.5,,,,4536
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,c,22.75,,,,4536
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,c,23.0,,,,4536
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,c,23.25,,,,4536
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,c,23.5,,,,4536
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,c,23.75,,,,4536
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,c,24.0,,,,4536
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,c,24.25,,,,4536
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,c,24.5,,,,4536
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,c,24.75,,,,4536
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,c,25.0,,,,4536
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,c,25.25,,,,4536
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,c,25.5,,,,4536
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,c,25.75,,,,4536
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,c,26.0,,,,4536
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,c,26.25,,,,4536
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,c,26.5,,,,4536
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,c,26.75,,,,4536
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,c,27.0,,,,4536
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,c,27.25,,,,4536
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,c,27.5,,,,4536
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,c,27.75,,,,4536
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,c,28.0,,,,4536
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,c,28.25,,,,4536
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,c,28.5,,,,4536
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,c,28.75,,,,4536
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,c,29.0,,,,4536
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,c,29.25,,,,4536
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,c,29.5,,,,4536
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,c,29.75,,,,4536
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,c,30.0,,,,4536
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,c,30.25,,,,4536
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,c,30.5,,,,4536
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,c,30.75,,,,4536
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,c,31.0,,,,4536
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,c,31.25,,,,4536
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,c,31.5,,,,4536
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,c,31.75,,,,4536
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,c,32.0,,,,4536
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,c,32.25,,,,4536
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,c,32.5,,,,4536
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,c,32.75,,,,4536
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,c,33.0,,,,4536
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,c,33.25,,,,4536
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,c,33.5,,,,4536
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,c,33.75,,,,4536
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,c,34.0,,,,4536
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,c,34.25,,,,4536
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,c,34.5,,,,4536
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,c,34.75,,,,4536
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,c,35.0,,,,4536
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,c,35.25,,,,4536
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,c,35.5,,,,4536
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,c,35.75,,,,4536
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,c,36.0,,,,4536
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,c,36.25,,,,4536
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,c,36.5,,,,4536
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,c,36.75,,,,4536
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,c,37.0,,,,4536
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,c,37.25,,,,4536
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,c,37.5,,,,4536
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,c,37.75,,,,4536
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,c,38.0,,,,4536
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,c,38.25,,,,4536
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,c,38.5,,,,4536
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,c,38.75,,,,4536
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,c,39.0,,,,4536
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,c,39.25,,,,4536
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,c,39.5,,,,4536
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,c,39.75,,,,4536
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,c,40.0,,,,4536
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,c,40.25,,,,4536
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,c,40.5,,,,4536
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,c,40.75,,,,4536
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,c,41.0,,,,4536
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,c,41.25,,,,4536
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,c,41.5,,,,4536
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,c,41.75,,,,4536
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,c,42.0,,,,4536
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,c,42.25,,,,4536
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,c,42.5,,,,4536
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,c,42.75,,,,4536
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,c,43.0,,,,4536
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,c,43.25,,,,4536
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,c,43.5,,,,4536
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,c,43.75,,,,4536
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,c,44.0,,,,4536
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,c,44.25,,,,4536
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,c,44.5,,,,4536
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,c,44.75,,,,4536
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,c,45.0,,,,4536
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,c,45.25,,,,4536
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,c,45.5,,,,4536
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,c,45.75,,,,4536
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,c,46.0,,,,4536
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,c,46.25,,,,4536
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,c,46.5,,,,4536
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,c,46.75,,,,4536
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,c,47.0,,,,4536
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,c,47.25,,,,4536
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,c,47.5,,,,4536
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,c,47.75,,,,4536
+Case 097,best tested pressure-based rule with all load nodes monitored,13696.25,c,48.0,,,,4536
+Case 097,P,4342.5,a,2.25,3,49,6.793380898848364,
+Case 097,P,4342.5,a,2.25,3,50,6.389794572436869,
+Case 097,P,4342.5,a,2.25,3,51,6.003444012090301,
+Case 097,P,4342.5,a,2.25,3,52,5.626802921601654,
+Case 097,P,4342.5,a,2.25,3,53,5.248758599205165,
+Case 097,P,4342.5,a,2.25,3,54,4.855692146860362,
+Case 097,P,4342.5,a,2.25,3,55,5.8449915244649535,
+Case 097,P,4342.5,a,2.25,3,56,5.4265982450039,
+Case 097,P,4342.5,a,2.25,3,57,5.132980564992112,
+Case 097,P,4342.5,a,2.25,3,58,4.857417759325925,
+Case 097,P,4342.5,a,2.25,3,59,4.458877168675923,
+Case 097,P,4342.5,a,2.25,3,60,4.189284151095886,
+Case 097,P,4342.5,a,2.25,3,61,5.13047538971975,
+Case 097,P,4342.5,a,2.25,3,62,4.708195501958653,
+Case 097,P,4342.5,a,2.25,3,63,4.541760123842469,
+Case 097,P,4342.5,a,2.25,3,64,4.315648015130789,
+Case 097,P,4342.5,a,2.25,3,65,4.156143712657621,
+Case 097,P,4342.5,a,2.25,3,66,3.8327367640831604,
+Case 097,P,4342.5,a,2.25,3,67,4.385484332339484,
+Case 097,P,4342.5,a,2.25,3,68,3.9588124169266594,
+Case 097,P,4342.5,a,2.25,3,69,3.9387148792360898,
+Case 097,P,4342.5,a,2.25,3,70,3.995878767947445,
+Case 097,P,4342.5,a,2.25,3,71,3.83285744444333,
+Case 097,P,4342.5,a,2.25,3,72,3.541137885003697,
+Case 097,P,4342.5,a,2.25,3,73,3.597312549890999,
+Case 097,P,4342.5,a,2.25,3,74,3.165126721377972,
+Case 097,P,4342.5,a,2.25,3,75,3.4376708579689987,
+Case 097,P,4342.5,a,2.25,3,76,3.678973528790535,
+Case 097,P,4342.5,a,2.25,3,77,3.6090881998879873,
+Case 097,P,4342.5,a,2.25,3,78,3.7535865656438605,
+Case 097,P,4342.5,a,2.25,3,79,2.7460703555192385,
+Case 097,P,4342.5,a,2.25,3,80,2.3614948654746346,
+Case 097,P,4342.5,a,2.25,3,81,3.0002680055075253,
+Case 097,P,4342.5,a,2.25,3,82,3.6139121393341362,
+Case 097,P,4342.5,a,2.25,3,83,3.938889961120204,
+Case 097,P,4342.5,a,2.25,3,84,2.624410870722776,
+Case 097,P,4342.5,a,2.25,3,85,1.8325755551081808,
+Case 097,P,4342.5,a,2.25,3,86,1.4340724733196868,
+Case 097,P,4342.5,a,2.25,3,87,3.349301598642406,
+Case 097,P,4342.5,a,2.25,3,88,3.997560341174869,
+Case 097,P,4342.5,a,2.25,3,89,2.7851821208552905,
+Case 097,P,4342.5,a,2.25,3,90,1.6993606794604958,
+Case 097,P,4342.5,a,2.25,3,91,6.658615994503897,
+Case 097,P,4342.5,a,2.25,3,92,6.243836769646647,
+Case 097,P,4342.5,a,2.25,3,93,5.898243516556318,
+Case 097,P,4342.5,a,2.25,3,94,5.569455682578484,
+Case 097,P,4342.5,a,2.25,3,95,5.2232289053663505,
+Case 097,P,4342.5,a,2.25,3,96,4.857769717606639,
+Case 097,P,4342.5,a,2.25,3,97,4.4959754304799056,
+Case 097,P,4342.5,a,2.25,3,98,5.959585870666636,
+Case 097,P,4342.5,a,2.25,3,99,5.541147262683223,
+Case 097,P,4342.5,a,2.25,3,100,5.308313081372745,
+Case 097,P,4342.5,a,2.25,3,101,5.094108015769008,
+Case 097,P,4342.5,a,2.25,3,102,4.815497627988184,
+Case 097,P,4342.5,a,2.25,3,103,4.479770226101816,
+Case 097,P,4342.5,a,2.25,3,104,4.188887462637063,
+Case 097,P,4342.5,a,2.25,3,105,5.234156355840417,
+Case 097,P,4342.5,a,2.25,3,106,4.81164918350815,
+Case 097,P,4342.5,a,2.25,3,107,4.722692370119953,
+Case 097,P,4342.5,a,2.25,3,108,4.662723656775866,
+Case 097,P,4342.5,a,2.25,3,109,4.460354145299239,
+Case 097,P,4342.5,a,2.25,3,110,4.153479985753818,
+Case 097,P,4342.5,a,2.25,3,111,3.9576281388188694,
+Case 097,P,4342.5,a,2.25,3,112,4.4731876295522,
+Case 097,P,4342.5,a,2.25,3,113,4.045978126324027,
+Case 097,P,4342.5,a,2.25,3,114,4.171797902074291,
+Case 097,P,4342.5,a,2.25,3,115,4.299487705470538,
+Case 097,P,4342.5,a,2.25,3,116,4.1815021297017205,
+Case 097,P,4342.5,a,2.25,3,117,3.90894635038046,
+Case 097,P,4342.5,a,2.25,3,118,3.559237991017212,
+Case 097,P,4342.5,a,2.25,3,119,3.6581174776309373,
+Case 097,P,4342.5,a,2.25,3,120,3.257759931730263,
+Case 097,P,4342.5,a,2.25,3,121,3.679525084700513,
+Case 097,P,4342.5,a,2.25,3,122,4.050815047984394,
+Case 097,P,4342.5,a,2.25,3,123,4.031669857883246,
+Case 097,P,4342.5,a,2.25,3,124,3.5184232572615217,
+Case 097,P,4342.5,a,2.25,3,125,2.6867229189269537,
+Case 097,P,4342.5,a,2.25,3,126,2.800588722610261,
+Case 097,P,4342.5,a,2.25,3,127,2.4058129866536464,
+Case 097,P,4342.5,a,2.25,3,128,3.3514467988151853,
+Case 097,P,4342.5,a,2.25,3,129,3.999692307466175,
+Case 097,P,4342.5,a,2.25,3,130,3.7443992485355384,
+Case 097,P,4342.5,a,2.25,3,131,2.668616690998029,
+Case 097,P,4342.5,a,2.25,3,132,1.7176376117525334,
+Case 097,P,4342.5,b,0.125,,,1.571667693323366,
+Case 097,P,4342.5,b,0.375,,,1.7507788906105426,
+Case 097,P,4342.5,b,0.625,,,1.4740783512398046,
+Case 097,P,4342.5,b,0.875,,,1.579581924206487,
+Case 097,P,4342.5,b,1.125,,,1.6712147407416804,
+Case 097,P,4342.5,b,1.375,,,1.7586907082386811,
+Case 097,P,4342.5,b,1.625,,,1.8325702555787589,
+Case 097,P,4342.5,b,1.875,,,1.900315635574981,
+Case 097,P,4342.5,b,2.125,,,1.9714318025798458,
+Case 097,P,4342.5,b,2.375,,,1.4340724733196868,
+Case 097,P,4342.5,b,2.625,,,1.508125246237449,
+Case 097,P,4342.5,b,2.875,,,1.592994051023018,
+Case 097,P,4342.5,b,3.125,,,1.6655311455763537,
+Case 097,P,4342.5,b,3.375,,,1.750938919143728,
+Case 097,P,4342.5,b,3.625,,,1.8136450503490071,
+Case 097,P,4342.5,b,3.875,,,1.875741862036965,
+Case 097,P,4342.5,b,4.125,,,1.9471651674703745,
+Case 097,P,4342.5,b,4.375,,,2.0105448509954313,
+Case 097,P,4342.5,b,4.625,,,2.069412100060492,
+Case 097,P,4342.5,b,4.875,,,2.1463926955679478,
+Case 097,P,4342.5,b,5.125,,,2.23001750247668,
+Case 097,P,4342.5,b,5.375,,,2.310364236948309,
+Case 097,P,4342.5,b,5.625,,,2.4102408219577787,
+Case 097,P,4342.5,b,5.875,,,2.4951426186890053,
+Case 097,P,4342.5,b,6.125,,,1.4641343901546802,
+Case 097,P,4342.5,b,6.375,,,1.5960105272614706,
+Case 097,P,4342.5,b,6.625,,,1.7022251933453545,
+Case 097,P,4342.5,b,6.875,,,1.8183829644906984,
+Case 097,P,4342.5,b,7.125,,,1.9245781880007515,
+Case 097,P,4342.5,b,7.375,,,2.0353821766072175,
+Case 097,P,4342.5,b,7.625,,,2.154009084279496,
+Case 097,P,4342.5,b,7.875,,,2.2603098292344064,
+Case 097,P,4342.5,b,8.125,,,2.36240710933419,
+Case 097,P,4342.5,b,8.375,,,2.460642058432498,
+Case 097,P,4342.5,b,8.625,,,2.562973299790681,
+Case 097,P,4342.5,b,8.875,,,2.65633648558358,
+Case 097,P,4342.5,b,9.125,,,2.7582252555629663,
+Case 097,P,4342.5,b,9.375,,,2.835534514252536,
+Case 097,P,4342.5,b,9.625,,,1.4530672000554836,
+Case 097,P,4342.5,b,9.875,,,1.5886584329233941,
+Case 097,P,4342.5,b,10.125,,,1.7304631237041128,
+Case 097,P,4342.5,b,10.375,,,1.853352599066168,
+Case 097,P,4342.5,b,10.625,,,2.0198161616439103,
+Case 097,P,4342.5,b,10.875,,,2.149802871084704,
+Case 097,P,4342.5,b,11.125,,,2.2915355338221017,
+Case 097,P,4342.5,b,11.375,,,2.412633482217982,
+Case 097,P,4342.5,b,11.625,,,2.5459986907936725,
+Case 097,P,4342.5,b,11.875,,,2.6398883510729365,
+Case 097,P,4342.5,b,12.125,,,2.7224185250856405,
+Case 097,P,4342.5,b,12.375,,,2.815999426141512,
+Case 097,P,4342.5,b,12.625,,,2.8940737812308224,
+Case 097,P,4342.5,b,12.875,,,2.9668106156275647,
+Case 097,P,4342.5,b,13.125,,,3.0483078446093197,
+Case 097,P,4342.5,b,13.375,,,3.120930251713237,
+Case 097,P,4342.5,b,13.625,,,3.1913458178528984,
+Case 097,P,4342.5,b,13.875,,,3.2700630305304,
+Case 097,P,4342.5,b,14.125,,,3.3154172780410227,
+Case 097,P,4342.5,b,14.375,,,3.383190022115823,
+Case 097,P,4342.5,b,14.625,,,3.4424968655502943,
+Case 097,P,4342.5,b,14.875,,,3.4966062035832848,
+Case 097,P,4342.5,b,15.125,,,3.537065308673757,
+Case 097,P,4342.5,b,15.375,,,3.602793200584739,
+Case 097,P,4342.5,b,15.625,,,3.6427773754835755,
+Case 097,P,4342.5,b,15.875,,,3.7122119871721724,
+Case 097,P,4342.5,b,16.125,,,3.7523602196216608,
+Case 097,P,4342.5,b,16.375,,,3.812796592558781,
+Case 097,P,4342.5,b,16.625,,,3.8607208068332346,
+Case 097,P,4342.5,b,16.875,,,3.9154288399847386,
+Case 097,P,4342.5,b,17.125,,,3.9734931919823233,
+Case 097,P,4342.5,b,17.375,,,4.0206206919310095,
+Case 097,P,4342.5,b,17.625,,,4.08943451388471,
+Case 097,P,4342.5,b,17.875,,,4.132569501198445,
+Case 097,P,4342.5,b,18.125,,,4.200984126369817,
+Case 097,P,4342.5,b,18.375,,,4.252832392661492,
+Case 097,P,4342.5,b,18.625,,,4.312576025936038,
+Case 097,P,4342.5,b,18.875,,,4.350683686130753,
+Case 097,P,4342.5,b,19.125,,,4.409648088493801,
+Case 097,P,4342.5,b,19.375,,,4.408041639730163,
+Case 097,P,4342.5,b,19.625,,,4.464642123872321,
+Case 097,P,4342.5,b,19.875,,,4.478717426934735,
+Case 097,P,4342.5,b,20.125,,,4.511970396234943,
+Case 097,P,4342.5,b,20.375,,,4.547439363332731,
+Case 097,P,4342.5,b,20.625,,,4.5446979931340525,
+Case 097,P,4342.5,b,20.875,,,4.599730023854432,
+Case 097,P,4342.5,b,21.125,,,4.6227988428505356,
+Case 097,P,4342.5,b,21.375,,,4.642796407960308,
+Case 097,P,4342.5,b,21.625,,,4.663145264938596,
+Case 097,P,4342.5,b,21.875,,,4.685642592811112,
+Case 097,P,4342.5,b,22.125,,,4.7076855571178085,
+Case 097,P,4342.5,b,22.375,,,4.744243306009406,
+Case 097,P,4342.5,b,22.625,,,4.73320343084304,
+Case 097,P,4342.5,b,22.875,,,4.76091594357642,
+Case 097,P,4342.5,b,23.125,,,4.775156653071197,
+Case 097,P,4342.5,b,23.375,,,4.80440267531817,
+Case 097,P,4342.5,b,23.625,,,4.818902807683779,
+Case 097,P,4342.5,b,23.875,,,4.825877575629894,
+Case 097,P,4342.5,b,24.125,,,4.831944123508169,
+Case 097,P,4342.5,b,24.375,,,4.857484000258414,
+Case 097,P,4342.5,b,24.625,,,4.856912853523149,
+Case 097,P,4342.5,b,24.875,,,4.873912270980111,
+Case 097,P,4342.5,b,25.125,,,4.887647777339555,
+Case 097,P,4342.5,b,25.375,,,4.887501857198428,
+Case 097,P,4342.5,b,25.625,,,4.912553136235841,
+Case 097,P,4342.5,b,25.875,,,4.907676734005446,
+Case 097,P,4342.5,b,26.125,,,4.926213897900097,
+Case 097,P,4342.5,b,26.375,,,4.909453932850765,
+Case 097,P,4342.5,b,26.625,,,4.9454968987327,
+Case 097,P,4342.5,b,26.875,,,4.943350818945887,
+Case 097,P,4342.5,b,27.125,,,4.941056583915654,
+Case 097,P,4342.5,b,27.375,,,4.937787276447202,
+Case 097,P,4342.5,b,27.625,,,4.9470185373473,
+Case 097,P,4342.5,b,27.875,,,4.961418634789415,
+Case 097,P,4342.5,b,28.125,,,4.952907265524063,
+Case 097,P,4342.5,b,28.375,,,4.958789282149809,
+Case 097,P,4342.5,b,28.625,,,4.95356907586769,
+Case 097,P,4342.5,b,28.875,,,4.984245565942739,
+Case 097,P,4342.5,b,29.125,,,4.980221624993942,
+Case 097,P,4342.5,b,29.375,,,4.981440754767725,
+Case 097,P,4342.5,b,29.625,,,4.9703759623403165,
+Case 097,P,4342.5,b,29.875,,,4.985734121465281,
+Case 097,P,4342.5,b,30.125,,,4.993136193583009,
+Case 097,P,4342.5,b,30.375,,,4.994535069696574,
+Case 097,P,4342.5,b,30.625,,,5.0035030315894256,
+Case 097,P,4342.5,b,30.875,,,4.995153044065234,
+Case 097,P,4342.5,b,31.125,,,4.99790108067762,
+Case 097,P,4342.5,b,31.375,,,5.00280221733771,
+Case 097,P,4342.5,b,31.625,,,5.006740610522838,
+Case 097,P,4342.5,b,31.875,,,5.005354666238477,
+Case 097,P,4342.5,b,32.125,,,5.0092614012975964,
+Case 097,P,4342.5,b,32.375,,,4.998243760418683,
+Case 097,P,4342.5,b,32.625,,,5.008328352134899,
+Case 097,P,4342.5,b,32.875,,,5.026957703232455,
+Case 097,P,4342.5,b,33.125,,,5.004090937541263,
+Case 097,P,4342.5,b,33.375,,,5.003094519717558,
+Case 097,P,4342.5,b,33.625,,,5.022712927148927,
+Case 097,P,4342.5,b,33.875,,,5.027910109473495,
+Case 097,P,4342.5,b,34.125,,,5.018238253828857,
+Case 097,P,4342.5,b,34.375,,,5.016745603532268,
+Case 097,P,4342.5,b,34.625,,,5.021813916458055,
+Case 097,P,4342.5,b,34.875,,,5.002488868630546,
+Case 097,P,4342.5,b,35.125,,,5.026479018087522,
+Case 097,P,4342.5,b,35.375,,,5.020811627704969,
+Case 097,P,4342.5,b,35.625,,,5.0127365610126855,
+Case 097,P,4342.5,b,35.875,,,5.024556044518992,
+Case 097,P,4342.5,b,36.125,,,5.020811852145165,
+Case 097,P,4342.5,b,36.375,,,5.017664126976365,
+Case 097,P,4342.5,b,36.625,,,5.023089178030296,
+Case 097,P,4342.5,b,36.875,,,5.017611311926833,
+Case 097,P,4342.5,b,37.125,,,5.01670276798228,
+Case 097,P,4342.5,b,37.375,,,5.022360627482706,
+Case 097,P,4342.5,b,37.625,,,5.02017282311082,
+Case 097,P,4342.5,b,37.875,,,5.0243830559269,
+Case 097,P,4342.5,b,38.125,,,5.019829077040323,
+Case 097,P,4342.5,b,38.375,,,5.021736469439073,
+Case 097,P,4342.5,b,38.625,,,5.024634012548746,
+Case 097,P,4342.5,b,38.875,,,5.017686904863092,
+Case 097,P,4342.5,b,39.125,,,5.026508011378007,
+Case 097,P,4342.5,b,39.375,,,5.014221079724546,
+Case 097,P,4342.5,b,39.625,,,5.024471356233446,
+Case 097,P,4342.5,b,39.875,,,5.021828969948173,
+Case 097,P,4342.5,b,40.125,,,5.013102410606707,
+Case 097,P,4342.5,b,40.375,,,5.0269481652742884,
+Case 097,P,4342.5,b,40.625,,,5.023711478558511,
+Case 097,P,4342.5,b,40.875,,,5.014691611094409,
+Case 097,P,4342.5,b,41.125,,,5.039773757437124,
+Case 097,P,4342.5,b,41.375,,,5.018015775375873,
+Case 097,P,4342.5,b,41.625,,,5.003165857296802,
+Case 097,P,4342.5,b,41.875,,,5.036044032811752,
+Case 097,P,4342.5,b,42.125,,,5.015941320392697,
+Case 097,P,4342.5,b,42.375,,,5.015424918687197,
+Case 097,P,4342.5,b,42.625,,,5.03090595560773,
+Case 097,P,4342.5,b,42.875,,,5.033070264964661,
+Case 097,P,4342.5,b,43.125,,,5.0115109240878315,
+Case 097,P,4342.5,b,43.375,,,5.015529560297327,
+Case 097,P,4342.5,b,43.625,,,5.028470470348833,
+Case 097,P,4342.5,b,43.875,,,5.022689809690987,
+Case 097,P,4342.5,b,44.125,,,5.032564849496536,
+Case 097,P,4342.5,b,44.375,,,5.024788146515811,
+Case 097,P,4342.5,b,44.625,,,5.028992358531556,
+Case 097,P,4342.5,b,44.875,,,5.0423908138375655,
+Case 097,P,4342.5,b,45.125,,,5.025770655649405,
+Case 097,P,4342.5,b,45.375,,,5.021758306248712,
+Case 097,P,4342.5,b,45.625,,,5.043087354935307,
+Case 097,P,4342.5,b,45.875,,,5.0333484289133965,
+Case 097,P,4342.5,b,46.125,,,5.0347869315452645,
+Case 097,P,4342.5,b,46.375,,,5.040639319688662,
+Case 097,P,4342.5,b,46.625,,,5.018503583316046,
+Case 097,P,4342.5,b,46.875,,,5.041464391380847,
+Case 097,P,4342.5,b,47.125,,,5.0354191071344,
+Case 097,P,4342.5,b,47.375,,,5.033337616144215,
+Case 097,P,4342.5,b,47.625,,,5.027641747849279,
+Case 097,P,4342.5,b,47.875,,,5.035561215120817,
+Case 097,P,4342.5,c,0.0,,,,3139
+Case 097,P,4342.5,c,0.25,,,,3139
+Case 097,P,4342.5,c,0.5,,,,3587
+Case 097,P,4342.5,c,0.75,,,,3587
+Case 097,P,4342.5,c,1.0,,,,3587
+Case 097,P,4342.5,c,1.25,,,,3587
+Case 097,P,4342.5,c,1.5,,,,3587
+Case 097,P,4342.5,c,1.75,,,,3587
+Case 097,P,4342.5,c,2.0,,,,3587
+Case 097,P,4342.5,c,2.25,,,,3951
+Case 097,P,4342.5,c,2.5,,,,3951
+Case 097,P,4342.5,c,2.75,,,,3951
+Case 097,P,4342.5,c,3.0,,,,3951
+Case 097,P,4342.5,c,3.25,,,,3951
+Case 097,P,4342.5,c,3.5,,,,3951
+Case 097,P,4342.5,c,3.75,,,,3951
+Case 097,P,4342.5,c,4.0,,,,3951
+Case 097,P,4342.5,c,4.25,,,,3951
+Case 097,P,4342.5,c,4.5,,,,3951
+Case 097,P,4342.5,c,4.75,,,,3951
+Case 097,P,4342.5,c,5.0,,,,3951
+Case 097,P,4342.5,c,5.25,,,,3951
+Case 097,P,4342.5,c,5.5,,,,3951
+Case 097,P,4342.5,c,5.75,,,,3951
+Case 097,P,4342.5,c,6.0,,,,4224
+Case 097,P,4342.5,c,6.25,,,,4224
+Case 097,P,4342.5,c,6.5,,,,4224
+Case 097,P,4342.5,c,6.75,,,,4224
+Case 097,P,4342.5,c,7.0,,,,4224
+Case 097,P,4342.5,c,7.25,,,,4224
+Case 097,P,4342.5,c,7.5,,,,4224
+Case 097,P,4342.5,c,7.75,,,,4224
+Case 097,P,4342.5,c,8.0,,,,4224
+Case 097,P,4342.5,c,8.25,,,,4224
+Case 097,P,4342.5,c,8.5,,,,4224
+Case 097,P,4342.5,c,8.75,,,,4224
+Case 097,P,4342.5,c,9.0,,,,4224
+Case 097,P,4342.5,c,9.25,,,,4224
+Case 097,P,4342.5,c,9.5,,,,4536
+Case 097,P,4342.5,c,9.75,,,,4536
+Case 097,P,4342.5,c,10.0,,,,4536
+Case 097,P,4342.5,c,10.25,,,,4536
+Case 097,P,4342.5,c,10.5,,,,4536
+Case 097,P,4342.5,c,10.75,,,,4536
+Case 097,P,4342.5,c,11.0,,,,4536
+Case 097,P,4342.5,c,11.25,,,,4536
+Case 097,P,4342.5,c,11.5,,,,4536
+Case 097,P,4342.5,c,11.75,,,,4536
+Case 097,P,4342.5,c,12.0,,,,4536
+Case 097,P,4342.5,c,12.25,,,,4536
+Case 097,P,4342.5,c,12.5,,,,4536
+Case 097,P,4342.5,c,12.75,,,,4536
+Case 097,P,4342.5,c,13.0,,,,4536
+Case 097,P,4342.5,c,13.25,,,,4536
+Case 097,P,4342.5,c,13.5,,,,4536
+Case 097,P,4342.5,c,13.75,,,,4536
+Case 097,P,4342.5,c,14.0,,,,4536
+Case 097,P,4342.5,c,14.25,,,,4536
+Case 097,P,4342.5,c,14.5,,,,4536
+Case 097,P,4342.5,c,14.75,,,,4536
+Case 097,P,4342.5,c,15.0,,,,4536
+Case 097,P,4342.5,c,15.25,,,,4536
+Case 097,P,4342.5,c,15.5,,,,4536
+Case 097,P,4342.5,c,15.75,,,,4536
+Case 097,P,4342.5,c,16.0,,,,4536
+Case 097,P,4342.5,c,16.25,,,,4536
+Case 097,P,4342.5,c,16.5,,,,4536
+Case 097,P,4342.5,c,16.75,,,,4536
+Case 097,P,4342.5,c,17.0,,,,4536
+Case 097,P,4342.5,c,17.25,,,,4536
+Case 097,P,4342.5,c,17.5,,,,4536
+Case 097,P,4342.5,c,17.75,,,,4536
+Case 097,P,4342.5,c,18.0,,,,4536
+Case 097,P,4342.5,c,18.25,,,,4536
+Case 097,P,4342.5,c,18.5,,,,4536
+Case 097,P,4342.5,c,18.75,,,,4536
+Case 097,P,4342.5,c,19.0,,,,4536
+Case 097,P,4342.5,c,19.25,,,,4536
+Case 097,P,4342.5,c,19.5,,,,4536
+Case 097,P,4342.5,c,19.75,,,,4536
+Case 097,P,4342.5,c,20.0,,,,4536
+Case 097,P,4342.5,c,20.25,,,,4536
+Case 097,P,4342.5,c,20.5,,,,4536
+Case 097,P,4342.5,c,20.75,,,,4536
+Case 097,P,4342.5,c,21.0,,,,4536
+Case 097,P,4342.5,c,21.25,,,,4536
+Case 097,P,4342.5,c,21.5,,,,4536
+Case 097,P,4342.5,c,21.75,,,,4536
+Case 097,P,4342.5,c,22.0,,,,4536
+Case 097,P,4342.5,c,22.25,,,,4536
+Case 097,P,4342.5,c,22.5,,,,4536
+Case 097,P,4342.5,c,22.75,,,,4536
+Case 097,P,4342.5,c,23.0,,,,4536
+Case 097,P,4342.5,c,23.25,,,,4536
+Case 097,P,4342.5,c,23.5,,,,4536
+Case 097,P,4342.5,c,23.75,,,,4536
+Case 097,P,4342.5,c,24.0,,,,4536
+Case 097,P,4342.5,c,24.25,,,,4536
+Case 097,P,4342.5,c,24.5,,,,4536
+Case 097,P,4342.5,c,24.75,,,,4536
+Case 097,P,4342.5,c,25.0,,,,4536
+Case 097,P,4342.5,c,25.25,,,,4536
+Case 097,P,4342.5,c,25.5,,,,4536
+Case 097,P,4342.5,c,25.75,,,,4536
+Case 097,P,4342.5,c,26.0,,,,4536
+Case 097,P,4342.5,c,26.25,,,,4536
+Case 097,P,4342.5,c,26.5,,,,4536
+Case 097,P,4342.5,c,26.75,,,,4536
+Case 097,P,4342.5,c,27.0,,,,4536
+Case 097,P,4342.5,c,27.25,,,,4536
+Case 097,P,4342.5,c,27.5,,,,4536
+Case 097,P,4342.5,c,27.75,,,,4536
+Case 097,P,4342.5,c,28.0,,,,4536
+Case 097,P,4342.5,c,28.25,,,,4536
+Case 097,P,4342.5,c,28.5,,,,4536
+Case 097,P,4342.5,c,28.75,,,,4536
+Case 097,P,4342.5,c,29.0,,,,4536
+Case 097,P,4342.5,c,29.25,,,,4536
+Case 097,P,4342.5,c,29.5,,,,4536
+Case 097,P,4342.5,c,29.75,,,,4536
+Case 097,P,4342.5,c,30.0,,,,4536
+Case 097,P,4342.5,c,30.25,,,,4536
+Case 097,P,4342.5,c,30.5,,,,4536
+Case 097,P,4342.5,c,30.75,,,,4536
+Case 097,P,4342.5,c,31.0,,,,4536
+Case 097,P,4342.5,c,31.25,,,,4536
+Case 097,P,4342.5,c,31.5,,,,4536
+Case 097,P,4342.5,c,31.75,,,,4536
+Case 097,P,4342.5,c,32.0,,,,4536
+Case 097,P,4342.5,c,32.25,,,,4536
+Case 097,P,4342.5,c,32.5,,,,4536
+Case 097,P,4342.5,c,32.75,,,,4536
+Case 097,P,4342.5,c,33.0,,,,4536
+Case 097,P,4342.5,c,33.25,,,,4536
+Case 097,P,4342.5,c,33.5,,,,4536
+Case 097,P,4342.5,c,33.75,,,,4536
+Case 097,P,4342.5,c,34.0,,,,4536
+Case 097,P,4342.5,c,34.25,,,,4536
+Case 097,P,4342.5,c,34.5,,,,4536
+Case 097,P,4342.5,c,34.75,,,,4536
+Case 097,P,4342.5,c,35.0,,,,4536
+Case 097,P,4342.5,c,35.25,,,,4536
+Case 097,P,4342.5,c,35.5,,,,4536
+Case 097,P,4342.5,c,35.75,,,,4536
+Case 097,P,4342.5,c,36.0,,,,4536
+Case 097,P,4342.5,c,36.25,,,,4536
+Case 097,P,4342.5,c,36.5,,,,4536
+Case 097,P,4342.5,c,36.75,,,,4536
+Case 097,P,4342.5,c,37.0,,,,4536
+Case 097,P,4342.5,c,37.25,,,,4536
+Case 097,P,4342.5,c,37.5,,,,4536
+Case 097,P,4342.5,c,37.75,,,,4536
+Case 097,P,4342.5,c,38.0,,,,4536
+Case 097,P,4342.5,c,38.25,,,,4536
+Case 097,P,4342.5,c,38.5,,,,4536
+Case 097,P,4342.5,c,38.75,,,,4536
+Case 097,P,4342.5,c,39.0,,,,4536
+Case 097,P,4342.5,c,39.25,,,,4536
+Case 097,P,4342.5,c,39.5,,,,4536
+Case 097,P,4342.5,c,39.75,,,,4536
+Case 097,P,4342.5,c,40.0,,,,4536
+Case 097,P,4342.5,c,40.25,,,,4536
+Case 097,P,4342.5,c,40.5,,,,4536
+Case 097,P,4342.5,c,40.75,,,,4536
+Case 097,P,4342.5,c,41.0,,,,4536
+Case 097,P,4342.5,c,41.25,,,,4536
+Case 097,P,4342.5,c,41.5,,,,4536
+Case 097,P,4342.5,c,41.75,,,,4536
+Case 097,P,4342.5,c,42.0,,,,4536
+Case 097,P,4342.5,c,42.25,,,,4536
+Case 097,P,4342.5,c,42.5,,,,4536
+Case 097,P,4342.5,c,42.75,,,,4536
+Case 097,P,4342.5,c,43.0,,,,4536
+Case 097,P,4342.5,c,43.25,,,,4536
+Case 097,P,4342.5,c,43.5,,,,4536
+Case 097,P,4342.5,c,43.75,,,,4536
+Case 097,P,4342.5,c,44.0,,,,4536
+Case 097,P,4342.5,c,44.25,,,,4536
+Case 097,P,4342.5,c,44.5,,,,4536
+Case 097,P,4342.5,c,44.75,,,,4536
+Case 097,P,4342.5,c,45.0,,,,4536
+Case 097,P,4342.5,c,45.25,,,,4536
+Case 097,P,4342.5,c,45.5,,,,4536
+Case 097,P,4342.5,c,45.75,,,,4536
+Case 097,P,4342.5,c,46.0,,,,4536
+Case 097,P,4342.5,c,46.25,,,,4536
+Case 097,P,4342.5,c,46.5,,,,4536
+Case 097,P,4342.5,c,46.75,,,,4536
+Case 097,P,4342.5,c,47.0,,,,4536
+Case 097,P,4342.5,c,47.25,,,,4536
+Case 097,P,4342.5,c,47.5,,,,4536
+Case 097,P,4342.5,c,47.75,,,,4536
+Case 097,P,4342.5,c,48.0,,,,4536

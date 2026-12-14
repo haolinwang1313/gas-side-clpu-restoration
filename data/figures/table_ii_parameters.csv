@@ -1,0 +1,3 @@
+system,WI_median_oversizing,IL_median_oversizing,short_time_constant_h,nominal_time_constant_h,long_time_constant_h,design_c,event_c,electric_peak_ratio,shortest_plateau_min,longest_plateau_min,decay_per_s,non_heating_kw,regulator_kpa,p_min_kpa,friction,roughness_mm,temperature_k,closing_limit,head_limit_ratio,v_min_pu,source_pu
+33,2.1,2.79,7,27,47,-5.56,-26.8,2.5,90,150,0.0005,0.64,7,1.4,Colebrook,0.1,283.15,2,1.15,0.91,1.05
+123,2.1,2.79,7,27,47,-5.56,-26.8,2.5,90,150,0.0005,0.64,7,1.4,Colebrook,0.1,283.15,2,1.1,0.95,1.05

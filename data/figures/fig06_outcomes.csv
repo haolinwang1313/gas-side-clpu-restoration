@@ -1,0 +1,111 @@
+panel,case_id,correspondence,feeder_limits,outage_h,configuration,r1,r2,r3,outcome,dot
+a,Case 001,aligned,off,2,,0.25,,,electric-only safe,False
+a,Case 007,aligned,off,8,,0.25,,,default pressure-based rule suffices,False
+a,Case 013,aligned,off,24,,0.25,,,"P passes, defaults fail",False
+a,Case 019,aligned,off,2,,0.35,,,"P passes, defaults fail",False
+a,Case 025,aligned,off,8,,0.35,,,"P passes, defaults fail",True
+a,Case 031,aligned,off,24,,0.35,,,"P passes, defaults fail",True
+a,Case 037,aligned,off,2,,0.5,,,infeasible,False
+a,Case 043,aligned,off,8,,0.5,,,infeasible,False
+a,Case 049,aligned,off,24,,0.5,,,infeasible,False
+a,Case 002,aligned,on,2,,0.25,,,electric-only safe,False
+a,Case 008,aligned,on,8,,0.25,,,electric-only safe,False
+a,Case 014,aligned,on,24,,0.25,,,electric-only safe,False
+a,Case 020,aligned,on,2,,0.35,,,electric-only safe,False
+a,Case 026,aligned,on,8,,0.35,,,electric-only safe,False
+a,Case 032,aligned,on,24,,0.35,,,"P passes, defaults fail",True
+a,Case 038,aligned,on,2,,0.5,,,infeasible,False
+a,Case 044,aligned,on,8,,0.5,,,infeasible,False
+a,Case 050,aligned,on,24,,0.5,,,infeasible,False
+a,Case 003,reverse,off,2,,0.25,,,electric-only safe,False
+a,Case 009,reverse,off,8,,0.25,,,default time-based rule suffices,False
+a,Case 015,reverse,off,24,,0.25,,,"P passes, defaults fail",False
+a,Case 021,reverse,off,2,,0.35,,,default time-based rule suffices,False
+a,Case 027,reverse,off,8,,0.35,,,"P passes, defaults fail",False
+a,Case 033,reverse,off,24,,0.35,,,"P passes, defaults fail",False
+a,Case 039,reverse,off,2,,0.5,,,"P passes, defaults fail",False
+a,Case 045,reverse,off,8,,0.5,,,"P passes, defaults fail",True
+a,Case 051,reverse,off,24,,0.5,,,infeasible,False
+a,Case 004,reverse,on,2,,0.25,,,electric-only safe,False
+a,Case 010,reverse,on,8,,0.25,,,electric-only safe,False
+a,Case 016,reverse,on,24,,0.25,,,electric-only safe,False
+a,Case 022,reverse,on,2,,0.35,,,electric-only safe,False
+a,Case 028,reverse,on,8,,0.35,,,electric-only safe,False
+a,Case 034,reverse,on,24,,0.35,,,"P passes, defaults fail",False
+a,Case 040,reverse,on,2,,0.5,,,"P passes, defaults fail",False
+a,Case 046,reverse,on,8,,0.5,,,"P passes, defaults fail",True
+a,Case 052,reverse,on,24,,0.5,,,infeasible,False
+a,Case 005,shuffled,off,2,,0.25,,,electric-only safe,False
+a,Case 011,shuffled,off,8,,0.25,,,default time-based rule suffices,False
+a,Case 017,shuffled,off,24,,0.25,,,default pressure-based rule suffices,False
+a,Case 023,shuffled,off,2,,0.35,,,default time-based rule suffices,False
+a,Case 029,shuffled,off,8,,0.35,,,"P passes, defaults fail",False
+a,Case 035,shuffled,off,24,,0.35,,,"P passes, defaults fail",False
+a,Case 041,shuffled,off,2,,0.5,,,"P passes, defaults fail",False
+a,Case 047,shuffled,off,8,,0.5,,,"P passes, defaults fail",False
+a,Case 053,shuffled,off,24,,0.5,,,"P passes, defaults fail",False
+a,Case 006,shuffled,on,2,,0.25,,,electric-only safe,False
+a,Case 012,shuffled,on,8,,0.25,,,electric-only safe,False
+a,Case 018,shuffled,on,24,,0.25,,,electric-only safe,False
+a,Case 024,shuffled,on,2,,0.35,,,electric-only safe,False
+a,Case 030,shuffled,on,8,,0.35,,,electric-only safe,False
+a,Case 036,shuffled,on,24,,0.35,,,electric-only safe,False
+a,Case 042,shuffled,on,2,,0.5,,,electric-only safe,False
+a,Case 048,shuffled,on,8,,0.5,,,electric-only safe,False
+a,Case 054,shuffled,on,24,,0.5,,,"P passes, defaults fail",True
+b,Case 067,zoned,off,8,C1,0.15,0.15,0.25,default pressure-based rule suffices,False
+b,Case 069,zoned,off,24,C1,0.15,0.15,0.25,"P passes, defaults fail",False
+b,Case 083,zoned,off,8,C2,0.15,0.15,0.35,"P passes, defaults fail",False
+b,Case 085,zoned,off,24,C2,0.15,0.15,0.35,infeasible,False
+b,Case 075,zoned,off,8,C3,0.25,0.25,0.25,default pressure-based rule suffices,False
+b,Case 077,zoned,off,24,C3,0.25,0.25,0.25,"P passes, defaults fail",True
+b,Case 099,zoned,off,8,C4,0.15,0.15,0.5,infeasible,False
+b,Case 101,zoned,off,24,C4,0.15,0.15,0.5,infeasible,False
+b,Case 115,zoned,off,8,C5,0.15,0.35,0.5,infeasible,False
+b,Case 117,zoned,off,24,C5,0.15,0.35,0.5,infeasible,False
+b,Case 091,zoned,off,8,C6,0.35,0.35,0.35,"P passes, defaults fail",True
+b,Case 093,zoned,off,24,C6,0.35,0.35,0.35,infeasible,False
+b,Case 107,zoned,off,8,C7,0.5,0.5,0.5,infeasible,False
+b,Case 109,zoned,off,24,C7,0.5,0.5,0.5,infeasible,False
+b,Case 068,zoned,on,8,C1,0.15,0.15,0.25,electric-only safe,False
+b,Case 070,zoned,on,24,C1,0.15,0.15,0.25,"P passes, defaults fail",True
+b,Case 084,zoned,on,8,C2,0.15,0.15,0.35,"P passes, defaults fail",True
+b,Case 086,zoned,on,24,C2,0.15,0.15,0.35,infeasible,False
+b,Case 076,zoned,on,8,C3,0.25,0.25,0.25,electric-only safe,False
+b,Case 078,zoned,on,24,C3,0.25,0.25,0.25,"P passes, defaults fail",True
+b,Case 100,zoned,on,8,C4,0.15,0.15,0.5,infeasible,False
+b,Case 102,zoned,on,24,C4,0.15,0.15,0.5,infeasible,False
+b,Case 116,zoned,on,8,C5,0.15,0.35,0.5,infeasible,False
+b,Case 118,zoned,on,24,C5,0.15,0.35,0.5,infeasible,False
+b,Case 092,zoned,on,8,C6,0.35,0.35,0.35,"P passes, defaults fail",True
+b,Case 094,zoned,on,24,C6,0.35,0.35,0.35,infeasible,False
+b,Case 108,zoned,on,8,C7,0.5,0.5,0.5,infeasible,False
+b,Case 110,zoned,on,24,C7,0.5,0.5,0.5,infeasible,False
+b,Case 071,crossed,off,8,C1,0.15,0.15,0.25,default time-based rule suffices,False
+b,Case 073,crossed,off,24,C1,0.15,0.15,0.25,default pressure-based rule suffices,False
+b,Case 087,crossed,off,8,C2,0.15,0.15,0.35,"P passes, defaults fail",False
+b,Case 089,crossed,off,24,C2,0.15,0.15,0.35,"P passes, defaults fail",False
+b,Case 079,crossed,off,8,C3,0.25,0.25,0.25,default time-based rule suffices,False
+b,Case 081,crossed,off,24,C3,0.25,0.25,0.25,default pressure-based rule suffices,False
+b,Case 103,crossed,off,8,C4,0.15,0.15,0.5,"P passes, defaults fail",True
+b,Case 105,crossed,off,24,C4,0.15,0.15,0.5,"P passes, defaults fail",True
+b,Case 119,crossed,off,8,C5,0.15,0.35,0.5,"P passes, defaults fail",True
+b,Case 121,crossed,off,24,C5,0.15,0.35,0.5,"P passes, defaults fail",True
+b,Case 095,crossed,off,8,C6,0.35,0.35,0.35,"P passes, defaults fail",False
+b,Case 097,crossed,off,24,C6,0.35,0.35,0.35,"P passes, defaults fail",False
+b,Case 111,crossed,off,8,C7,0.5,0.5,0.5,"P passes, defaults fail",True
+b,Case 113,crossed,off,24,C7,0.5,0.5,0.5,"P passes, defaults fail",True
+b,Case 072,crossed,on,8,C1,0.15,0.15,0.25,electric-only safe,False
+b,Case 074,crossed,on,24,C1,0.15,0.15,0.25,electric-only safe,False
+b,Case 088,crossed,on,8,C2,0.15,0.15,0.35,electric-only safe,False
+b,Case 090,crossed,on,24,C2,0.15,0.15,0.35,"P passes, defaults fail",True
+b,Case 080,crossed,on,8,C3,0.25,0.25,0.25,electric-only safe,False
+b,Case 082,crossed,on,24,C3,0.25,0.25,0.25,electric-only safe,False
+b,Case 104,crossed,on,8,C4,0.15,0.15,0.5,"P passes, defaults fail",True
+b,Case 106,crossed,on,24,C4,0.15,0.15,0.5,"P passes, defaults fail",True
+b,Case 120,crossed,on,8,C5,0.15,0.35,0.5,"P passes, defaults fail",True
+b,Case 122,crossed,on,24,C5,0.15,0.35,0.5,"P passes, defaults fail",True
+b,Case 096,crossed,on,8,C6,0.35,0.35,0.35,electric-only safe,False
+b,Case 098,crossed,on,24,C6,0.35,0.35,0.35,"P passes, defaults fail",True
+b,Case 112,crossed,on,8,C7,0.5,0.5,0.5,"P passes, defaults fail",True
+b,Case 114,crossed,on,24,C7,0.5,0.5,0.5,"P passes, defaults fail",True

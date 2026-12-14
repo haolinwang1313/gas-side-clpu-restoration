@@ -1,0 +1,10 @@
+system,r,correspondence,electric_sequences,enumeration_ens_kwh,milp_status,milp_ens_kwh
+123,0.35,crossed,34664,305.0,Optimal,305.0
+123,0.5,crossed,34664,305.0,Optimal,305.0
+123,0.5,zoned,34664,,Infeasible,
+33,0.15,aligned,1523,1390.0,Optimal,1390.0
+33,0.15,reverse,1523,1390.0,Optimal,1390.0
+33,0.25,aligned,1523,1390.0,Optimal,1390.0
+33,0.25,reverse,1523,1390.0,Optimal,1390.0
+33,0.5,aligned,1523,1650.0,Optimal,1650.0
+33,0.5,reverse,1523,,Infeasible,

@@ -1,0 +1,385 @@
+case_id,method,feeder_limits,critical_load,outcome,segment_count,max_shortfall_kpa,values_received
+Case 067,best tested pressure-based rule with 3 monitors per zone,off,False,compliant,12,0.0,39
+Case 067,best tested pressure-based rule with all load nodes monitored,off,False,compliant,12,0.0,1092
+Case 067,block queries,off,False,compliant,12,0.0,48
+Case 067,uniform zone limit,off,False,"complete, pressure violated",27,0.14251384614510001,3
+Case 067,full network data,off,False,compliant,20,0.0,24628
+Case 067,worst-case zone limit,off,False,infeasible,28,,3
+Case 068,best tested pressure-based rule with 3 monitors per zone,on,False,compliant,12,0.0,213
+Case 068,best tested pressure-based rule with all load nodes monitored,on,False,compliant,12,0.0,5964
+Case 068,block queries,on,False,compliant,10,0.0,36
+Case 068,uniform zone limit,on,False,compliant,12,0.0,3
+Case 068,full network data,on,False,compliant,25,0.0,24628
+Case 068,worst-case zone limit,on,False,infeasible,36,,3
+Case 069,best tested pressure-based rule with 3 monitors per zone,off,False,compliant,12,0.0,129
+Case 069,best tested pressure-based rule with all load nodes monitored,off,False,compliant,12,0.0,3612
+Case 069,block queries,off,False,compliant,12,0.0,84
+Case 069,uniform zone limit,off,False,"complete, pressure violated",27,0.6991476373797,3
+Case 069,full network data,off,False,compliant,20,0.0,24628
+Case 069,worst-case zone limit,off,False,infeasible,28,,3
+Case 070,best tested pressure-based rule with 3 monitors per zone,on,False,incomplete restoration,23,0.0,315
+Case 070,best tested pressure-based rule with all load nodes monitored,on,False,incomplete restoration,24,0.0,8820
+Case 070,block queries,on,False,compliant,10,0.0,36
+Case 070,uniform zone limit,on,False,"complete, pressure violated",23,0.5151332603187,3
+Case 070,full network data,on,False,compliant,25,0.0,24628
+Case 070,worst-case zone limit,on,False,infeasible,36,,3
+Case 071,best tested pressure-based rule with 3 monitors per zone,off,False,compliant,12,0.0,144
+Case 071,best tested pressure-based rule with all load nodes monitored,off,False,compliant,12,0.0,4032
+Case 071,block queries,off,False,compliant,12,0.0,48
+Case 071,uniform zone limit,off,False,"complete, pressure violated",27,0.0318924036099,3
+Case 071,full network data,off,False,compliant,20,0.0,24650
+Case 071,worst-case zone limit,off,False,infeasible,28,,3
+Case 072,best tested pressure-based rule with 3 monitors per zone,on,False,compliant,12,0.0,531
+Case 072,best tested pressure-based rule with all load nodes monitored,on,False,compliant,12,0.0,14868
+Case 072,block queries,on,False,compliant,10,0.0,36
+Case 072,uniform zone limit,on,False,compliant,12,0.0,3
+Case 072,full network data,on,False,compliant,25,0.0,24650
+Case 072,worst-case zone limit,on,False,infeasible,36,,3
+Case 073,best tested pressure-based rule with 3 monitors per zone,off,False,compliant,12,0.0,243
+Case 073,best tested pressure-based rule with all load nodes monitored,off,False,compliant,12,0.0,6804
+Case 073,block queries,off,False,compliant,12,0.0,81
+Case 073,uniform zone limit,off,False,"complete, pressure violated",27,0.022156089124499997,3
+Case 073,full network data,off,False,compliant,20,0.0,24650
+Case 073,worst-case zone limit,off,False,infeasible,28,,3
+Case 074,best tested pressure-based rule with 3 monitors per zone,on,False,compliant,12,0.0,585
+Case 074,best tested pressure-based rule with all load nodes monitored,on,False,compliant,12,0.0,16380
+Case 074,block queries,on,False,compliant,10,0.0,36
+Case 074,uniform zone limit,on,False,compliant,12,0.0,3
+Case 074,full network data,on,False,compliant,25,0.0,24650
+Case 074,worst-case zone limit,on,False,infeasible,36,,3
+Case 075,best tested pressure-based rule with 3 monitors per zone,off,False,compliant,12,0.0,57
+Case 075,best tested pressure-based rule with all load nodes monitored,off,False,compliant,12,0.0,1596
+Case 075,block queries,off,False,compliant,12,0.0,75
+Case 075,uniform zone limit,off,False,"complete, pressure violated",27,0.1729427203053,3
+Case 075,full network data,off,False,compliant,20,0.0,24628
+Case 075,worst-case zone limit,off,False,infeasible,28,,3
+Case 076,best tested pressure-based rule with 3 monitors per zone,on,False,compliant,12,0.0,213
+Case 076,best tested pressure-based rule with all load nodes monitored,on,False,compliant,12,0.0,5964
+Case 076,block queries,on,False,compliant,10,0.0,36
+Case 076,uniform zone limit,on,False,compliant,12,0.0,3
+Case 076,full network data,on,False,compliant,25,0.0,24628
+Case 076,worst-case zone limit,on,False,infeasible,36,,3
+Case 077,best tested pressure-based rule with 3 monitors per zone,off,False,"complete, pressure violated",10,0.1112336974188,126
+Case 077,best tested pressure-based rule with all load nodes monitored,off,False,"complete, pressure violated",8,0.1112336974188,3528
+Case 077,block queries,off,False,compliant,12,0.0,276
+Case 077,uniform zone limit,off,False,"complete, pressure violated",27,0.6991476373797,3
+Case 077,full network data,off,False,compliant,20,0.0,24628
+Case 077,worst-case zone limit,off,False,infeasible,28,,3
+Case 078,best tested pressure-based rule with 3 monitors per zone,on,False,incomplete restoration,23,0.007431860999900001,342
+Case 078,best tested pressure-based rule with all load nodes monitored,on,False,incomplete restoration,24,0.007431860999900001,9576
+Case 078,block queries,on,False,compliant,10,0.0,36
+Case 078,uniform zone limit,on,False,"complete, pressure violated",23,0.5151332603187,3
+Case 078,full network data,on,False,compliant,25,0.0,24628
+Case 078,worst-case zone limit,on,False,infeasible,36,,3
+Case 079,best tested pressure-based rule with 3 monitors per zone,off,False,compliant,12,0.0,114
+Case 079,best tested pressure-based rule with all load nodes monitored,off,False,compliant,12,0.0,3192
+Case 079,block queries,off,False,compliant,12,0.0,48
+Case 079,uniform zone limit,off,False,"complete, pressure violated",27,0.0319990217334,3
+Case 079,full network data,off,False,compliant,20,0.0,24650
+Case 079,worst-case zone limit,off,False,infeasible,28,,3
+Case 080,best tested pressure-based rule with 3 monitors per zone,on,False,compliant,12,0.0,531
+Case 080,best tested pressure-based rule with all load nodes monitored,on,False,compliant,12,0.0,14868
+Case 080,block queries,on,False,compliant,10,0.0,36
+Case 080,uniform zone limit,on,False,compliant,12,0.0,3
+Case 080,full network data,on,False,compliant,25,0.0,24650
+Case 080,worst-case zone limit,on,False,infeasible,36,,3
+Case 081,best tested pressure-based rule with 3 monitors per zone,off,False,compliant,12,0.0,147
+Case 081,best tested pressure-based rule with all load nodes monitored,off,False,compliant,12,0.0,4116
+Case 081,block queries,off,False,compliant,12,0.0,81
+Case 081,uniform zone limit,off,False,"complete, pressure violated",27,0.022207681332,3
+Case 081,full network data,off,False,compliant,20,0.0,24650
+Case 081,worst-case zone limit,off,False,infeasible,28,,3
+Case 082,best tested pressure-based rule with 3 monitors per zone,on,False,compliant,12,0.0,585
+Case 082,best tested pressure-based rule with all load nodes monitored,on,False,compliant,12,0.0,16380
+Case 082,block queries,on,False,compliant,10,0.0,36
+Case 082,uniform zone limit,on,False,compliant,12,0.0,3
+Case 082,full network data,on,False,compliant,25,0.0,24650
+Case 082,worst-case zone limit,on,False,infeasible,36,,3
+Case 083,best tested pressure-based rule with 3 monitors per zone,off,False,compliant,12,0.0,99
+Case 083,best tested pressure-based rule with all load nodes monitored,off,False,compliant,12,0.0,2772
+Case 083,block queries,off,False,incomplete restoration,16,0.0,321
+Case 083,uniform zone limit,off,False,"complete, pressure violated",27,0.6327746286695,3
+Case 083,full network data,off,False,compliant,20,0.0,24628
+Case 083,worst-case zone limit,off,False,infeasible,28,,3
+Case 084,best tested pressure-based rule with 3 monitors per zone,on,False,incomplete restoration,23,0.0,309
+Case 084,best tested pressure-based rule with all load nodes monitored,on,False,incomplete restoration,24,0.0,8652
+Case 084,block queries,on,False,incomplete restoration,26,0.0,45
+Case 084,uniform zone limit,on,False,"complete, pressure violated",23,0.5021852436142,3
+Case 084,full network data,on,False,compliant,25,0.0,24628
+Case 084,worst-case zone limit,on,False,infeasible,36,,3
+Case 085,best tested pressure-based rule with 3 monitors per zone,off,False,"complete, pressure violated",10,0.32348142127699997,165
+Case 085,best tested pressure-based rule with all load nodes monitored,off,False,"complete, pressure violated",8,0.32348142127699997,4620
+Case 085,block queries,off,False,incomplete restoration,16,0.0,348
+Case 085,uniform zone limit,off,False,"complete, pressure violated",27,2.6449521786562,3
+Case 085,worst-case zone limit,off,False,infeasible,28,,3
+Case 085,full network data,off,False,infeasible,8,,24628
+Case 086,best tested pressure-based rule with 3 monitors per zone,on,False,incomplete restoration,23,0.0,315
+Case 086,best tested pressure-based rule with all load nodes monitored,on,False,incomplete restoration,24,0.0,8820
+Case 086,block queries,on,False,incomplete restoration,26,0.0,51
+Case 086,uniform zone limit,on,False,"complete, pressure violated",23,1.4528723723843,3
+Case 086,worst-case zone limit,on,False,infeasible,36,,3
+Case 086,full network data,on,False,infeasible,11,,24628
+Case 087,best tested pressure-based rule with 3 monitors per zone,off,False,compliant,12,0.0,288
+Case 087,best tested pressure-based rule with all load nodes monitored,off,False,compliant,12,0.0,10584
+Case 087,block queries,off,False,compliant,12,0.0,114
+Case 087,uniform zone limit,off,False,"complete, pressure violated",27,1.6747035012924998,3
+Case 087,full network data,off,False,compliant,20,0.0,24650
+Case 087,worst-case zone limit,off,False,infeasible,28,,3
+Case 088,best tested pressure-based rule with 3 monitors per zone,on,False,compliant,12,0.0,531
+Case 088,best tested pressure-based rule with all load nodes monitored,on,False,compliant,12,0.0,14868
+Case 088,block queries,on,False,compliant,10,0.0,36
+Case 088,uniform zone limit,on,False,compliant,12,0.0,3
+Case 088,full network data,on,False,compliant,25,0.0,24650
+Case 088,worst-case zone limit,on,False,infeasible,36,,3
+Case 089,best tested pressure-based rule with 3 monitors per zone,off,False,compliant,12,0.0,525
+Case 089,best tested pressure-based rule with all load nodes monitored,off,False,compliant,12,0.0,18648
+Case 089,block queries,off,False,compliant,12,0.0,348
+Case 089,uniform zone limit,off,False,"complete, pressure violated",27,2.1715122777679,3
+Case 089,full network data,off,False,compliant,20,0.0,24650
+Case 089,worst-case zone limit,off,False,infeasible,28,,3
+Case 090,best tested pressure-based rule with 3 monitors per zone,on,False,incomplete restoration,23,0.0,855
+Case 090,best tested pressure-based rule with all load nodes monitored,on,False,incomplete restoration,24,0.0,23940
+Case 090,block queries,on,False,incomplete restoration,26,0.0,48
+Case 090,uniform zone limit,on,False,"complete, pressure violated",23,1.2553609953063,3
+Case 090,full network data,on,False,compliant,25,0.0,24650
+Case 090,worst-case zone limit,on,False,infeasible,36,,3
+Case 091,best tested pressure-based rule with 3 monitors per zone,off,False,"complete, pressure violated",10,1.8672446596996,138
+Case 091,best tested pressure-based rule with all load nodes monitored,off,False,"complete, pressure violated",8,1.8672446596996,2772
+Case 091,block queries,off,False,incomplete restoration,16,0.0,411
+Case 091,uniform zone limit,off,False,"complete, pressure violated",27,1.8624839941859002,3
+Case 091,full network data,off,False,compliant,20,0.0,24628
+Case 091,worst-case zone limit,off,False,infeasible,28,,3
+Case 092,best tested pressure-based rule with 3 monitors per zone,on,False,incomplete restoration,23,1.7946863271826,333
+Case 092,best tested pressure-based rule with all load nodes monitored,on,False,incomplete restoration,24,1.7946863271826,9324
+Case 092,block queries,on,False,incomplete restoration,26,0.0,273
+Case 092,uniform zone limit,on,False,"complete, pressure violated",23,2.4479975435898997,3
+Case 092,full network data,on,False,compliant,25,0.0,24628
+Case 092,worst-case zone limit,on,False,infeasible,36,,3
+Case 093,best tested pressure-based rule with 3 monitors per zone,off,False,"complete, pressure violated",10,2.5261151308025,252
+Case 093,best tested pressure-based rule with all load nodes monitored,off,False,incomplete restoration,8,1.4877012414278,11592
+Case 093,block queries,off,False,incomplete restoration,16,0.0,522
+Case 093,uniform zone limit,off,False,"complete, pressure violated",27,2.5934844482279997,3
+Case 093,worst-case zone limit,off,False,infeasible,28,,3
+Case 093,full network data,off,False,infeasible,8,,24628
+Case 094,best tested pressure-based rule with 3 monitors per zone,on,False,"complete, pressure violated",1,2.4494709570715,345
+Case 094,best tested pressure-based rule with all load nodes monitored,on,False,incomplete restoration,24,2.4494709570715,10752
+Case 094,block queries,on,False,incomplete restoration,26,0.0,363
+Case 094,uniform zone limit,on,False,"complete, pressure violated",23,2.3487705872873,3
+Case 094,worst-case zone limit,on,False,infeasible,36,,3
+Case 094,full network data,on,False,infeasible,11,,24628
+Case 095,best tested pressure-based rule with 3 monitors per zone,off,False,compliant,12,0.0,162
+Case 095,best tested pressure-based rule with all load nodes monitored,off,False,compliant,12,0.0,5376
+Case 095,block queries,off,False,compliant,12,0.0,114
+Case 095,uniform zone limit,off,False,"complete, pressure violated",27,1.6747035012924998,3
+Case 095,full network data,off,False,compliant,20,0.0,24650
+Case 095,worst-case zone limit,off,False,infeasible,28,,3
+Case 096,best tested pressure-based rule with 3 monitors per zone,on,False,compliant,12,0.0,531
+Case 096,best tested pressure-based rule with all load nodes monitored,on,False,compliant,12,0.0,14868
+Case 096,block queries,on,False,compliant,10,0.0,36
+Case 096,uniform zone limit,on,False,compliant,12,0.0,3
+Case 096,full network data,on,False,compliant,25,0.0,24650
+Case 096,worst-case zone limit,on,False,infeasible,36,,3
+Case 097,best tested pressure-based rule with 3 monitors per zone,off,False,compliant,12,0.0,297
+Case 097,best tested pressure-based rule with all load nodes monitored,off,False,compliant,12,0.0,8064
+Case 097,block queries,off,False,compliant,12,0.0,348
+Case 097,uniform zone limit,off,False,"complete, pressure violated",27,2.2741857408266,3
+Case 097,full network data,off,False,compliant,20,0.0,24650
+Case 097,worst-case zone limit,off,False,infeasible,28,,3
+Case 098,best tested pressure-based rule with 3 monitors per zone,on,False,incomplete restoration,23,0.0,645
+Case 098,best tested pressure-based rule with all load nodes monitored,on,False,incomplete restoration,24,0.0,11844
+Case 098,block queries,on,False,incomplete restoration,26,0.0,48
+Case 098,uniform zone limit,on,False,"complete, pressure violated",23,1.2585405507516,3
+Case 098,full network data,on,False,compliant,25,0.0,24650
+Case 098,worst-case zone limit,on,False,infeasible,36,,3
+Case 099,best tested pressure-based rule with 3 monitors per zone,off,False,"complete, pressure violated",10,2.3049347541647998,204
+Case 099,best tested pressure-based rule with all load nodes monitored,off,False,"complete, pressure violated",8,2.3049347541647998,5796
+Case 099,block queries,off,False,incomplete restoration,16,0.0,402
+Case 099,uniform zone limit,off,False,"complete, pressure violated",27,3.1150033603499003,3
+Case 099,worst-case zone limit,off,False,infeasible,28,,3
+Case 099,full network data,off,False,infeasible,8,,24628
+Case 100,best tested pressure-based rule with 3 monitors per zone,on,False,incomplete restoration,23,0.1826815518356,273
+Case 100,best tested pressure-based rule with all load nodes monitored,on,False,incomplete restoration,24,0.1508005766898,9408
+Case 100,block queries,on,False,incomplete restoration,26,0.0,45
+Case 100,uniform zone limit,on,False,"complete, pressure violated",23,5.2638259959057,3
+Case 100,worst-case zone limit,on,False,infeasible,36,,3
+Case 100,full network data,on,False,infeasible,11,,24628
+Case 101,best tested pressure-based rule with 3 monitors per zone,off,False,incomplete restoration,6,2.9574698106097,315
+Case 101,best tested pressure-based rule with all load nodes monitored,off,False,incomplete restoration,8,0.7728931672593,10836
+Case 101,block queries,off,False,incomplete restoration,16,0.0,513
+Case 101,uniform zone limit,off,False,"complete, pressure violated",27,3.9433121990522997,3
+Case 101,worst-case zone limit,off,False,infeasible,28,,3
+Case 101,full network data,off,False,infeasible,8,,24628
+Case 102,best tested pressure-based rule with 3 monitors per zone,on,False,incomplete restoration,23,1.2200895531788,279
+Case 102,best tested pressure-based rule with all load nodes monitored,on,False,incomplete restoration,24,0.775394166863,13356
+Case 102,block queries,on,False,incomplete restoration,26,0.0,198
+Case 102,uniform zone limit,on,False,"complete, pressure violated",23,3.9022633073587,3
+Case 102,worst-case zone limit,on,False,infeasible,36,,3
+Case 102,full network data,on,False,infeasible,11,,24628
+Case 103,best tested pressure-based rule with 3 monitors per zone,off,False,"complete, pressure violated",10,0.3492068788946,561
+Case 103,best tested pressure-based rule with all load nodes monitored,off,False,"complete, pressure violated",8,0.3476008111554,22932
+Case 103,block queries,off,False,incomplete restoration,16,0.0,432
+Case 103,uniform zone limit,off,False,"complete, pressure violated",27,2.9509943474444,3
+Case 103,full network data,off,False,compliant,20,0.0,24650
+Case 103,worst-case zone limit,off,False,infeasible,28,,3
+Case 104,best tested pressure-based rule with 3 monitors per zone,on,False,incomplete restoration,23,0.246741783364,855
+Case 104,best tested pressure-based rule with all load nodes monitored,on,False,incomplete restoration,24,0.246741783364,23940
+Case 104,block queries,on,False,incomplete restoration,26,0.0,45
+Case 104,uniform zone limit,on,False,"complete, pressure violated",23,1.0121810936820999,3
+Case 104,full network data,on,False,compliant,25,0.0,24650
+Case 104,worst-case zone limit,on,False,infeasible,36,,3
+Case 105,best tested pressure-based rule with 3 monitors per zone,off,False,incomplete restoration,6,0.894484009143,855
+Case 105,best tested pressure-based rule with all load nodes monitored,off,False,incomplete restoration,8,1.0335329911975,23940
+Case 105,block queries,off,False,incomplete restoration,16,0.0,606
+Case 105,uniform zone limit,off,False,"complete, pressure violated",27,4.4231714874189,3
+Case 105,full network data,off,False,compliant,20,0.0,24650
+Case 105,worst-case zone limit,off,False,infeasible,28,,3
+Case 106,best tested pressure-based rule with 3 monitors per zone,on,False,incomplete restoration,23,0.7490565840650001,855
+Case 106,best tested pressure-based rule with all load nodes monitored,on,False,incomplete restoration,24,1.0290764837102,23940
+Case 106,block queries,on,False,incomplete restoration,26,0.0,228
+Case 106,uniform zone limit,on,False,"complete, pressure violated",23,3.2448162649429997,3
+Case 106,full network data,on,False,compliant,25,0.0,24650
+Case 106,worst-case zone limit,on,False,infeasible,36,,3
+Case 107,best tested pressure-based rule with 3 monitors per zone,off,False,"complete, pressure violated",10,5.2358810256388,228
+Case 107,best tested pressure-based rule with all load nodes monitored,off,False,"complete, pressure violated",8,4.778405171331,10164
+Case 107,block queries,off,False,incomplete restoration,16,0.0,582
+Case 107,uniform zone limit,off,False,"complete, pressure violated",27,5.5933013683315,3
+Case 107,worst-case zone limit,off,False,infeasible,28,,3
+Case 107,full network data,off,False,infeasible,8,,24628
+Case 108,best tested pressure-based rule with 3 monitors per zone,on,False,incomplete restoration,23,5.1282169545857,336
+Case 108,best tested pressure-based rule with all load nodes monitored,on,False,incomplete restoration,24,4.778405171331,11340
+Case 108,block queries,on,False,incomplete restoration,26,0.0,576
+Case 108,uniform zone limit,on,False,"complete, pressure violated",23,5.4997362233743,3
+Case 108,worst-case zone limit,on,False,infeasible,36,,3
+Case 108,full network data,on,False,infeasible,11,,24628
+Case 109,best tested pressure-based rule with 3 monitors per zone,off,False,incomplete restoration,6,3.8779346896135,324
+Case 109,best tested pressure-based rule with all load nodes monitored,off,False,incomplete restoration,8,5.3585985442221,10248
+Case 109,block queries,off,False,incomplete restoration,16,0.0,582
+Case 109,uniform zone limit,off,False,infeasible,1,,3
+Case 109,worst-case zone limit,off,False,infeasible,28,,3
+Case 109,full network data,off,False,infeasible,8,,24628
+Case 110,best tested pressure-based rule with 3 monitors per zone,on,False,incomplete restoration,23,5.4769476455290995,357
+Case 110,best tested pressure-based rule with all load nodes monitored,on,False,incomplete restoration,24,5.3721091044356,10836
+Case 110,block queries,on,False,incomplete restoration,26,0.0,576
+Case 110,uniform zone limit,on,False,infeasible,1,,3
+Case 110,worst-case zone limit,on,False,infeasible,36,,3
+Case 110,full network data,on,False,infeasible,11,,24628
+Case 111,best tested pressure-based rule with 3 monitors per zone,off,False,"complete, pressure violated",10,0.3492068788946,315
+Case 111,best tested pressure-based rule with all load nodes monitored,off,False,"complete, pressure violated",8,0.3476008111554,21252
+Case 111,block queries,off,False,incomplete restoration,16,0.0,432
+Case 111,uniform zone limit,off,False,"complete, pressure violated",27,3.53821482495,3
+Case 111,full network data,off,False,compliant,20,0.0,24650
+Case 111,worst-case zone limit,off,False,infeasible,28,,3
+Case 112,best tested pressure-based rule with 3 monitors per zone,on,False,incomplete restoration,23,0.246741783364,801
+Case 112,best tested pressure-based rule with all load nodes monitored,on,False,incomplete restoration,24,0.246741783364,22428
+Case 112,block queries,on,False,incomplete restoration,26,0.0,45
+Case 112,uniform zone limit,on,False,"complete, pressure violated",23,1.0155669859343999,3
+Case 112,full network data,on,False,compliant,25,0.0,24650
+Case 112,worst-case zone limit,on,False,infeasible,36,,3
+Case 113,best tested pressure-based rule with 3 monitors per zone,off,False,incomplete restoration,6,0.894484009143,711
+Case 113,best tested pressure-based rule with all load nodes monitored,off,False,incomplete restoration,8,0.9504388816805,20748
+Case 113,block queries,off,False,incomplete restoration,16,0.0,606
+Case 113,uniform zone limit,off,False,"complete, pressure violated",27,4.4231714874189,3
+Case 113,full network data,off,False,compliant,20,0.0,24650
+Case 113,worst-case zone limit,off,False,infeasible,28,,3
+Case 114,best tested pressure-based rule with 3 monitors per zone,on,False,incomplete restoration,23,0.7490565840650001,729
+Case 114,best tested pressure-based rule with all load nodes monitored,on,False,incomplete restoration,24,0.9437182528241,20580
+Case 114,block queries,on,False,incomplete restoration,26,0.0,228
+Case 114,uniform zone limit,on,False,"complete, pressure violated",23,2.9636344108611,3
+Case 114,full network data,on,False,compliant,25,0.0,24650
+Case 114,worst-case zone limit,on,False,infeasible,36,,3
+Case 115,best tested pressure-based rule with 3 monitors per zone,off,False,"complete, pressure violated",10,2.3049347541647998,204
+Case 115,best tested pressure-based rule with all load nodes monitored,off,False,incomplete restoration,8,0.5440329258150001,11004
+Case 115,block queries,off,False,incomplete restoration,16,0.0,363
+Case 115,uniform zone limit,off,False,"complete, pressure violated",27,3.1150033603499003,3
+Case 115,worst-case zone limit,off,False,infeasible,28,,3
+Case 115,full network data,off,False,infeasible,8,,24628
+Case 116,best tested pressure-based rule with 3 monitors per zone,on,False,incomplete restoration,23,0.638054595103,369
+Case 116,best tested pressure-based rule with all load nodes monitored,on,False,incomplete restoration,24,0.534145340911,11424
+Case 116,block queries,on,False,incomplete restoration,26,0.0,237
+Case 116,uniform zone limit,on,False,"complete, pressure violated",23,5.2638259959057,3
+Case 116,worst-case zone limit,on,False,infeasible,36,,3
+Case 116,full network data,on,False,infeasible,11,,24628
+Case 117,best tested pressure-based rule with 3 monitors per zone,off,False,incomplete restoration,6,2.9574698106097,315
+Case 117,best tested pressure-based rule with all load nodes monitored,off,False,incomplete restoration,8,0.7767314290498,11676
+Case 117,block queries,off,False,incomplete restoration,16,0.0,462
+Case 117,uniform zone limit,off,False,"complete, pressure violated",27,3.9433121990522997,3
+Case 117,worst-case zone limit,off,False,infeasible,28,,3
+Case 117,full network data,off,False,infeasible,8,,24628
+Case 118,best tested pressure-based rule with 3 monitors per zone,on,False,incomplete restoration,23,1.0811016128096,318
+Case 118,best tested pressure-based rule with all load nodes monitored,on,False,incomplete restoration,24,0.775394166863,12432
+Case 118,block queries,on,False,incomplete restoration,26,0.0,279
+Case 118,uniform zone limit,on,False,"complete, pressure violated",23,3.8989611949178,3
+Case 118,worst-case zone limit,on,False,infeasible,36,,3
+Case 118,full network data,on,False,infeasible,11,,24628
+Case 119,best tested pressure-based rule with 3 monitors per zone,off,False,"complete, pressure violated",10,0.3492068788946,555
+Case 119,best tested pressure-based rule with all load nodes monitored,off,False,"complete, pressure violated",8,0.3476008111554,22932
+Case 119,block queries,off,False,incomplete restoration,16,0.0,432
+Case 119,uniform zone limit,off,False,"complete, pressure violated",27,2.9509943474444,3
+Case 119,full network data,off,False,compliant,20,0.0,24650
+Case 119,worst-case zone limit,off,False,infeasible,28,,3
+Case 120,best tested pressure-based rule with 3 monitors per zone,on,False,incomplete restoration,23,0.246741783364,855
+Case 120,best tested pressure-based rule with all load nodes monitored,on,False,incomplete restoration,24,0.246741783364,23940
+Case 120,block queries,on,False,incomplete restoration,26,0.0,45
+Case 120,uniform zone limit,on,False,"complete, pressure violated",23,1.0121810936820999,3
+Case 120,full network data,on,False,compliant,25,0.0,24650
+Case 120,worst-case zone limit,on,False,infeasible,36,,3
+Case 121,best tested pressure-based rule with 3 monitors per zone,off,False,incomplete restoration,6,0.894484009143,855
+Case 121,best tested pressure-based rule with all load nodes monitored,off,False,incomplete restoration,8,1.0335329911975,23940
+Case 121,block queries,off,False,incomplete restoration,16,0.0,606
+Case 121,uniform zone limit,off,False,"complete, pressure violated",27,4.4231714874189,3
+Case 121,full network data,off,False,compliant,20,0.0,24650
+Case 121,worst-case zone limit,off,False,infeasible,28,,3
+Case 122,best tested pressure-based rule with 3 monitors per zone,on,False,incomplete restoration,23,0.7490565840650001,855
+Case 122,best tested pressure-based rule with all load nodes monitored,on,False,incomplete restoration,24,1.0290764837102,23940
+Case 122,block queries,on,False,incomplete restoration,26,0.0,228
+Case 122,uniform zone limit,on,False,"complete, pressure violated",23,3.2448162649429997,3
+Case 122,full network data,on,False,compliant,25,0.0,24650
+Case 122,worst-case zone limit,on,False,infeasible,36,,3
+Case 123,best tested pressure-based rule with 3 monitors per zone,on,True,compliant,12,0.0,222
+Case 123,best tested pressure-based rule with all load nodes monitored,on,True,compliant,12,0.0,6216
+Case 123,block queries,on,True,incomplete restoration,26,0.0,36
+Case 123,uniform zone limit,on,True,compliant,12,0.0,3
+Case 123,full network data,on,True,compliant,25,0.0,24628
+Case 123,worst-case zone limit,on,True,infeasible,36,,3
+Case 124,best tested pressure-based rule with 3 monitors per zone,on,True,incomplete restoration,23,0.0,315
+Case 124,best tested pressure-based rule with all load nodes monitored,on,True,incomplete restoration,24,0.0,8820
+Case 124,block queries,on,True,incomplete restoration,26,0.0,36
+Case 124,uniform zone limit,on,True,"complete, pressure violated",23,0.3174579860467,3
+Case 124,worst-case zone limit,on,True,infeasible,36,,3
+Case 124,full network data,on,True,infeasible,11,,24628
+Case 125,best tested pressure-based rule with 3 monitors per zone,on,True,compliant,12,0.0,558
+Case 125,best tested pressure-based rule with all load nodes monitored,on,True,compliant,12,0.0,15624
+Case 125,block queries,on,True,incomplete restoration,26,0.0,33
+Case 125,uniform zone limit,on,True,compliant,12,0.0,3
+Case 125,full network data,on,True,compliant,25,0.0,24650
+Case 125,worst-case zone limit,on,True,infeasible,36,,3
+Case 126,best tested pressure-based rule with 3 monitors per zone,on,True,compliant,12,0.0,585
+Case 126,best tested pressure-based rule with all load nodes monitored,on,True,compliant,12,0.0,16380
+Case 126,block queries,on,True,incomplete restoration,26,0.0,36
+Case 126,uniform zone limit,on,True,compliant,12,0.0,3
+Case 126,full network data,on,True,compliant,25,0.0,24650
+Case 126,worst-case zone limit,on,True,infeasible,36,,3
+Case 127,best tested pressure-based rule with 3 monitors per zone,on,True,incomplete restoration,23,0.638054595103,369
+Case 127,best tested pressure-based rule with all load nodes monitored,on,True,incomplete restoration,24,0.534145340911,11424
+Case 127,block queries,on,True,incomplete restoration,26,0.0,234
+Case 127,uniform zone limit,on,True,"complete, pressure violated",23,2.2292820548129,3
+Case 127,worst-case zone limit,on,True,infeasible,36,,3
+Case 127,full network data,on,True,infeasible,11,,24628
+Case 128,best tested pressure-based rule with 3 monitors per zone,on,True,incomplete restoration,23,1.0811016128096,318
+Case 128,best tested pressure-based rule with all load nodes monitored,on,True,incomplete restoration,24,0.775394166863,12432
+Case 128,block queries,on,True,incomplete restoration,26,0.0,276
+Case 128,uniform zone limit,on,True,"complete, pressure violated",23,2.9486093691792,3
+Case 128,worst-case zone limit,on,True,infeasible,36,,3
+Case 128,full network data,on,True,infeasible,11,,24628
+Case 129,best tested pressure-based rule with 3 monitors per zone,on,True,compliant,12,0.0,558
+Case 129,best tested pressure-based rule with all load nodes monitored,on,True,compliant,12,0.0,15624
+Case 129,block queries,on,True,incomplete restoration,26,0.0,60
+Case 129,uniform zone limit,on,True,compliant,12,0.0,3
+Case 129,full network data,on,True,compliant,25,0.0,24650
+Case 129,worst-case zone limit,on,True,infeasible,36,,3
+Case 130,best tested pressure-based rule with 3 monitors per zone,on,True,incomplete restoration,23,0.7705882474055,846
+Case 130,best tested pressure-based rule with all load nodes monitored,on,True,incomplete restoration,24,0.7806844717425,23352
+Case 130,block queries,on,True,incomplete restoration,26,0.0,228
+Case 130,uniform zone limit,on,True,"complete, pressure violated",23,0.2676292945232,3
+Case 130,full network data,on,True,compliant,25,0.0,24650
+Case 130,worst-case zone limit,on,True,infeasible,36,,3

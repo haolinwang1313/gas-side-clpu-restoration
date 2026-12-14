@@ -1,0 +1,12 @@
+check,value,denominator,unit
+"Chord envelope, maximum spread",8.1e-06,,bar^2
+"MILP vs. full enumeration, identical outcomes",9,9,cases
+"AC check of P with feeder limits, failures",0,58,sequences
+"Uniform-diameter tree, maximum model minus simulated pressure",-1.4e-08,,bar
+"Looped network, maximum model minus simulated pressure",1.75,,kPa
+"Rectangular-pulse kernel, pressure violations",4,8,cases
+"Fixed 2-h outage kernel, pressure violations",4,8,cases
+"P under kernel mismatch, loss of compliance",23,48,simulations
+"Pressure feedback, compliance unchanged",72,72,comparisons
+"Upper envelope of four kernels, feasible cases",3,8,cases
+"Upper envelope of four kernels, compliant under mismatch",24,24,simulations

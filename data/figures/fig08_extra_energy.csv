@@ -1,0 +1,174 @@
+case_id,group,feeder_limits,method,P_ens_kwh,rule_ens_kwh,extra_ens_mwh,box_x,point_x,n,min_mwh,q1_mwh,median_mwh,q3_mwh,max_mwh
+Case 001,IEEE 33,off,default pressure-based rule,0.0,3692.5,3.6925,0.0,0.1988791544725514,27,0.0,0.0,0.0,3.525625,4.665
+Case 002,IEEE 33,on,default pressure-based rule,20312.5,20312.5,0.0,0.0,-0.014213574646325278,27,0.0,0.0,0.0,3.525625,4.665
+Case 003,IEEE 33,off,default pressure-based rule,0.0,3692.5,3.6925,0.0,0.09196872216041668,27,0.0,0.0,0.0,3.525625,4.665
+Case 004,IEEE 33,on,default pressure-based rule,20312.5,20312.5,0.0,0.0,-0.16831001190836314,27,0.0,0.0,0.0,3.525625,4.665
+Case 005,IEEE 33,off,default pressure-based rule,0.0,3692.5,3.6925,0.0,0.09752892958533299,27,0.0,0.0,0.0,3.525625,4.665
+Case 006,IEEE 33,on,default pressure-based rule,20312.5,20312.5,0.0,0.0,0.19749280953663018,27,0.0,0.0,0.0,3.525625,4.665
+Case 007,IEEE 33,off,default pressure-based rule,487.5,3985.0,3.4975,0.0,0.03399457898827199,27,0.0,0.0,0.0,3.525625,4.665
+Case 008,IEEE 33,on,default pressure-based rule,23048.75,23048.75,0.0,0.0,0.08294866233106768,27,0.0,0.0,0.0,3.525625,4.665
+Case 009,IEEE 33,off,default pressure-based rule,360.0,5025.0,4.665,0.0,-0.028897677146348583,27,0.0,0.0,0.0,3.525625,4.665
+Case 010,IEEE 33,on,default pressure-based rule,23048.75,23048.75,0.0,0.0,0.13234081447825402,27,0.0,0.0,0.0,3.525625,4.665
+Case 011,IEEE 33,off,default pressure-based rule,360.0,3985.0,3.625,0.0,-0.06154250387615076,27,0.0,0.0,0.0,3.525625,4.665
+Case 012,IEEE 33,on,default pressure-based rule,23048.75,23048.75,0.0,0.0,-0.13381944937620097,27,0.0,0.0,0.0,3.525625,4.665
+Case 014,IEEE 33,on,default pressure-based rule,25218.75,25218.75,0.0,0.0,-0.10162728056850936,27,0.0,0.0,0.0,3.525625,4.665
+Case 016,IEEE 33,on,default pressure-based rule,25218.75,25218.75,0.0,0.0,-0.11314224488612519,27,0.0,0.0,0.0,3.525625,4.665
+Case 017,IEEE 33,off,default pressure-based rule,1545.0,5057.5,3.5125,0.0,0.15025729195073878,27,0.0,0.0,0.0,3.525625,4.665
+Case 018,IEEE 33,on,default pressure-based rule,25218.75,25218.75,0.0,0.0,0.14476266108930735,27,0.0,0.0,0.0,3.525625,4.665
+Case 020,IEEE 33,on,default pressure-based rule,20312.5,20312.5,0.0,0.0,0.09625377609949293,27,0.0,0.0,0.0,3.525625,4.665
+Case 021,IEEE 33,off,default pressure-based rule,232.5,3692.5,3.46,0.0,0.19176617706862137,27,0.0,0.0,0.0,3.525625,4.665
+Case 022,IEEE 33,on,default pressure-based rule,20312.5,20312.5,0.0,0.0,0.1649650045730608,27,0.0,0.0,0.0,3.525625,4.665
+Case 023,IEEE 33,off,default pressure-based rule,153.75,3692.5,3.53875,0.0,0.09849901736858702,27,0.0,0.0,0.0,3.525625,4.665
+Case 024,IEEE 33,on,default pressure-based rule,20312.5,20312.5,0.0,0.0,-0.10663768295078553,27,0.0,0.0,0.0,3.525625,4.665
+Case 026,IEEE 33,on,default pressure-based rule,23048.75,23048.75,0.0,0.0,-0.1987002429860091,27,0.0,0.0,0.0,3.525625,4.665
+Case 028,IEEE 33,on,default pressure-based rule,23048.75,27361.25,4.3125,0.0,-0.14804506001628093,27,0.0,0.0,0.0,3.525625,4.665
+Case 030,IEEE 33,on,default pressure-based rule,23048.75,23048.75,0.0,0.0,0.18690795492705453,27,0.0,0.0,0.0,3.525625,4.665
+Case 036,IEEE 33,on,default pressure-based rule,25218.75,25218.75,0.0,0.0,-0.11569309101590491,27,0.0,0.0,0.0,3.525625,4.665
+Case 042,IEEE 33,on,default pressure-based rule,20312.5,20312.5,0.0,0.0,0.1932229650461051,27,0.0,0.0,0.0,3.525625,4.665
+Case 048,IEEE 33,on,default pressure-based rule,23048.75,23048.75,0.0,0.0,0.1026057138539686,27,0.0,0.0,0.0,3.525625,4.665
+Case 001,IEEE 33,off,best tested pressure-based rule with 3 monitors per zone,0.0,1805.0,1.805,1.0,0.9272341982886969,40,0.0,0.0,1.286875,1.998125,10.0325
+Case 002,IEEE 33,on,best tested pressure-based rule with 3 monitors per zone,20312.5,20312.5,0.0,1.0,0.9325758198217691,40,0.0,0.0,1.286875,1.998125,10.0325
+Case 003,IEEE 33,off,best tested pressure-based rule with 3 monitors per zone,0.0,1805.0,1.805,1.0,0.8613008817636599,40,0.0,0.0,1.286875,1.998125,10.0325
+Case 004,IEEE 33,on,best tested pressure-based rule with 3 monitors per zone,20312.5,20312.5,0.0,1.0,0.8095882292268141,40,0.0,0.0,1.286875,1.998125,10.0325
+Case 005,IEEE 33,off,best tested pressure-based rule with 3 monitors per zone,0.0,1363.75,1.36375,1.0,1.1532674484280974,40,0.0,0.0,1.286875,1.998125,10.0325
+Case 006,IEEE 33,on,best tested pressure-based rule with 3 monitors per zone,20312.5,20312.5,0.0,1.0,1.0161747639121574,40,0.0,0.0,1.286875,1.998125,10.0325
+Case 007,IEEE 33,off,best tested pressure-based rule with 3 monitors per zone,487.5,2236.25,1.74875,1.0,0.9253250671473293,40,0.0,0.0,1.286875,1.998125,10.0325
+Case 008,IEEE 33,on,best tested pressure-based rule with 3 monitors per zone,23048.75,23048.75,0.0,1.0,0.9608839323141432,40,0.0,0.0,1.286875,1.998125,10.0325
+Case 009,IEEE 33,off,best tested pressure-based rule with 3 monitors per zone,360.0,2658.75,2.29875,1.0,1.0008051091952752,40,0.0,0.0,1.286875,1.998125,10.0325
+Case 010,IEEE 33,on,best tested pressure-based rule with 3 monitors per zone,23048.75,23048.75,0.0,1.0,1.1646819494585232,40,0.0,0.0,1.286875,1.998125,10.0325
+Case 011,IEEE 33,off,best tested pressure-based rule with 3 monitors per zone,360.0,1983.75,1.62375,1.0,0.931999183268219,40,0.0,0.0,1.286875,1.998125,10.0325
+Case 012,IEEE 33,on,best tested pressure-based rule with 3 monitors per zone,23048.75,23048.75,0.0,1.0,1.031995506691266,40,0.0,0.0,1.286875,1.998125,10.0325
+Case 013,IEEE 33,off,best tested pressure-based rule with 3 monitors per zone,1462.5,3698.75,2.23625,1.0,0.8579405442576743,40,0.0,0.0,1.286875,1.998125,10.0325
+Case 014,IEEE 33,on,best tested pressure-based rule with 3 monitors per zone,25218.75,25218.75,0.0,1.0,0.8474146784801316,40,0.0,0.0,1.286875,1.998125,10.0325
+Case 015,IEEE 33,off,best tested pressure-based rule with 3 monitors per zone,1698.75,7146.25,5.4475,1.0,0.8850904050513244,40,0.0,0.0,1.286875,1.998125,10.0325
+Case 016,IEEE 33,on,best tested pressure-based rule with 3 monitors per zone,25218.75,25218.75,0.0,1.0,0.8781634457841945,40,0.0,0.0,1.286875,1.998125,10.0325
+Case 017,IEEE 33,off,best tested pressure-based rule with 3 monitors per zone,1545.0,3316.25,1.77125,1.0,0.8983937266460789,40,0.0,0.0,1.286875,1.998125,10.0325
+Case 018,IEEE 33,on,best tested pressure-based rule with 3 monitors per zone,25218.75,25218.75,0.0,1.0,0.9567204319565181,40,0.0,0.0,1.286875,1.998125,10.0325
+Case 019,IEEE 33,off,best tested pressure-based rule with 3 monitors per zone,97.5,2041.25,1.94375,1.0,1.0256769902528462,40,0.0,0.0,1.286875,1.998125,10.0325
+Case 020,IEEE 33,on,best tested pressure-based rule with 3 monitors per zone,20312.5,20312.5,0.0,1.0,0.9333026816522219,40,0.0,0.0,1.286875,1.998125,10.0325
+Case 021,IEEE 33,off,best tested pressure-based rule with 3 monitors per zone,232.5,1805.0,1.5725,1.0,0.8119585060180735,40,0.0,0.0,1.286875,1.998125,10.0325
+Case 022,IEEE 33,on,best tested pressure-based rule with 3 monitors per zone,20312.5,20312.5,0.0,1.0,1.1548965614798128,40,0.0,0.0,1.286875,1.998125,10.0325
+Case 023,IEEE 33,off,best tested pressure-based rule with 3 monitors per zone,153.75,1363.75,1.21,1.0,0.9488998554846554,40,0.0,0.0,1.286875,1.998125,10.0325
+Case 024,IEEE 33,on,best tested pressure-based rule with 3 monitors per zone,20312.5,20312.5,0.0,1.0,1.0932526366018234,40,0.0,0.0,1.286875,1.998125,10.0325
+Case 026,IEEE 33,on,best tested pressure-based rule with 3 monitors per zone,23048.75,23048.75,0.0,1.0,1.059545364839634,40,0.0,0.0,1.286875,1.998125,10.0325
+Case 027,IEEE 33,off,best tested pressure-based rule with 3 monitors per zone,4880.0,12025.0,7.145,1.0,0.8945395326607943,40,0.0,0.0,1.286875,1.998125,10.0325
+Case 028,IEEE 33,on,best tested pressure-based rule with 3 monitors per zone,23048.75,23830.0,0.78125,1.0,1.1902639481264403,40,0.0,0.0,1.286875,1.998125,10.0325
+Case 029,IEEE 33,off,best tested pressure-based rule with 3 monitors per zone,2737.5,4288.75,1.55125,1.0,0.9006096531606336,40,0.0,0.0,1.286875,1.998125,10.0325
+Case 030,IEEE 33,on,best tested pressure-based rule with 3 monitors per zone,23048.75,23048.75,0.0,1.0,0.8225474536254591,40,0.0,0.0,1.286875,1.998125,10.0325
+Case 033,IEEE 33,off,best tested pressure-based rule with 3 monitors per zone,14448.75,24481.25,10.0325,1.0,1.1975569367613776,40,0.0,0.0,1.286875,1.998125,10.0325
+Case 034,IEEE 33,on,best tested pressure-based rule with 3 monitors per zone,28563.75,32876.25,4.3125,1.0,1.1862824310485218,40,0.0,0.0,1.286875,1.998125,10.0325
+Case 035,IEEE 33,off,best tested pressure-based rule with 3 monitors per zone,7825.0,11431.25,3.60625,1.0,1.0925586280422674,40,0.0,0.0,1.286875,1.998125,10.0325
+Case 036,IEEE 33,on,best tested pressure-based rule with 3 monitors per zone,25218.75,25218.75,0.0,1.0,1.18640735312056,40,0.0,0.0,1.286875,1.998125,10.0325
+Case 039,IEEE 33,off,best tested pressure-based rule with 3 monitors per zone,2831.25,5292.5,2.46125,1.0,1.1080145683558538,40,0.0,0.0,1.286875,1.998125,10.0325
+Case 040,IEEE 33,on,best tested pressure-based rule with 3 monitors per zone,21148.75,21148.75,0.0,1.0,0.8794798061961033,40,0.0,0.0,1.286875,1.998125,10.0325
+Case 041,IEEE 33,off,best tested pressure-based rule with 3 monitors per zone,1377.5,2978.75,1.60125,1.0,0.9121958631593039,40,0.0,0.0,1.286875,1.998125,10.0325
+Case 042,IEEE 33,on,best tested pressure-based rule with 3 monitors per zone,20312.5,20312.5,0.0,1.0,1.0617558969778536,40,0.0,0.0,1.286875,1.998125,10.0325
+Case 047,IEEE 33,off,best tested pressure-based rule with 3 monitors per zone,8140.0,10301.25,2.16125,1.0,0.9232947453911786,40,0.0,0.0,1.286875,1.998125,10.0325
+Case 048,IEEE 33,on,best tested pressure-based rule with 3 monitors per zone,23048.75,23048.75,0.0,1.0,0.9794800807911817,40,0.0,0.0,1.286875,1.998125,10.0325
+Case 053,IEEE 33,off,best tested pressure-based rule with 3 monitors per zone,17502.5,20620.0,3.1175,1.0,0.9185790077986107,40,0.0,0.0,1.286875,1.998125,10.0325
+Case 001,IEEE 33,off,best tested pressure-based rule with all load nodes monitored,0.0,1805.0,1.805,2.0,2.005667089301643,40,0.0,0.0,1.286875,1.998125,12.43875
+Case 002,IEEE 33,on,best tested pressure-based rule with all load nodes monitored,20312.5,20312.5,0.0,2.0,2.030417355948424,40,0.0,0.0,1.286875,1.998125,12.43875
+Case 003,IEEE 33,off,best tested pressure-based rule with all load nodes monitored,0.0,1805.0,1.805,2.0,1.8009587941918266,40,0.0,0.0,1.286875,1.998125,12.43875
+Case 004,IEEE 33,on,best tested pressure-based rule with all load nodes monitored,20312.5,20312.5,0.0,2.0,1.9289438803312815,40,0.0,0.0,1.286875,1.998125,12.43875
+Case 005,IEEE 33,off,best tested pressure-based rule with all load nodes monitored,0.0,1363.75,1.36375,2.0,2.021922314603377,40,0.0,0.0,1.286875,1.998125,12.43875
+Case 006,IEEE 33,on,best tested pressure-based rule with all load nodes monitored,20312.5,20312.5,0.0,2.0,1.8511777639361666,40,0.0,0.0,1.286875,1.998125,12.43875
+Case 007,IEEE 33,off,best tested pressure-based rule with all load nodes monitored,487.5,2236.25,1.74875,2.0,1.9895047460019428,40,0.0,0.0,1.286875,1.998125,12.43875
+Case 008,IEEE 33,on,best tested pressure-based rule with all load nodes monitored,23048.75,23048.75,0.0,2.0,1.9950931813678883,40,0.0,0.0,1.286875,1.998125,12.43875
+Case 009,IEEE 33,off,best tested pressure-based rule with all load nodes monitored,360.0,2658.75,2.29875,2.0,1.9949998915290188,40,0.0,0.0,1.286875,1.998125,12.43875
+Case 010,IEEE 33,on,best tested pressure-based rule with all load nodes monitored,23048.75,23048.75,0.0,2.0,2.014061772199807,40,0.0,0.0,1.286875,1.998125,12.43875
+Case 011,IEEE 33,off,best tested pressure-based rule with all load nodes monitored,360.0,1983.75,1.62375,2.0,2.112392405683707,40,0.0,0.0,1.286875,1.998125,12.43875
+Case 012,IEEE 33,on,best tested pressure-based rule with all load nodes monitored,23048.75,23048.75,0.0,2.0,1.9768263978480112,40,0.0,0.0,1.286875,1.998125,12.43875
+Case 013,IEEE 33,off,best tested pressure-based rule with all load nodes monitored,1462.5,4608.75,3.14625,2.0,1.9681496112584689,40,0.0,0.0,1.286875,1.998125,12.43875
+Case 014,IEEE 33,on,best tested pressure-based rule with all load nodes monitored,25218.75,25218.75,0.0,2.0,1.8543200562778215,40,0.0,0.0,1.286875,1.998125,12.43875
+Case 015,IEEE 33,off,best tested pressure-based rule with all load nodes monitored,1698.75,7146.25,5.4475,2.0,1.9646966949431526,40,0.0,0.0,1.286875,1.998125,12.43875
+Case 016,IEEE 33,on,best tested pressure-based rule with all load nodes monitored,25218.75,25218.75,0.0,2.0,1.998104107466183,40,0.0,0.0,1.286875,1.998125,12.43875
+Case 017,IEEE 33,off,best tested pressure-based rule with all load nodes monitored,1545.0,3316.25,1.77125,2.0,1.837690465025564,40,0.0,0.0,1.286875,1.998125,12.43875
+Case 018,IEEE 33,on,best tested pressure-based rule with all load nodes monitored,25218.75,25218.75,0.0,2.0,2.0752315656022504,40,0.0,0.0,1.286875,1.998125,12.43875
+Case 019,IEEE 33,off,best tested pressure-based rule with all load nodes monitored,97.5,2041.25,1.94375,2.0,2.092241267268662,40,0.0,0.0,1.286875,1.998125,12.43875
+Case 020,IEEE 33,on,best tested pressure-based rule with all load nodes monitored,20312.5,20312.5,0.0,2.0,2.118454849093763,40,0.0,0.0,1.286875,1.998125,12.43875
+Case 021,IEEE 33,off,best tested pressure-based rule with all load nodes monitored,232.5,1805.0,1.5725,2.0,1.8080000647659813,40,0.0,0.0,1.286875,1.998125,12.43875
+Case 022,IEEE 33,on,best tested pressure-based rule with all load nodes monitored,20312.5,20312.5,0.0,2.0,1.9065722353573273,40,0.0,0.0,1.286875,1.998125,12.43875
+Case 023,IEEE 33,off,best tested pressure-based rule with all load nodes monitored,153.75,1363.75,1.21,2.0,1.8501754258483243,40,0.0,0.0,1.286875,1.998125,12.43875
+Case 024,IEEE 33,on,best tested pressure-based rule with all load nodes monitored,20312.5,20312.5,0.0,2.0,1.8949519988430232,40,0.0,0.0,1.286875,1.998125,12.43875
+Case 026,IEEE 33,on,best tested pressure-based rule with all load nodes monitored,23048.75,23048.75,0.0,2.0,2.107207667025278,40,0.0,0.0,1.286875,1.998125,12.43875
+Case 027,IEEE 33,off,best tested pressure-based rule with all load nodes monitored,4880.0,12076.25,7.19625,2.0,2.153628894147973,40,0.0,0.0,1.286875,1.998125,12.43875
+Case 028,IEEE 33,on,best tested pressure-based rule with all load nodes monitored,23048.75,23830.0,0.78125,2.0,1.814473918117483,40,0.0,0.0,1.286875,1.998125,12.43875
+Case 029,IEEE 33,off,best tested pressure-based rule with all load nodes monitored,2737.5,4288.75,1.55125,2.0,1.8340307117161982,40,0.0,0.0,1.286875,1.998125,12.43875
+Case 030,IEEE 33,on,best tested pressure-based rule with all load nodes monitored,23048.75,23048.75,0.0,2.0,2.0023110976694865,40,0.0,0.0,1.286875,1.998125,12.43875
+Case 033,IEEE 33,off,best tested pressure-based rule with all load nodes monitored,14448.75,26887.5,12.43875,2.0,2.168305520073557,40,0.0,0.0,1.286875,1.998125,12.43875
+Case 034,IEEE 33,on,best tested pressure-based rule with all load nodes monitored,28563.75,32876.25,4.3125,2.0,1.9781227448619616,40,0.0,0.0,1.286875,1.998125,12.43875
+Case 035,IEEE 33,off,best tested pressure-based rule with all load nodes monitored,7825.0,11431.25,3.60625,2.0,1.9903721133419026,40,0.0,0.0,1.286875,1.998125,12.43875
+Case 036,IEEE 33,on,best tested pressure-based rule with all load nodes monitored,25218.75,25218.75,0.0,2.0,2.148168971485039,40,0.0,0.0,1.286875,1.998125,12.43875
+Case 039,IEEE 33,off,best tested pressure-based rule with all load nodes monitored,2831.25,5292.5,2.46125,2.0,1.8384525941378829,40,0.0,0.0,1.286875,1.998125,12.43875
+Case 040,IEEE 33,on,best tested pressure-based rule with all load nodes monitored,21148.75,21148.75,0.0,2.0,1.9499137863234954,40,0.0,0.0,1.286875,1.998125,12.43875
+Case 041,IEEE 33,off,best tested pressure-based rule with all load nodes monitored,1377.5,2978.75,1.60125,2.0,1.8437617837699156,40,0.0,0.0,1.286875,1.998125,12.43875
+Case 042,IEEE 33,on,best tested pressure-based rule with all load nodes monitored,20312.5,20312.5,0.0,2.0,2.140863003712672,40,0.0,0.0,1.286875,1.998125,12.43875
+Case 047,IEEE 33,off,best tested pressure-based rule with all load nodes monitored,8140.0,10301.25,2.16125,2.0,2.069189244700675,40,0.0,0.0,1.286875,1.998125,12.43875
+Case 048,IEEE 33,on,best tested pressure-based rule with all load nodes monitored,23048.75,23048.75,0.0,2.0,1.9512422138113228,40,0.0,0.0,1.286875,1.998125,12.43875
+Case 053,IEEE 33,off,best tested pressure-based rule with all load nodes monitored,17502.5,20620.0,3.1175,2.0,1.9463912273403634,40,0.0,0.0,1.286875,1.998125,12.43875
+Case 067,IEEE 123,off,default pressure-based rule,270.0,9822.5,9.5525,3.7,3.626201283798652,14,3.7225,4.085,4.085,9.196874999999999,10.39125
+Case 068,IEEE 123,on,default pressure-based rule,12821.25,16906.25,4.085,3.7,3.5190674496504064,14,3.7225,4.085,4.085,9.196874999999999,10.39125
+Case 071,IEEE 123,off,default pressure-based rule,210.0,9455.0,9.245,3.7,3.728957181950354,14,3.7225,4.085,4.085,9.196874999999999,10.39125
+Case 072,IEEE 123,on,default pressure-based rule,12821.25,16906.25,4.085,3.7,3.6614659475921516,14,3.7225,4.085,4.085,9.196874999999999,10.39125
+Case 073,IEEE 123,off,default pressure-based rule,927.5,9980.0,9.0525,3.7,3.6749050176805165,14,3.7225,4.085,4.085,9.196874999999999,10.39125
+Case 074,IEEE 123,on,default pressure-based rule,14595.0,18317.5,3.7225,3.7,3.5502083428403792,14,3.7225,4.085,4.085,9.196874999999999,10.39125
+Case 075,IEEE 123,off,default pressure-based rule,1088.75,11480.0,10.39125,3.7,3.613912867471928,14,3.7225,4.085,4.085,9.196874999999999,10.39125
+Case 076,IEEE 123,on,default pressure-based rule,12821.25,16906.25,4.085,3.7,3.60087802656973,14,3.7225,4.085,4.085,9.196874999999999,10.39125
+Case 079,IEEE 123,off,default pressure-based rule,210.0,9455.0,9.245,3.7,3.646150791974814,14,3.7225,4.085,4.085,9.196874999999999,10.39125
+Case 080,IEEE 123,on,default pressure-based rule,12821.25,16906.25,4.085,3.7,3.772526539625676,14,3.7225,4.085,4.085,9.196874999999999,10.39125
+Case 081,IEEE 123,off,default pressure-based rule,927.5,9980.0,9.0525,3.7,3.679542881951083,14,3.7225,4.085,4.085,9.196874999999999,10.39125
+Case 082,IEEE 123,on,default pressure-based rule,14595.0,18317.5,3.7225,3.7,3.6844917255387513,14,3.7225,4.085,4.085,9.196874999999999,10.39125
+Case 088,IEEE 123,on,default pressure-based rule,12821.25,16906.25,4.085,3.7,3.834087254626065,14,3.7225,4.085,4.085,9.196874999999999,10.39125
+Case 096,IEEE 123,on,default pressure-based rule,12821.25,16906.25,4.085,3.7,3.5264995018887313,14,3.7225,4.085,4.085,9.196874999999999,10.39125
+Case 067,IEEE 123,off,best tested pressure-based rule with 3 monitors per zone,270.0,4820.0,4.55,4.7,4.680054261859119,20,1.5,1.5,4.555625,4.96125,16.4625
+Case 068,IEEE 123,on,best tested pressure-based rule with 3 monitors per zone,12821.25,14321.25,1.5,4.7,4.856806857233622,20,1.5,1.5,4.555625,4.96125,16.4625
+Case 069,IEEE 123,off,best tested pressure-based rule with 3 monitors per zone,960.0,6883.75,5.92375,4.7,4.652562122885181,20,1.5,1.5,4.555625,4.96125,16.4625
+Case 071,IEEE 123,off,best tested pressure-based rule with 3 monitors per zone,210.0,4911.25,4.70125,4.7,4.787354185327132,20,1.5,1.5,4.555625,4.96125,16.4625
+Case 072,IEEE 123,on,best tested pressure-based rule with 3 monitors per zone,12821.25,14321.25,1.5,4.7,4.832171500137024,20,1.5,1.5,4.555625,4.96125,16.4625
+Case 073,IEEE 123,off,best tested pressure-based rule with 3 monitors per zone,927.5,5488.75,4.56125,4.7,4.803130540504313,20,1.5,1.5,4.555625,4.96125,16.4625
+Case 074,IEEE 123,on,best tested pressure-based rule with 3 monitors per zone,14595.0,16095.0,1.5,4.7,4.789282614212245,20,1.5,1.5,4.555625,4.96125,16.4625
+Case 075,IEEE 123,off,best tested pressure-based rule with 3 monitors per zone,1088.75,5270.0,4.18125,4.7,4.574286231608854,20,1.5,1.5,4.555625,4.96125,16.4625
+Case 076,IEEE 123,on,best tested pressure-based rule with 3 monitors per zone,12821.25,14321.25,1.5,4.7,4.5336222904882515,20,1.5,1.5,4.555625,4.96125,16.4625
+Case 079,IEEE 123,off,best tested pressure-based rule with 3 monitors per zone,210.0,4911.25,4.70125,4.7,4.893614810861001,20,1.5,1.5,4.555625,4.96125,16.4625
+Case 080,IEEE 123,on,best tested pressure-based rule with 3 monitors per zone,12821.25,14321.25,1.5,4.7,4.661077698162211,20,1.5,1.5,4.555625,4.96125,16.4625
+Case 081,IEEE 123,off,best tested pressure-based rule with 3 monitors per zone,927.5,5488.75,4.56125,4.7,4.857874553425988,20,1.5,1.5,4.555625,4.96125,16.4625
+Case 082,IEEE 123,on,best tested pressure-based rule with 3 monitors per zone,14595.0,16095.0,1.5,4.7,4.832697680807543,20,1.5,1.5,4.555625,4.96125,16.4625
+Case 083,IEEE 123,off,best tested pressure-based rule with 3 monitors per zone,1495.0,11220.0,9.725,4.7,4.700390884217864,20,1.5,1.5,4.555625,4.96125,16.4625
+Case 087,IEEE 123,off,best tested pressure-based rule with 3 monitors per zone,1510.0,6471.25,4.96125,4.7,4.647329743284256,20,1.5,1.5,4.555625,4.96125,16.4625
+Case 088,IEEE 123,on,best tested pressure-based rule with 3 monitors per zone,12821.25,14321.25,1.5,4.7,4.547037142490786,20,1.5,1.5,4.555625,4.96125,16.4625
+Case 089,IEEE 123,off,best tested pressure-based rule with 3 monitors per zone,4342.5,20735.0,16.3925,4.7,4.786048447977066,20,1.5,1.5,4.555625,4.96125,16.4625
+Case 095,IEEE 123,off,best tested pressure-based rule with 3 monitors per zone,1510.0,6471.25,4.96125,4.7,4.777682720932979,20,1.5,1.5,4.555625,4.96125,16.4625
+Case 096,IEEE 123,on,best tested pressure-based rule with 3 monitors per zone,12821.25,14321.25,1.5,4.7,4.555139545994446,20,1.5,1.5,4.555625,4.96125,16.4625
+Case 097,IEEE 123,off,best tested pressure-based rule with 3 monitors per zone,4342.5,20805.0,16.4625,4.7,4.733017210068787,20,1.5,1.5,4.555625,4.96125,16.4625
+Case 067,IEEE 123,off,best tested pressure-based rule with all load nodes monitored,270.0,4820.0,4.55,5.7,5.769895173950221,20,1.5,1.5,4.555625,6.221875,9.725
+Case 068,IEEE 123,on,best tested pressure-based rule with all load nodes monitored,12821.25,14321.25,1.5,5.7,5.668677266753269,20,1.5,1.5,4.555625,6.221875,9.725
+Case 069,IEEE 123,off,best tested pressure-based rule with all load nodes monitored,960.0,6883.75,5.92375,5.7,5.781539628611064,20,1.5,1.5,4.555625,6.221875,9.725
+Case 071,IEEE 123,off,best tested pressure-based rule with all load nodes monitored,210.0,4911.25,4.70125,5.7,5.6580521392683725,20,1.5,1.5,4.555625,6.221875,9.725
+Case 072,IEEE 123,on,best tested pressure-based rule with all load nodes monitored,12821.25,14321.25,1.5,5.7,5.871850028896326,20,1.5,1.5,4.555625,6.221875,9.725
+Case 073,IEEE 123,off,best tested pressure-based rule with all load nodes monitored,927.5,5488.75,4.56125,5.7,5.816304668111146,20,1.5,1.5,4.555625,6.221875,9.725
+Case 074,IEEE 123,on,best tested pressure-based rule with all load nodes monitored,14595.0,16095.0,1.5,5.7,5.533641889117931,20,1.5,1.5,4.555625,6.221875,9.725
+Case 075,IEEE 123,off,best tested pressure-based rule with all load nodes monitored,1088.75,5270.0,4.18125,5.7,5.881947557634067,20,1.5,1.5,4.555625,6.221875,9.725
+Case 076,IEEE 123,on,best tested pressure-based rule with all load nodes monitored,12821.25,14321.25,1.5,5.7,5.5178972227908645,20,1.5,1.5,4.555625,6.221875,9.725
+Case 079,IEEE 123,off,best tested pressure-based rule with all load nodes monitored,210.0,4911.25,4.70125,5.7,5.550128497570627,20,1.5,1.5,4.555625,6.221875,9.725
+Case 080,IEEE 123,on,best tested pressure-based rule with all load nodes monitored,12821.25,14321.25,1.5,5.7,5.716195018016109,20,1.5,1.5,4.555625,6.221875,9.725
+Case 081,IEEE 123,off,best tested pressure-based rule with all load nodes monitored,927.5,5488.75,4.56125,5.7,5.876227582354232,20,1.5,1.5,4.555625,6.221875,9.725
+Case 082,IEEE 123,on,best tested pressure-based rule with all load nodes monitored,14595.0,16095.0,1.5,5.7,5.793877827491451,20,1.5,1.5,4.555625,6.221875,9.725
+Case 083,IEEE 123,off,best tested pressure-based rule with all load nodes monitored,1495.0,11220.0,9.725,5.7,5.6739310271176455,20,1.5,1.5,4.555625,6.221875,9.725
+Case 087,IEEE 123,off,best tested pressure-based rule with all load nodes monitored,1510.0,8626.25,7.11625,5.7,5.788197715183909,20,1.5,1.5,4.555625,6.221875,9.725
+Case 088,IEEE 123,on,best tested pressure-based rule with all load nodes monitored,12821.25,14321.25,1.5,5.7,5.564517083567995,20,1.5,1.5,4.555625,6.221875,9.725
+Case 089,IEEE 123,off,best tested pressure-based rule with all load nodes monitored,4342.5,13696.25,9.35375,5.7,5.805557330554089,20,1.5,1.5,4.555625,6.221875,9.725
+Case 095,IEEE 123,off,best tested pressure-based rule with all load nodes monitored,1510.0,8626.25,7.11625,5.7,5.650814670228918,20,1.5,1.5,4.555625,6.221875,9.725
+Case 096,IEEE 123,on,best tested pressure-based rule with all load nodes monitored,12821.25,14321.25,1.5,5.7,5.562171168174682,20,1.5,1.5,4.555625,6.221875,9.725
+Case 097,IEEE 123,off,best tested pressure-based rule with all load nodes monitored,4342.5,13696.25,9.35375,5.7,5.786032776282261,20,1.5,1.5,4.555625,6.221875,9.725
+Case 123,"IEEE 123, critical-weighted",on,default pressure-based rule,21366.25,29125.0,7.75875,7.4,7.46681356182368,4,7.75875,7.75875,7.75875,7.83,8.04375
+Case 125,"IEEE 123, critical-weighted",on,default pressure-based rule,21366.25,29125.0,7.75875,7.4,7.5019585307677366,4,7.75875,7.75875,7.75875,7.83,8.04375
+Case 126,"IEEE 123, critical-weighted",on,default pressure-based rule,24356.25,32115.0,7.75875,7.4,7.448649100626875,4,7.75875,7.75875,7.75875,7.83,8.04375
+Case 129,"IEEE 123, critical-weighted",on,default pressure-based rule,21366.25,29410.0,8.04375,7.4,7.230537573097212,4,7.75875,7.75875,7.75875,7.83,8.04375
+Case 123,"IEEE 123, critical-weighted",on,best tested pressure-based rule with 3 monitors per zone,21366.25,24463.75,3.0975,8.4,8.459077408909641,4,2.9825,3.06875,3.0975,3.0975,3.0975
+Case 125,"IEEE 123, critical-weighted",on,best tested pressure-based rule with 3 monitors per zone,21366.25,24463.75,3.0975,8.4,8.379893714777102,4,2.9825,3.06875,3.0975,3.0975,3.0975
+Case 126,"IEEE 123, critical-weighted",on,best tested pressure-based rule with 3 monitors per zone,24356.25,27338.75,2.9825,8.4,8.488573587762783,4,2.9825,3.06875,3.0975,3.0975,3.0975
+Case 129,"IEEE 123, critical-weighted",on,best tested pressure-based rule with 3 monitors per zone,21366.25,24463.75,3.0975,8.4,8.522657011792441,4,2.9825,3.06875,3.0975,3.0975,3.0975
+Case 123,"IEEE 123, critical-weighted",on,best tested pressure-based rule with all load nodes monitored,21366.25,24463.75,3.0975,9.4,9.294388428188022,4,2.9825,3.06875,3.0975,3.0975,3.0975
+Case 125,"IEEE 123, critical-weighted",on,best tested pressure-based rule with all load nodes monitored,21366.25,24463.75,3.0975,9.4,9.4754564844607,4,2.9825,3.06875,3.0975,3.0975,3.0975
+Case 126,"IEEE 123, critical-weighted",on,best tested pressure-based rule with all load nodes monitored,24356.25,27338.75,2.9825,9.4,9.293994155123464,4,2.9825,3.06875,3.0975,3.0975,3.0975
+Case 129,"IEEE 123, critical-weighted",on,best tested pressure-based rule with all load nodes monitored,21366.25,24463.75,3.0975,9.4,9.597554136129425,4,2.9825,3.06875,3.0975,3.0975,3.0975

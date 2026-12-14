@@ -1,0 +1,793 @@
+case_id,scenario,method,complete,p_min_kpa,failed_windows,ens_kwh,passes
+Case 008,IL 27 h,P,True,2.193189558020961,0,23048.75,True
+Case 008,IL 27 h,best tested time-based rule,True,2.193189558020961,0,23048.75,True
+Case 008,IL 27 h,default time-based rule,True,2.193189558020961,0,23048.75,True
+Case 008,IL 27 h,upper envelope of four kernels,True,2.193189558020961,0,23048.75,True
+Case 008,IL 27 h,rectangular-pulse kernel,True,2.193189558020961,0,23048.75,True
+Case 008,IL 27 h,fixed 2-h outage kernel,True,2.193189558020961,0,23048.75,True
+Case 008,IL 27 h,hourly rescheduling,True,2.193189558020961,0,23292.5,True
+Case 008,IL 27 h,hourly rescheduling with pressure feedback,True,2.193189558020961,0,23292.5,True
+Case 008,IL 27 h,default pressure-based rule,True,2.193189558020961,0,23048.75,True
+Case 008,IL 27 h,best tested pressure-based rule with 3 monitors per zone,True,2.193189558020961,0,23048.75,True
+Case 008,IL 27 h,best tested pressure-based rule with all load nodes monitored,True,2.193189558020961,0,23048.75,True
+Case 008,WI 47 h,P,True,3.522333891121149,0,23048.75,True
+Case 008,WI 47 h,best tested time-based rule,True,3.522333891121149,0,23048.75,True
+Case 008,WI 47 h,default time-based rule,True,3.522333891121149,0,23048.75,True
+Case 008,WI 47 h,upper envelope of four kernels,True,3.522333891121149,0,23048.75,True
+Case 008,WI 47 h,rectangular-pulse kernel,True,3.522333891121149,0,23048.75,True
+Case 008,WI 47 h,fixed 2-h outage kernel,True,3.522333891121149,0,23048.75,True
+Case 008,WI 47 h,hourly rescheduling,True,3.522333891121149,0,23292.5,True
+Case 008,WI 47 h,hourly rescheduling with pressure feedback,True,3.522333891121149,0,23292.5,True
+Case 008,WI 47 h,default pressure-based rule,True,3.522333891121149,0,23048.75,True
+Case 008,WI 47 h,best tested pressure-based rule with 3 monitors per zone,True,3.522333891121149,0,23048.75,True
+Case 008,WI 47 h,best tested pressure-based rule with all load nodes monitored,True,3.522333891121149,0,23048.75,True
+Case 008,WI 7 h,P,True,3.2692926551842474,0,23048.75,True
+Case 008,WI 7 h,best tested time-based rule,True,3.2692926551842474,0,23048.75,True
+Case 008,WI 7 h,default time-based rule,True,3.2692926551842474,0,23048.75,True
+Case 008,WI 7 h,upper envelope of four kernels,True,3.2692926551842474,0,23048.75,True
+Case 008,WI 7 h,rectangular-pulse kernel,True,3.2692926551842474,0,23048.75,True
+Case 008,WI 7 h,fixed 2-h outage kernel,True,3.2692926551842474,0,23048.75,True
+Case 008,WI 7 h,hourly rescheduling,True,3.2692926551842474,0,23292.5,True
+Case 008,WI 7 h,hourly rescheduling with pressure feedback,True,3.2692926551842474,0,23292.5,True
+Case 008,WI 7 h,default pressure-based rule,True,3.2692926551842474,0,23048.75,True
+Case 008,WI 7 h,best tested pressure-based rule with 3 monitors per zone,True,3.2692926551842474,0,23048.75,True
+Case 008,WI 7 h,best tested pressure-based rule with all load nodes monitored,True,3.2692926551842474,0,23048.75,True
+Case 008,household population 1,P,True,3.264286437293772,0,23048.75,True
+Case 008,household population 1,best tested time-based rule,True,3.264286437293772,0,23048.75,True
+Case 008,household population 1,default time-based rule,True,3.264286437293772,0,23048.75,True
+Case 008,household population 1,upper envelope of four kernels,True,3.264286437293772,0,23048.75,True
+Case 008,household population 1,rectangular-pulse kernel,True,3.264286437293772,0,23048.75,True
+Case 008,household population 1,fixed 2-h outage kernel,True,3.264286437293772,0,23048.75,True
+Case 008,household population 1,hourly rescheduling,True,3.264286437293772,0,23292.5,True
+Case 008,household population 1,hourly rescheduling with pressure feedback,True,3.264286437293772,0,23292.5,True
+Case 008,household population 1,default pressure-based rule,True,3.264286437293772,0,23048.75,True
+Case 008,household population 1,best tested pressure-based rule with 3 monitors per zone,True,3.264286437293772,0,23048.75,True
+Case 008,household population 1,best tested pressure-based rule with all load nodes monitored,True,3.264286437293772,0,23048.75,True
+Case 008,household population 2,P,True,2.3938309202135124,0,23048.75,True
+Case 008,household population 2,best tested time-based rule,True,2.3938309202135124,0,23048.75,True
+Case 008,household population 2,default time-based rule,True,2.3938309202135124,0,23048.75,True
+Case 008,household population 2,upper envelope of four kernels,True,2.3938309202135124,0,23048.75,True
+Case 008,household population 2,rectangular-pulse kernel,True,2.3938309202135124,0,23048.75,True
+Case 008,household population 2,fixed 2-h outage kernel,True,2.3938309202135124,0,23048.75,True
+Case 008,household population 2,hourly rescheduling,True,2.3938309202135124,0,23292.5,True
+Case 008,household population 2,hourly rescheduling with pressure feedback,True,2.3938309202135124,0,23292.5,True
+Case 008,household population 2,default pressure-based rule,True,2.3938309202135124,0,23048.75,True
+Case 008,household population 2,best tested pressure-based rule with 3 monitors per zone,True,2.3938309202135124,0,23048.75,True
+Case 008,household population 2,best tested pressure-based rule with all load nodes monitored,True,2.3938309202135124,0,23048.75,True
+Case 008,household population 3,P,True,1.6613730023010986,0,23048.75,True
+Case 008,household population 3,best tested time-based rule,True,1.6613730023010986,0,23048.75,True
+Case 008,household population 3,default time-based rule,True,1.6613730023010986,0,23048.75,True
+Case 008,household population 3,upper envelope of four kernels,True,1.6613730023010986,0,23048.75,True
+Case 008,household population 3,rectangular-pulse kernel,True,1.6613730023010986,0,23048.75,True
+Case 008,household population 3,fixed 2-h outage kernel,True,1.6613730023010986,0,23048.75,True
+Case 008,household population 3,hourly rescheduling,True,1.6613730023010986,0,23292.5,True
+Case 008,household population 3,hourly rescheduling with pressure feedback,True,1.6613730023010986,0,23292.5,True
+Case 008,household population 3,default pressure-based rule,True,1.6613730023010986,0,23048.75,True
+Case 008,household population 3,best tested pressure-based rule with 3 monitors per zone,True,1.6613730023010986,0,23048.75,True
+Case 008,household population 3,best tested pressure-based rule with all load nodes monitored,True,1.6613730023010986,0,23048.75,True
+Case 008,household population 4,P,True,2.8959647878353314,0,23048.75,True
+Case 008,household population 4,best tested time-based rule,True,2.8959647878353314,0,23048.75,True
+Case 008,household population 4,default time-based rule,True,2.8959647878353314,0,23048.75,True
+Case 008,household population 4,upper envelope of four kernels,True,2.8959647878353314,0,23048.75,True
+Case 008,household population 4,rectangular-pulse kernel,True,2.8959647878353314,0,23048.75,True
+Case 008,household population 4,fixed 2-h outage kernel,True,2.8959647878353314,0,23048.75,True
+Case 008,household population 4,hourly rescheduling,True,2.8959647878353314,0,23292.5,True
+Case 008,household population 4,hourly rescheduling with pressure feedback,True,2.8959647878353314,0,23292.5,True
+Case 008,household population 4,default pressure-based rule,True,2.8959647878353314,0,23048.75,True
+Case 008,household population 4,best tested pressure-based rule with 3 monitors per zone,True,2.8959647878353314,0,23048.75,True
+Case 008,household population 4,best tested pressure-based rule with all load nodes monitored,True,2.8959647878353314,0,23048.75,True
+Case 008,household population 5,P,True,3.324992890218397,0,23048.75,True
+Case 008,household population 5,best tested time-based rule,True,3.324992890218397,0,23048.75,True
+Case 008,household population 5,default time-based rule,True,3.324992890218397,0,23048.75,True
+Case 008,household population 5,upper envelope of four kernels,True,3.324992890218397,0,23048.75,True
+Case 008,household population 5,rectangular-pulse kernel,True,3.324992890218397,0,23048.75,True
+Case 008,household population 5,fixed 2-h outage kernel,True,3.324992890218397,0,23048.75,True
+Case 008,household population 5,hourly rescheduling,True,3.324992890218397,0,23292.5,True
+Case 008,household population 5,hourly rescheduling with pressure feedback,True,3.324992890218397,0,23292.5,True
+Case 008,household population 5,default pressure-based rule,True,3.324992890218397,0,23048.75,True
+Case 008,household population 5,best tested pressure-based rule with 3 monitors per zone,True,3.324992890218397,0,23048.75,True
+Case 008,household population 5,best tested pressure-based rule with all load nodes monitored,True,3.324992890218397,0,23048.75,True
+Case 008,nominal,P,True,3.342027094650415,0,23048.75,True
+Case 008,nominal,best tested time-based rule,True,3.342027094650415,0,23048.75,True
+Case 008,nominal,default time-based rule,True,3.342027094650415,0,23048.75,True
+Case 008,nominal,upper envelope of four kernels,True,3.342027094650415,0,23048.75,True
+Case 008,nominal,rectangular-pulse kernel,True,3.342027094650415,0,23048.75,True
+Case 008,nominal,fixed 2-h outage kernel,True,3.342027094650415,0,23048.75,True
+Case 008,nominal,hourly rescheduling,True,3.342027094650415,0,23292.5,True
+Case 008,nominal,hourly rescheduling with pressure feedback,True,3.342027094650415,0,23292.5,True
+Case 008,nominal,default pressure-based rule,True,3.342027094650415,0,23048.75,True
+Case 008,nominal,best tested pressure-based rule with 3 monitors per zone,True,3.342027094650415,0,23048.75,True
+Case 008,nominal,best tested pressure-based rule with all load nodes monitored,True,3.342027094650415,0,23048.75,True
+Case 010,IL 27 h,P,True,1.479145902834172,0,23048.75,True
+Case 010,IL 27 h,best tested time-based rule,True,1.479145902834172,0,23048.75,True
+Case 010,IL 27 h,default time-based rule,True,1.479145902834172,0,23048.75,True
+Case 010,IL 27 h,upper envelope of four kernels,True,1.479145902834172,0,23048.75,True
+Case 010,IL 27 h,rectangular-pulse kernel,True,1.479145902834172,0,23048.75,True
+Case 010,IL 27 h,fixed 2-h outage kernel,True,1.479145902834172,0,23048.75,True
+Case 010,IL 27 h,hourly rescheduling,True,1.479145902834172,0,23292.5,True
+Case 010,IL 27 h,hourly rescheduling with pressure feedback,True,1.479145902834172,0,23292.5,True
+Case 010,IL 27 h,default pressure-based rule,True,1.583531199571958,0,26745.0,True
+Case 010,IL 27 h,best tested pressure-based rule with 3 monitors per zone,True,1.583531199571958,0,25242.5,True
+Case 010,IL 27 h,best tested pressure-based rule with all load nodes monitored,True,1.583531199571958,0,25242.5,True
+Case 010,WI 47 h,P,True,3.422745954149542,0,23048.75,True
+Case 010,WI 47 h,best tested time-based rule,True,3.422745954149542,0,23048.75,True
+Case 010,WI 47 h,default time-based rule,True,3.422745954149542,0,23048.75,True
+Case 010,WI 47 h,upper envelope of four kernels,True,3.422745954149542,0,23048.75,True
+Case 010,WI 47 h,rectangular-pulse kernel,True,3.422745954149542,0,23048.75,True
+Case 010,WI 47 h,fixed 2-h outage kernel,True,3.422745954149542,0,23048.75,True
+Case 010,WI 47 h,hourly rescheduling,True,3.422745954149542,0,23292.5,True
+Case 010,WI 47 h,hourly rescheduling with pressure feedback,True,3.422745954149542,0,23292.5,True
+Case 010,WI 47 h,default pressure-based rule,True,3.422745954149542,0,23048.75,True
+Case 010,WI 47 h,best tested pressure-based rule with 3 monitors per zone,True,3.422745954149542,0,23048.75,True
+Case 010,WI 47 h,best tested pressure-based rule with all load nodes monitored,True,3.422745954149542,0,23048.75,True
+Case 010,WI 7 h,P,True,2.8015013460904785,0,23048.75,True
+Case 010,WI 7 h,best tested time-based rule,True,2.8015013460904785,0,23048.75,True
+Case 010,WI 7 h,default time-based rule,True,2.8015013460904785,0,23048.75,True
+Case 010,WI 7 h,upper envelope of four kernels,True,2.8015013460904785,0,23048.75,True
+Case 010,WI 7 h,rectangular-pulse kernel,True,2.8015013460904785,0,23048.75,True
+Case 010,WI 7 h,fixed 2-h outage kernel,True,2.8015013460904785,0,23048.75,True
+Case 010,WI 7 h,hourly rescheduling,True,2.8015013460904785,0,23292.5,True
+Case 010,WI 7 h,hourly rescheduling with pressure feedback,True,2.8015013460904785,0,23292.5,True
+Case 010,WI 7 h,default pressure-based rule,True,2.8015013460904785,0,23048.75,True
+Case 010,WI 7 h,best tested pressure-based rule with 3 monitors per zone,True,2.8015013460904785,0,23048.75,True
+Case 010,WI 7 h,best tested pressure-based rule with all load nodes monitored,True,2.8015013460904785,0,23048.75,True
+Case 010,household population 1,P,True,3.1301835692364297,0,23048.75,True
+Case 010,household population 1,best tested time-based rule,True,3.1301835692364297,0,23048.75,True
+Case 010,household population 1,default time-based rule,True,3.1301835692364297,0,23048.75,True
+Case 010,household population 1,upper envelope of four kernels,True,3.1301835692364297,0,23048.75,True
+Case 010,household population 1,rectangular-pulse kernel,True,3.1301835692364297,0,23048.75,True
+Case 010,household population 1,fixed 2-h outage kernel,True,3.1301835692364297,0,23048.75,True
+Case 010,household population 1,hourly rescheduling,True,3.1301835692364297,0,23292.5,True
+Case 010,household population 1,hourly rescheduling with pressure feedback,True,3.1301835692364297,0,23292.5,True
+Case 010,household population 1,default pressure-based rule,True,3.1301835692364297,0,23048.75,True
+Case 010,household population 1,best tested pressure-based rule with 3 monitors per zone,True,3.1301835692364297,0,23048.75,True
+Case 010,household population 1,best tested pressure-based rule with all load nodes monitored,True,3.1301835692364297,0,23048.75,True
+Case 010,household population 2,P,True,2.511638045829563,0,23048.75,True
+Case 010,household population 2,best tested time-based rule,True,2.511638045829563,0,23048.75,True
+Case 010,household population 2,default time-based rule,True,2.511638045829563,0,23048.75,True
+Case 010,household population 2,upper envelope of four kernels,True,2.511638045829563,0,23048.75,True
+Case 010,household population 2,rectangular-pulse kernel,True,2.511638045829563,0,23048.75,True
+Case 010,household population 2,fixed 2-h outage kernel,True,2.511638045829563,0,23048.75,True
+Case 010,household population 2,hourly rescheduling,True,2.511638045829563,0,23292.5,True
+Case 010,household population 2,hourly rescheduling with pressure feedback,True,2.511638045829563,0,23292.5,True
+Case 010,household population 2,default pressure-based rule,True,2.511638045829563,0,23755.0,True
+Case 010,household population 2,best tested pressure-based rule with 3 monitors per zone,True,2.511638045829563,0,23048.75,True
+Case 010,household population 2,best tested pressure-based rule with all load nodes monitored,True,2.511638045829563,0,23048.75,True
+Case 010,household population 3,P,True,1.8367178520289198,0,23048.75,True
+Case 010,household population 3,best tested time-based rule,True,1.8367178520289198,0,23048.75,True
+Case 010,household population 3,default time-based rule,True,1.8367178520289198,0,23048.75,True
+Case 010,household population 3,upper envelope of four kernels,True,1.8367178520289198,0,23048.75,True
+Case 010,household population 3,rectangular-pulse kernel,True,1.8367178520289198,0,23048.75,True
+Case 010,household population 3,fixed 2-h outage kernel,True,1.8367178520289198,0,23048.75,True
+Case 010,household population 3,hourly rescheduling,True,1.8367178520289198,0,23292.5,True
+Case 010,household population 3,hourly rescheduling with pressure feedback,True,1.8367178520289198,0,23292.5,True
+Case 010,household population 3,default pressure-based rule,True,1.8367178520289198,0,24870.0,True
+Case 010,household population 3,best tested pressure-based rule with 3 monitors per zone,True,1.8367178520289198,0,23755.0,True
+Case 010,household population 3,best tested pressure-based rule with all load nodes monitored,True,1.8367178520289198,0,23755.0,True
+Case 010,household population 4,P,True,2.7023327260101233,0,23048.75,True
+Case 010,household population 4,best tested time-based rule,True,2.7023327260101233,0,23048.75,True
+Case 010,household population 4,default time-based rule,True,2.7023327260101233,0,23048.75,True
+Case 010,household population 4,upper envelope of four kernels,True,2.7023327260101233,0,23048.75,True
+Case 010,household population 4,rectangular-pulse kernel,True,2.7023327260101233,0,23048.75,True
+Case 010,household population 4,fixed 2-h outage kernel,True,2.7023327260101233,0,23048.75,True
+Case 010,household population 4,hourly rescheduling,True,2.7023327260101233,0,23292.5,True
+Case 010,household population 4,hourly rescheduling with pressure feedback,True,2.7023327260101233,0,23292.5,True
+Case 010,household population 4,default pressure-based rule,True,2.7023327260101233,0,23048.75,True
+Case 010,household population 4,best tested pressure-based rule with 3 monitors per zone,True,2.7023327260101233,0,23048.75,True
+Case 010,household population 4,best tested pressure-based rule with all load nodes monitored,True,2.7023327260101233,0,23048.75,True
+Case 010,household population 5,P,True,3.013668673656014,0,23048.75,True
+Case 010,household population 5,best tested time-based rule,True,3.013668673656014,0,23048.75,True
+Case 010,household population 5,default time-based rule,True,3.013668673656014,0,23048.75,True
+Case 010,household population 5,upper envelope of four kernels,True,3.013668673656014,0,23048.75,True
+Case 010,household population 5,rectangular-pulse kernel,True,3.013668673656014,0,23048.75,True
+Case 010,household population 5,fixed 2-h outage kernel,True,3.013668673656014,0,23048.75,True
+Case 010,household population 5,hourly rescheduling,True,3.013668673656014,0,23292.5,True
+Case 010,household population 5,hourly rescheduling with pressure feedback,True,3.013668673656014,0,23292.5,True
+Case 010,household population 5,default pressure-based rule,True,3.013668673656014,0,23048.75,True
+Case 010,household population 5,best tested pressure-based rule with 3 monitors per zone,True,3.013668673656014,0,23048.75,True
+Case 010,household population 5,best tested pressure-based rule with all load nodes monitored,True,3.013668673656014,0,23048.75,True
+Case 010,nominal,P,True,3.1681659166514797,0,23048.75,True
+Case 010,nominal,best tested time-based rule,True,3.1681659166514797,0,23048.75,True
+Case 010,nominal,default time-based rule,True,3.1681659166514797,0,23048.75,True
+Case 010,nominal,upper envelope of four kernels,True,3.1681659166514797,0,23048.75,True
+Case 010,nominal,rectangular-pulse kernel,True,3.1681659166514797,0,23048.75,True
+Case 010,nominal,fixed 2-h outage kernel,True,3.1681659166514797,0,23048.75,True
+Case 010,nominal,hourly rescheduling,True,3.1681659166514797,0,23292.5,True
+Case 010,nominal,hourly rescheduling with pressure feedback,True,3.1681659166514797,0,23292.5,True
+Case 010,nominal,default pressure-based rule,True,3.1681659166514797,0,23048.75,True
+Case 010,nominal,best tested pressure-based rule with 3 monitors per zone,True,3.1681659166514797,0,23048.75,True
+Case 010,nominal,best tested pressure-based rule with all load nodes monitored,True,3.1681659166514797,0,23048.75,True
+Case 026,IL 27 h,P,True,0.15308509576899726,0,23048.75,False
+Case 026,IL 27 h,best tested time-based rule,True,0.15308509576899726,0,23048.75,False
+Case 026,IL 27 h,default time-based rule,True,0.15308509576899726,0,23048.75,False
+Case 026,IL 27 h,rectangular-pulse kernel,True,0.15308509576899726,0,23048.75,False
+Case 026,IL 27 h,fixed 2-h outage kernel,True,0.15308509576899726,0,23048.75,False
+Case 026,IL 27 h,hourly rescheduling,True,0.15308509576899726,0,23292.5,False
+Case 026,IL 27 h,hourly rescheduling with pressure feedback,False,0.15308509576899726,0,93995.0,False
+Case 026,IL 27 h,default pressure-based rule,True,0.15308509576899726,0,23048.75,False
+Case 026,IL 27 h,best tested pressure-based rule with 3 monitors per zone,True,0.15308509576899726,0,23048.75,False
+Case 026,IL 27 h,best tested pressure-based rule with all load nodes monitored,True,0.15308509576899726,0,23048.75,False
+Case 026,IL 27 h,upper envelope of four kernels,,,,,
+Case 026,WI 47 h,P,True,2.067667551896169,0,23048.75,True
+Case 026,WI 47 h,best tested time-based rule,True,2.067667551896169,0,23048.75,True
+Case 026,WI 47 h,default time-based rule,True,2.067667551896169,0,23048.75,True
+Case 026,WI 47 h,rectangular-pulse kernel,True,2.067667551896169,0,23048.75,True
+Case 026,WI 47 h,fixed 2-h outage kernel,True,2.067667551896169,0,23048.75,True
+Case 026,WI 47 h,hourly rescheduling,True,2.067667551896169,0,23292.5,True
+Case 026,WI 47 h,hourly rescheduling with pressure feedback,True,2.067667551896169,0,23292.5,True
+Case 026,WI 47 h,default pressure-based rule,True,2.067667551896169,0,23048.75,True
+Case 026,WI 47 h,best tested pressure-based rule with 3 monitors per zone,True,2.067667551896169,0,23048.75,True
+Case 026,WI 47 h,best tested pressure-based rule with all load nodes monitored,True,2.067667551896169,0,23048.75,True
+Case 026,WI 47 h,upper envelope of four kernels,,,,,
+Case 026,WI 7 h,P,True,1.7038725144231641,0,23048.75,True
+Case 026,WI 7 h,best tested time-based rule,True,1.7038725144231641,0,23048.75,True
+Case 026,WI 7 h,default time-based rule,True,1.7038725144231641,0,23048.75,True
+Case 026,WI 7 h,rectangular-pulse kernel,True,1.7038725144231641,0,23048.75,True
+Case 026,WI 7 h,fixed 2-h outage kernel,True,1.7038725144231641,0,23048.75,True
+Case 026,WI 7 h,hourly rescheduling,True,1.7038725144231641,0,23292.5,True
+Case 026,WI 7 h,hourly rescheduling with pressure feedback,True,1.7038725144231641,0,23292.5,True
+Case 026,WI 7 h,default pressure-based rule,True,1.7038725144231641,0,23048.75,True
+Case 026,WI 7 h,best tested pressure-based rule with 3 monitors per zone,True,1.7038725144231641,0,23048.75,True
+Case 026,WI 7 h,best tested pressure-based rule with all load nodes monitored,True,1.7038725144231641,0,23048.75,True
+Case 026,WI 7 h,upper envelope of four kernels,,,,,
+Case 026,household population 1,P,True,1.696722222066845,0,23048.75,True
+Case 026,household population 1,best tested time-based rule,True,1.696722222066845,0,23048.75,True
+Case 026,household population 1,default time-based rule,True,1.696722222066845,0,23048.75,True
+Case 026,household population 1,rectangular-pulse kernel,True,1.696722222066845,0,23048.75,True
+Case 026,household population 1,fixed 2-h outage kernel,True,1.696722222066845,0,23048.75,True
+Case 026,household population 1,hourly rescheduling,True,1.696722222066845,0,23292.5,True
+Case 026,household population 1,hourly rescheduling with pressure feedback,True,1.696722222066845,0,23292.5,True
+Case 026,household population 1,default pressure-based rule,True,1.696722222066845,0,23048.75,True
+Case 026,household population 1,best tested pressure-based rule with 3 monitors per zone,True,1.696722222066845,0,23048.75,True
+Case 026,household population 1,best tested pressure-based rule with all load nodes monitored,True,1.696722222066845,0,23048.75,True
+Case 026,household population 1,upper envelope of four kernels,,,,,
+Case 026,household population 2,P,True,0.44274156600290104,0,23048.75,False
+Case 026,household population 2,best tested time-based rule,True,0.44274156600290104,0,23048.75,False
+Case 026,household population 2,default time-based rule,True,0.44274156600290104,0,23048.75,False
+Case 026,household population 2,rectangular-pulse kernel,True,0.44274156600290104,0,23048.75,False
+Case 026,household population 2,fixed 2-h outage kernel,True,0.44274156600290104,0,23048.75,False
+Case 026,household population 2,hourly rescheduling,True,0.44274156600290104,0,23292.5,False
+Case 026,household population 2,hourly rescheduling with pressure feedback,True,0.44274156600290104,0,24188.75,False
+Case 026,household population 2,default pressure-based rule,True,0.44274156600290104,0,23048.75,False
+Case 026,household population 2,best tested pressure-based rule with 3 monitors per zone,True,0.44274156600290104,0,23048.75,False
+Case 026,household population 2,best tested pressure-based rule with all load nodes monitored,True,0.44274156600290104,0,23048.75,False
+Case 026,household population 2,upper envelope of four kernels,,,,,
+Case 026,household population 3,P,True,-0.6178852224203172,0,23048.75,False
+Case 026,household population 3,best tested time-based rule,True,-0.6178852224203172,0,23048.75,False
+Case 026,household population 3,default time-based rule,True,-0.6178852224203172,0,23048.75,False
+Case 026,household population 3,rectangular-pulse kernel,True,-0.6178852224203172,0,23048.75,False
+Case 026,household population 3,fixed 2-h outage kernel,True,-0.6178852224203172,0,23048.75,False
+Case 026,household population 3,hourly rescheduling,True,-0.6178852224203172,0,23292.5,False
+Case 026,household population 3,hourly rescheduling with pressure feedback,False,-0.6178852224203172,0,93995.0,False
+Case 026,household population 3,default pressure-based rule,True,-0.6178852224203172,0,25430.0,False
+Case 026,household population 3,best tested pressure-based rule with 3 monitors per zone,True,-0.6178852224203172,0,24001.25,False
+Case 026,household population 3,best tested pressure-based rule with all load nodes monitored,True,-0.6178852224203172,0,24001.25,False
+Case 026,household population 3,upper envelope of four kernels,,,,,
+Case 026,household population 4,P,True,1.1670202551642654,0,23048.75,False
+Case 026,household population 4,best tested time-based rule,True,1.1670202551642654,0,23048.75,False
+Case 026,household population 4,default time-based rule,True,1.1670202551642654,0,23048.75,False
+Case 026,household population 4,rectangular-pulse kernel,True,1.1670202551642654,0,23048.75,False
+Case 026,household population 4,fixed 2-h outage kernel,True,1.1670202551642654,0,23048.75,False
+Case 026,household population 4,hourly rescheduling,True,1.1670202551642654,0,23292.5,False
+Case 026,household population 4,hourly rescheduling with pressure feedback,True,1.1670202551642654,0,23292.5,False
+Case 026,household population 4,default pressure-based rule,True,1.1670202551642654,0,23048.75,False
+Case 026,household population 4,best tested pressure-based rule with 3 monitors per zone,True,1.1670202551642654,0,23048.75,False
+Case 026,household population 4,best tested pressure-based rule with all load nodes monitored,True,1.1670202551642654,0,23048.75,False
+Case 026,household population 4,upper envelope of four kernels,,,,,
+Case 026,household population 5,P,True,1.781771810137354,0,23048.75,True
+Case 026,household population 5,best tested time-based rule,True,1.781771810137354,0,23048.75,True
+Case 026,household population 5,default time-based rule,True,1.781771810137354,0,23048.75,True
+Case 026,household population 5,rectangular-pulse kernel,True,1.781771810137354,0,23048.75,True
+Case 026,household population 5,fixed 2-h outage kernel,True,1.781771810137354,0,23048.75,True
+Case 026,household population 5,hourly rescheduling,True,1.781771810137354,0,23292.5,True
+Case 026,household population 5,hourly rescheduling with pressure feedback,True,1.781771810137354,0,23292.5,True
+Case 026,household population 5,default pressure-based rule,True,1.781771810137354,0,23048.75,True
+Case 026,household population 5,best tested pressure-based rule with 3 monitors per zone,True,1.781771810137354,0,23048.75,True
+Case 026,household population 5,best tested pressure-based rule with all load nodes monitored,True,1.781771810137354,0,23048.75,True
+Case 026,household population 5,upper envelope of four kernels,,,,,
+Case 026,nominal,P,True,1.8087993156740831,0,23048.75,True
+Case 026,nominal,best tested time-based rule,True,1.8087993156740831,0,23048.75,True
+Case 026,nominal,default time-based rule,True,1.8087993156740831,0,23048.75,True
+Case 026,nominal,rectangular-pulse kernel,True,1.8087993156740831,0,23048.75,True
+Case 026,nominal,fixed 2-h outage kernel,True,1.8087993156740831,0,23048.75,True
+Case 026,nominal,hourly rescheduling,True,1.8087993156740831,0,23292.5,True
+Case 026,nominal,hourly rescheduling with pressure feedback,True,1.8087993156740831,0,23292.5,True
+Case 026,nominal,default pressure-based rule,True,1.8087993156740831,0,23048.75,True
+Case 026,nominal,best tested pressure-based rule with 3 monitors per zone,True,1.8087993156740831,0,23048.75,True
+Case 026,nominal,best tested pressure-based rule with all load nodes monitored,True,1.8087993156740831,0,23048.75,True
+Case 026,nominal,upper envelope of four kernels,,,,,
+Case 028,IL 27 h,P,True,-0.8805013606722941,0,23048.75,False
+Case 028,IL 27 h,best tested time-based rule,True,-0.8805013606722941,0,23048.75,False
+Case 028,IL 27 h,default time-based rule,True,-0.8805013606722941,0,23048.75,False
+Case 028,IL 27 h,upper envelope of four kernels,True,1.5338778940671483,0,30500.0,True
+Case 028,IL 27 h,rectangular-pulse kernel,True,-0.8805013606722941,0,23048.75,False
+Case 028,IL 27 h,fixed 2-h outage kernel,True,-0.8805013606722941,0,23048.75,False
+Case 028,IL 27 h,hourly rescheduling,True,-0.8805013606722941,0,23292.5,False
+Case 028,IL 27 h,hourly rescheduling with pressure feedback,False,-0.8805013606722941,0,121275.0,False
+Case 028,IL 27 h,default pressure-based rule,True,-0.7295278771554383,0,29911.25,False
+Case 028,IL 27 h,best tested pressure-based rule with 3 monitors per zone,True,-0.7295278771554383,0,28067.5,False
+Case 028,IL 27 h,best tested pressure-based rule with all load nodes monitored,True,-0.7295278771554383,0,28067.5,False
+Case 028,WI 47 h,P,True,1.9245061529612484,0,23048.75,True
+Case 028,WI 47 h,best tested time-based rule,True,1.9245061529612484,0,23048.75,True
+Case 028,WI 47 h,default time-based rule,True,1.9245061529612484,0,23048.75,True
+Case 028,WI 47 h,upper envelope of four kernels,True,2.7513175219604893,0,30500.0,True
+Case 028,WI 47 h,rectangular-pulse kernel,True,1.9245061529612484,0,23048.75,True
+Case 028,WI 47 h,fixed 2-h outage kernel,True,1.9245061529612484,0,23048.75,True
+Case 028,WI 47 h,hourly rescheduling,True,1.9245061529612484,0,23292.5,True
+Case 028,WI 47 h,hourly rescheduling with pressure feedback,True,1.9245061529612484,0,23292.5,True
+Case 028,WI 47 h,default pressure-based rule,True,1.9245061529612484,0,25242.5,True
+Case 028,WI 47 h,best tested pressure-based rule with 3 monitors per zone,True,1.9245061529612484,0,23755.0,True
+Case 028,WI 47 h,best tested pressure-based rule with all load nodes monitored,True,1.9245061529612484,0,23755.0,True
+Case 028,WI 7 h,P,True,1.031044905819265,0,23048.75,False
+Case 028,WI 7 h,best tested time-based rule,True,1.031044905819265,0,23048.75,False
+Case 028,WI 7 h,default time-based rule,True,1.031044905819265,0,23048.75,False
+Case 028,WI 7 h,upper envelope of four kernels,True,2.9790493436308654,0,30500.0,True
+Case 028,WI 7 h,rectangular-pulse kernel,True,1.031044905819265,0,23048.75,False
+Case 028,WI 7 h,fixed 2-h outage kernel,True,1.031044905819265,0,23048.75,False
+Case 028,WI 7 h,hourly rescheduling,True,1.031044905819265,0,23292.5,False
+Case 028,WI 7 h,hourly rescheduling with pressure feedback,True,1.031044905819265,0,23292.5,False
+Case 028,WI 7 h,default pressure-based rule,True,1.031044905819265,0,26655.0,False
+Case 028,WI 7 h,best tested pressure-based rule with 3 monitors per zone,True,1.031044905819265,0,24536.25,False
+Case 028,WI 7 h,best tested pressure-based rule with all load nodes monitored,True,1.031044905819265,0,24536.25,False
+Case 028,household population 1,P,True,1.5036363500226297,0,23048.75,True
+Case 028,household population 1,best tested time-based rule,True,1.5036363500226297,0,23048.75,True
+Case 028,household population 1,default time-based rule,True,1.5036363500226297,0,23048.75,True
+Case 028,household population 1,upper envelope of four kernels,True,2.583030607575485,0,30500.0,True
+Case 028,household population 1,rectangular-pulse kernel,True,1.5036363500226297,0,23048.75,True
+Case 028,household population 1,fixed 2-h outage kernel,True,1.5036363500226297,0,23048.75,True
+Case 028,household population 1,hourly rescheduling,True,1.5036363500226297,0,23292.5,True
+Case 028,household population 1,hourly rescheduling with pressure feedback,True,1.5036363500226297,0,23292.5,True
+Case 028,household population 1,default pressure-based rule,True,1.5036363500226297,0,28247.5,True
+Case 028,household population 1,best tested pressure-based rule with 3 monitors per zone,True,1.5036363500226297,0,25242.5,True
+Case 028,household population 1,best tested pressure-based rule with all load nodes monitored,True,1.5036363500226297,0,25242.5,True
+Case 028,household population 2,P,True,0.6124417917029658,0,23048.75,False
+Case 028,household population 2,best tested time-based rule,True,0.6124417917029658,0,23048.75,False
+Case 028,household population 2,default time-based rule,True,0.6124417917029658,0,23048.75,False
+Case 028,household population 2,upper envelope of four kernels,True,1.8981106086101083,0,30500.0,True
+Case 028,household population 2,rectangular-pulse kernel,True,0.6124417917029658,0,23048.75,False
+Case 028,household population 2,fixed 2-h outage kernel,True,0.6124417917029658,0,23048.75,False
+Case 028,household population 2,hourly rescheduling,True,0.6124417917029658,0,23292.5,False
+Case 028,household population 2,hourly rescheduling with pressure feedback,True,0.6124417917029658,0,23292.5,False
+Case 028,household population 2,default pressure-based rule,True,0.6124417917029658,0,29583.75,False
+Case 028,household population 2,best tested pressure-based rule with 3 monitors per zone,True,0.6124417917029658,0,27361.25,False
+Case 028,household population 2,best tested pressure-based rule with all load nodes monitored,True,0.6124417917029658,0,27361.25,False
+Case 028,household population 3,P,True,-0.36361619612587126,0,23048.75,False
+Case 028,household population 3,best tested time-based rule,True,-0.36361619612587126,0,23048.75,False
+Case 028,household population 3,default time-based rule,True,-0.36361619612587126,0,23048.75,False
+Case 028,household population 3,upper envelope of four kernels,True,1.4764042188696571,0,30500.0,True
+Case 028,household population 3,rectangular-pulse kernel,True,-0.36361619612587126,0,23048.75,False
+Case 028,household population 3,fixed 2-h outage kernel,True,-0.36361619612587126,0,23048.75,False
+Case 028,household population 3,hourly rescheduling,True,-0.36361619612587126,0,23292.5,False
+Case 028,household population 3,hourly rescheduling with pressure feedback,True,-0.36361619612587126,0,23292.5,False
+Case 028,household population 3,default pressure-based rule,True,-0.36361619612587126,0,32262.5,False
+Case 028,household population 3,best tested pressure-based rule with 3 monitors per zone,True,-0.36361619612587126,0,30186.25,False
+Case 028,household population 3,best tested pressure-based rule with all load nodes monitored,True,-0.36361619612587126,0,30186.25,False
+Case 028,household population 4,P,True,0.8880468700250995,0,23048.75,False
+Case 028,household population 4,best tested time-based rule,True,0.8880468700250995,0,23048.75,False
+Case 028,household population 4,default time-based rule,True,0.8880468700250995,0,23048.75,False
+Case 028,household population 4,upper envelope of four kernels,True,1.923253756880168,0,30500.0,True
+Case 028,household population 4,rectangular-pulse kernel,True,0.8880468700250995,0,23048.75,False
+Case 028,household population 4,fixed 2-h outage kernel,True,0.8880468700250995,0,23048.75,False
+Case 028,household population 4,hourly rescheduling,True,0.8880468700250995,0,23292.5,False
+Case 028,household population 4,hourly rescheduling with pressure feedback,True,0.8880468700250995,0,23292.5,False
+Case 028,household population 4,default pressure-based rule,True,0.8880468700250995,0,28961.25,False
+Case 028,household population 4,best tested pressure-based rule with 3 monitors per zone,True,0.8880468700250995,0,26655.0,False
+Case 028,household population 4,best tested pressure-based rule with all load nodes monitored,True,0.8880468700250995,0,26655.0,False
+Case 028,household population 5,P,True,1.3335458304093728,0,23048.75,False
+Case 028,household population 5,best tested time-based rule,True,1.3335458304093728,0,23048.75,False
+Case 028,household population 5,default time-based rule,True,1.3335458304093728,0,23048.75,False
+Case 028,household population 5,upper envelope of four kernels,True,2.1510035628329085,0,30500.0,True
+Case 028,household population 5,rectangular-pulse kernel,True,1.3335458304093728,0,23048.75,False
+Case 028,household population 5,fixed 2-h outage kernel,True,1.3335458304093728,0,23048.75,False
+Case 028,household population 5,hourly rescheduling,True,1.3335458304093728,0,23292.5,False
+Case 028,household population 5,hourly rescheduling with pressure feedback,True,1.3335458304093728,0,23292.5,False
+Case 028,household population 5,default pressure-based rule,True,1.3335458304093728,0,28067.5,False
+Case 028,household population 5,best tested pressure-based rule with 3 monitors per zone,True,1.3335458304093728,0,26655.0,False
+Case 028,household population 5,best tested pressure-based rule with all load nodes monitored,True,1.3335458304093728,0,26655.0,False
+Case 028,nominal,P,True,1.5587478456600987,0,23048.75,True
+Case 028,nominal,best tested time-based rule,True,1.5587478456600987,0,23048.75,True
+Case 028,nominal,default time-based rule,True,1.5587478456600987,0,23048.75,True
+Case 028,nominal,upper envelope of four kernels,True,2.467163981752947,0,30500.0,True
+Case 028,nominal,rectangular-pulse kernel,True,1.5587478456600987,0,23048.75,True
+Case 028,nominal,fixed 2-h outage kernel,True,1.5587478456600987,0,23048.75,True
+Case 028,nominal,hourly rescheduling,True,1.5587478456600987,0,23292.5,True
+Case 028,nominal,hourly rescheduling with pressure feedback,True,1.5587478456600987,0,23292.5,True
+Case 028,nominal,default pressure-based rule,True,1.5587478456600987,0,27361.25,True
+Case 028,nominal,best tested pressure-based rule with 3 monitors per zone,True,1.5587478456600987,0,23830.0,True
+Case 028,nominal,best tested pressure-based rule with all load nodes monitored,True,1.5587478456600987,0,23830.0,True
+Case 043,IL 27 h,best tested time-based rule,False,-1.8264994383549449,0,62080.0,False
+Case 043,IL 27 h,default time-based rule,True,-11.589486732591796,0,3692.5,False
+Case 043,IL 27 h,rectangular-pulse kernel,True,-7.57140034854846,0,5705.0,False
+Case 043,IL 27 h,fixed 2-h outage kernel,True,-8.860814700688751,0,2571.25,False
+Case 043,IL 27 h,hourly rescheduling,False,6.978297354819962,0,178320.0,False
+Case 043,IL 27 h,hourly rescheduling with pressure feedback,False,6.978297354819962,0,178320.0,False
+Case 043,IL 27 h,default pressure-based rule,True,-7.895455654665187,0,5447.5,False
+Case 043,IL 27 h,best tested pressure-based rule with 3 monitors per zone,True,-5.598297521558146,0,16086.25,False
+Case 043,IL 27 h,best tested pressure-based rule with all load nodes monitored,False,-2.939431177837829,0,43050.0,False
+Case 043,IL 27 h,P,,,,,
+Case 043,IL 27 h,upper envelope of four kernels,,,,,
+Case 043,WI 47 h,best tested time-based rule,False,-0.42401578194252054,0,62080.0,False
+Case 043,WI 47 h,default time-based rule,True,-4.344678667389571,0,3692.5,False
+Case 043,WI 47 h,rectangular-pulse kernel,True,-3.482977105791179,0,5705.0,False
+Case 043,WI 47 h,fixed 2-h outage kernel,True,-3.4620099108580398,0,2571.25,False
+Case 043,WI 47 h,hourly rescheduling,False,6.978297354819962,0,178320.0,False
+Case 043,WI 47 h,hourly rescheduling with pressure feedback,False,6.978297354819962,0,178320.0,False
+Case 043,WI 47 h,default pressure-based rule,True,-2.6136204079431837,0,6032.5,False
+Case 043,WI 47 h,best tested pressure-based rule with 3 monitors per zone,True,-2.077906976275363,0,18501.25,False
+Case 043,WI 47 h,best tested pressure-based rule with all load nodes monitored,False,-0.04297163435805071,0,45322.5,False
+Case 043,WI 47 h,P,,,,,
+Case 043,WI 47 h,upper envelope of four kernels,,,,,
+Case 043,WI 7 h,best tested time-based rule,False,0.4150953375630372,0,62080.0,False
+Case 043,WI 7 h,default time-based rule,True,-5.373834552577788,0,3692.5,False
+Case 043,WI 7 h,rectangular-pulse kernel,True,-2.86372065238769,0,5705.0,False
+Case 043,WI 7 h,fixed 2-h outage kernel,True,-3.7957412662292125,0,2571.25,False
+Case 043,WI 7 h,hourly rescheduling,False,6.978297354819962,0,178320.0,False
+Case 043,WI 7 h,hourly rescheduling with pressure feedback,False,6.978297354819962,0,178320.0,False
+Case 043,WI 7 h,default pressure-based rule,True,-3.9814011222063095,0,4862.5,False
+Case 043,WI 7 h,best tested pressure-based rule with 3 monitors per zone,True,-2.375233154449531,0,13727.5,False
+Case 043,WI 7 h,best tested pressure-based rule with all load nodes monitored,True,-2.7044923567178447,0,17468.75,False
+Case 043,WI 7 h,P,,,,,
+Case 043,WI 7 h,upper envelope of four kernels,,,,,
+Case 043,household population 1,best tested time-based rule,False,-0.38976836153046374,0,62080.0,False
+Case 043,household population 1,default time-based rule,True,-5.381051631430401,0,3692.5,False
+Case 043,household population 1,rectangular-pulse kernel,True,-4.379952998884333,0,5705.0,False
+Case 043,household population 1,fixed 2-h outage kernel,True,-4.4206977930141695,0,2571.25,False
+Case 043,household population 1,hourly rescheduling,False,6.978297354819962,0,178320.0,False
+Case 043,household population 1,hourly rescheduling with pressure feedback,False,6.978297354819962,0,178320.0,False
+Case 043,household population 1,default pressure-based rule,True,-3.579854129300487,0,5740.0,False
+Case 043,household population 1,best tested pressure-based rule with 3 monitors per zone,True,-2.7066682594069484,0,17050.0,False
+Case 043,household population 1,best tested pressure-based rule with all load nodes monitored,False,-0.6156066010405724,0,43267.5,False
+Case 043,household population 1,P,,,,,
+Case 043,household population 1,upper envelope of four kernels,,,,,
+Case 043,household population 2,best tested time-based rule,False,-1.0004293392011663,0,62080.0,False
+Case 043,household population 2,default time-based rule,True,-6.369188148604721,0,3692.5,False
+Case 043,household population 2,rectangular-pulse kernel,True,-4.8846596793850106,0,5705.0,False
+Case 043,household population 2,fixed 2-h outage kernel,True,-5.036146356830971,0,2571.25,False
+Case 043,household population 2,hourly rescheduling,False,6.978297354819962,0,178320.0,False
+Case 043,household population 2,hourly rescheduling with pressure feedback,False,6.978297354819962,0,178320.0,False
+Case 043,household population 2,default pressure-based rule,True,-5.168587398981483,0,5935.0,False
+Case 043,household population 2,best tested pressure-based rule with 3 monitors per zone,True,-4.65236022490149,0,17552.5,False
+Case 043,household population 2,best tested pressure-based rule with all load nodes monitored,False,-1.313616321626491,0,42618.75,False
+Case 043,household population 2,P,,,,,
+Case 043,household population 2,upper envelope of four kernels,,,,,
+Case 043,household population 3,best tested time-based rule,False,-0.3234212201005628,0,62080.0,False
+Case 043,household population 3,default time-based rule,True,-7.471081656296004,0,3692.5,False
+Case 043,household population 3,rectangular-pulse kernel,True,-5.9002294801031185,0,5705.0,False
+Case 043,household population 3,fixed 2-h outage kernel,True,-6.223756707171826,0,2571.25,False
+Case 043,household population 3,hourly rescheduling,False,6.978297354819962,0,178320.0,False
+Case 043,household population 3,hourly rescheduling with pressure feedback,False,6.978297354819962,0,178320.0,False
+Case 043,household population 3,default pressure-based rule,True,-6.621642011980206,0,6227.5,False
+Case 043,household population 3,best tested pressure-based rule with 3 monitors per zone,False,-6.487413864942041,0,29323.75,False
+Case 043,household population 3,best tested pressure-based rule with all load nodes monitored,False,-0.14239597806133672,0,43042.5,False
+Case 043,household population 3,P,,,,,
+Case 043,household population 3,upper envelope of four kernels,,,,,
+Case 043,household population 4,best tested time-based rule,False,-0.630127222287652,0,62080.0,False
+Case 043,household population 4,default time-based rule,True,-6.514814397008399,0,3692.5,False
+Case 043,household population 4,rectangular-pulse kernel,True,-5.63098403498981,0,5705.0,False
+Case 043,household population 4,fixed 2-h outage kernel,True,-5.459778475085486,0,2571.25,False
+Case 043,household population 4,hourly rescheduling,False,6.978297354819962,0,178320.0,False
+Case 043,household population 4,hourly rescheduling with pressure feedback,False,6.978297354819962,0,178320.0,False
+Case 043,household population 4,default pressure-based rule,True,-4.35930309599965,0,5935.0,False
+Case 043,household population 4,best tested pressure-based rule with 3 monitors per zone,True,-3.6856571134239577,0,17398.75,False
+Case 043,household population 4,best tested pressure-based rule with all load nodes monitored,False,-1.36958606940251,0,43466.25,False
+Case 043,household population 4,P,,,,,
+Case 043,household population 4,upper envelope of four kernels,,,,,
+Case 043,household population 5,best tested time-based rule,False,-0.6752069995865627,0,62080.0,False
+Case 043,household population 5,default time-based rule,True,-5.834839178640429,0,3692.5,False
+Case 043,household population 5,rectangular-pulse kernel,True,-5.015223572762767,0,5705.0,False
+Case 043,household population 5,fixed 2-h outage kernel,True,-5.172453484574513,0,2571.25,False
+Case 043,household population 5,hourly rescheduling,False,6.978297354819962,0,178320.0,False
+Case 043,household population 5,hourly rescheduling with pressure feedback,False,6.978297354819962,0,178320.0,False
+Case 043,household population 5,default pressure-based rule,True,-3.363559354450619,0,5837.5,False
+Case 043,household population 5,best tested pressure-based rule with 3 monitors per zone,True,-2.3242819404937167,0,17203.75,False
+Case 043,household population 5,best tested pressure-based rule with all load nodes monitored,False,-0.6344360785764123,0,43173.75,False
+Case 043,household population 5,P,,,,,
+Case 043,household population 5,upper envelope of four kernels,,,,,
+Case 043,nominal,best tested time-based rule,False,-0.2790969183069652,0,62080.0,False
+Case 043,nominal,default time-based rule,True,-5.2147936355101265,0,3692.5,False
+Case 043,nominal,rectangular-pulse kernel,True,-4.053090171419329,0,5705.0,False
+Case 043,nominal,fixed 2-h outage kernel,True,-4.277375771450765,0,2571.25,False
+Case 043,nominal,hourly rescheduling,False,6.978297354819962,0,178320.0,False
+Case 043,nominal,hourly rescheduling with pressure feedback,False,6.978297354819962,0,178320.0,False
+Case 043,nominal,default pressure-based rule,True,-3.294929997647196,0,5837.5,False
+Case 043,nominal,best tested pressure-based rule with 3 monitors per zone,True,-2.5129251064524856,0,17050.0,False
+Case 043,nominal,best tested pressure-based rule with all load nodes monitored,False,-0.5204274789588227,0,43627.5,False
+Case 043,nominal,P,,,,,
+Case 043,nominal,upper envelope of four kernels,,,,,
+Case 044,IL 27 h,best tested time-based rule,False,-0.10755731294522673,0,68100.0,False
+Case 044,IL 27 h,default time-based rule,True,-2.919684481270378,0,23048.75,False
+Case 044,IL 27 h,rectangular-pulse kernel,True,-2.919684481270378,0,23048.75,False
+Case 044,IL 27 h,fixed 2-h outage kernel,True,-2.919684481270378,0,23048.75,False
+Case 044,IL 27 h,hourly rescheduling,False,6.978297354819962,0,178320.0,False
+Case 044,IL 27 h,hourly rescheduling with pressure feedback,False,6.978297354819962,0,178320.0,False
+Case 044,IL 27 h,default pressure-based rule,True,-2.919684481270378,0,25906.25,False
+Case 044,IL 27 h,best tested pressure-based rule with 3 monitors per zone,False,-1.3480887519563487,0,62022.5,False
+Case 044,IL 27 h,best tested pressure-based rule with all load nodes monitored,False,-0.2311394259180929,0,64247.5,False
+Case 044,IL 27 h,P,,,,,
+Case 044,IL 27 h,upper envelope of four kernels,,,,,
+Case 044,WI 47 h,best tested time-based rule,False,1.63263268768447,0,68100.0,False
+Case 044,WI 47 h,default time-based rule,True,-0.10311865585069983,0,23048.75,False
+Case 044,WI 47 h,rectangular-pulse kernel,True,-0.10311865585069983,0,23048.75,False
+Case 044,WI 47 h,fixed 2-h outage kernel,True,-0.10311865585069983,0,23048.75,False
+Case 044,WI 47 h,hourly rescheduling,False,6.978297354819962,0,178320.0,False
+Case 044,WI 47 h,hourly rescheduling with pressure feedback,False,6.978297354819962,0,178320.0,False
+Case 044,WI 47 h,default pressure-based rule,True,-0.10311865585069983,0,26858.75,False
+Case 044,WI 47 h,best tested pressure-based rule with 3 monitors per zone,False,1.2972900425240128,0,62022.5,False
+Case 044,WI 47 h,best tested pressure-based rule with all load nodes monitored,False,1.9777496366218128,0,63617.5,False
+Case 044,WI 47 h,P,,,,,
+Case 044,WI 47 h,upper envelope of four kernels,,,,,
+Case 044,WI 7 h,best tested time-based rule,False,1.4758206279291364,0,68100.0,False
+Case 044,WI 7 h,default time-based rule,True,-0.6365380259345231,0,23048.75,False
+Case 044,WI 7 h,rectangular-pulse kernel,True,-0.6365380259345231,0,23048.75,False
+Case 044,WI 7 h,fixed 2-h outage kernel,True,-0.6365380259345231,0,23048.75,False
+Case 044,WI 7 h,hourly rescheduling,False,6.978297354819962,0,178320.0,False
+Case 044,WI 7 h,hourly rescheduling with pressure feedback,False,6.978297354819962,0,178320.0,False
+Case 044,WI 7 h,default pressure-based rule,True,-0.6365380259345231,0,23048.75,False
+Case 044,WI 7 h,best tested pressure-based rule with 3 monitors per zone,False,1.0355135198409737,0,62022.5,False
+Case 044,WI 7 h,best tested pressure-based rule with all load nodes monitored,False,1.4290916849105781,0,62902.5,False
+Case 044,WI 7 h,P,,,,,
+Case 044,WI 7 h,upper envelope of four kernels,,,,,
+Case 044,household population 1,best tested time-based rule,False,1.678290863159243,0,68100.0,False
+Case 044,household population 1,default time-based rule,True,-0.6468876863221603,0,23048.75,False
+Case 044,household population 1,rectangular-pulse kernel,True,-0.6468876863221603,0,23048.75,False
+Case 044,household population 1,fixed 2-h outage kernel,True,-0.6468876863221603,0,23048.75,False
+Case 044,household population 1,hourly rescheduling,False,6.978297354819962,0,178320.0,False
+Case 044,household population 1,hourly rescheduling with pressure feedback,False,6.978297354819962,0,178320.0,False
+Case 044,household population 1,default pressure-based rule,True,-0.6468876863221603,0,27425.0,False
+Case 044,household population 1,best tested pressure-based rule with 3 monitors per zone,False,0.965435563076401,0,62022.5,False
+Case 044,household population 1,best tested pressure-based rule with all load nodes monitored,False,1.748581913823176,0,63902.5,False
+Case 044,household population 1,P,,,,,
+Case 044,household population 1,upper envelope of four kernels,,,,,
+Case 044,household population 2,best tested time-based rule,False,1.093908017254169,0,68100.0,False
+Case 044,household population 2,default time-based rule,True,-2.4919367852607146,0,23048.75,False
+Case 044,household population 2,rectangular-pulse kernel,True,-2.4919367852607146,0,23048.75,False
+Case 044,household population 2,fixed 2-h outage kernel,True,-2.4919367852607146,0,23048.75,False
+Case 044,household population 2,hourly rescheduling,False,6.978297354819962,0,178320.0,False
+Case 044,household population 2,hourly rescheduling with pressure feedback,False,6.978297354819962,0,178320.0,False
+Case 044,household population 2,default pressure-based rule,True,-2.4919367852607146,0,27335.0,False
+Case 044,household population 2,best tested pressure-based rule with 3 monitors per zone,False,1.0686851960943233,0,62022.5,False
+Case 044,household population 2,best tested pressure-based rule with all load nodes monitored,False,1.2539484109340113,0,64107.5,False
+Case 044,household population 2,P,,,,,
+Case 044,household population 2,upper envelope of four kernels,,,,,
+Case 044,household population 3,best tested time-based rule,False,1.396862292032807,0,68100.0,False
+Case 044,household population 3,default time-based rule,True,-4.064255222125753,0,23048.75,False
+Case 044,household population 3,rectangular-pulse kernel,True,-4.064255222125753,0,23048.75,False
+Case 044,household population 3,fixed 2-h outage kernel,True,-4.064255222125753,0,23048.75,False
+Case 044,household population 3,hourly rescheduling,False,6.978297354819962,0,178320.0,False
+Case 044,household population 3,hourly rescheduling with pressure feedback,False,6.978297354819962,0,178320.0,False
+Case 044,household population 3,default pressure-based rule,True,-4.064255222125753,0,29903.75,False
+Case 044,household population 3,best tested pressure-based rule with 3 monitors per zone,False,0.6120620074939148,0,62022.5,False
+Case 044,household population 3,best tested pressure-based rule with all load nodes monitored,False,1.9521190261859722,0,64567.5,False
+Case 044,household population 3,P,,,,,
+Case 044,household population 3,upper envelope of four kernels,,,,,
+Case 044,household population 4,best tested time-based rule,False,0.8296515397716734,0,68100.0,False
+Case 044,household population 4,default time-based rule,True,-1.42447190162563,0,23048.75,False
+Case 044,household population 4,rectangular-pulse kernel,True,-1.42447190162563,0,23048.75,False
+Case 044,household population 4,fixed 2-h outage kernel,True,-1.42447190162563,0,23048.75,False
+Case 044,household population 4,hourly rescheduling,False,6.978297354819962,0,178320.0,False
+Case 044,household population 4,hourly rescheduling with pressure feedback,False,6.978297354819962,0,178320.0,False
+Case 044,household population 4,default pressure-based rule,True,-1.42447190162563,0,26858.75,False
+Case 044,household population 4,best tested pressure-based rule with 3 monitors per zone,False,0.30641812064725366,0,62022.5,False
+Case 044,household population 4,best tested pressure-based rule with all load nodes monitored,False,1.1747808574600098,0,64712.5,False
+Case 044,household population 4,P,,,,,
+Case 044,household population 4,upper envelope of four kernels,,,,,
+Case 044,household population 5,best tested time-based rule,False,1.0992675559944396,0,68100.0,False
+Case 044,household population 5,default time-based rule,True,-0.525419147747568,0,23048.75,False
+Case 044,household population 5,rectangular-pulse kernel,True,-0.525419147747568,0,23048.75,False
+Case 044,household population 5,fixed 2-h outage kernel,True,-0.525419147747568,0,23048.75,False
+Case 044,household population 5,hourly rescheduling,False,6.978297354819962,0,178320.0,False
+Case 044,household population 5,hourly rescheduling with pressure feedback,False,6.978297354819962,0,178320.0,False
+Case 044,household population 5,default pressure-based rule,True,-0.525419147747568,0,26858.75,False
+Case 044,household population 5,best tested pressure-based rule with 3 monitors per zone,False,0.3816603507758569,0,62022.5,False
+Case 044,household population 5,best tested pressure-based rule with all load nodes monitored,False,1.896915928804662,0,64402.5,False
+Case 044,household population 5,P,,,,,
+Case 044,household population 5,upper envelope of four kernels,,,,,
+Case 044,nominal,best tested time-based rule,False,1.5966302593356057,0,68100.0,False
+Case 044,nominal,default time-based rule,True,-0.4820964455154306,0,23048.75,False
+Case 044,nominal,rectangular-pulse kernel,True,-0.4820964455154306,0,23048.75,False
+Case 044,nominal,fixed 2-h outage kernel,True,-0.4820964455154306,0,23048.75,False
+Case 044,nominal,hourly rescheduling,False,6.978297354819962,0,178320.0,False
+Case 044,nominal,hourly rescheduling with pressure feedback,False,6.978297354819962,0,178320.0,False
+Case 044,nominal,default pressure-based rule,True,-0.4820964455154306,0,26382.5,False
+Case 044,nominal,best tested pressure-based rule with 3 monitors per zone,False,0.9510441930548466,0,62022.5,False
+Case 044,nominal,best tested pressure-based rule with all load nodes monitored,False,1.9104587911173712,0,64017.5,False
+Case 044,nominal,P,,,,,
+Case 044,nominal,upper envelope of four kernels,,,,,
+Case 045,IL 27 h,P,True,-0.9023467004239205,0,21187.5,False
+Case 045,IL 27 h,best tested time-based rule,False,-0.18147307291554313,0,62080.0,False
+Case 045,IL 27 h,default time-based rule,True,-8.954600851601601,0,3692.5,False
+Case 045,IL 27 h,rectangular-pulse kernel,True,-6.987812583433804,0,4278.75,False
+Case 045,IL 27 h,fixed 2-h outage kernel,True,-8.468657310583778,0,2302.5,False
+Case 045,IL 27 h,hourly rescheduling,True,-0.9023467004239205,0,21187.5,False
+Case 045,IL 27 h,hourly rescheduling with pressure feedback,False,-0.18147307291554313,0,160560.0,False
+Case 045,IL 27 h,default pressure-based rule,True,-5.528076443715297,0,16725.0,False
+Case 045,IL 27 h,best tested pressure-based rule with 3 monitors per zone,False,-0.18147307291554313,0,52091.25,False
+Case 045,IL 27 h,best tested pressure-based rule with all load nodes monitored,False,-0.18147307291554313,0,54922.5,False
+Case 045,IL 27 h,upper envelope of four kernels,,,,,
+Case 045,WI 47 h,P,True,1.060366731332619,0,21187.5,False
+Case 045,WI 47 h,best tested time-based rule,False,1.7436539743480177,0,62080.0,False
+Case 045,WI 47 h,default time-based rule,True,-3.10459900474738,0,3692.5,False
+Case 045,WI 47 h,rectangular-pulse kernel,True,-2.992821041800847,0,4278.75,False
+Case 045,WI 47 h,fixed 2-h outage kernel,True,-3.1872906672450205,0,2302.5,False
+Case 045,WI 47 h,hourly rescheduling,True,1.060366731332619,0,21187.5,False
+Case 045,WI 47 h,hourly rescheduling with pressure feedback,True,1.2468751064689114,0,28985.0,False
+Case 045,WI 47 h,default pressure-based rule,True,-1.6718299895365452,0,14792.5,False
+Case 045,WI 47 h,best tested pressure-based rule with 3 monitors per zone,False,1.8013598985869417,0,59966.25,False
+Case 045,WI 47 h,best tested pressure-based rule with all load nodes monitored,False,1.8825132886780096,0,88667.5,False
+Case 045,WI 47 h,upper envelope of four kernels,,,,,
+Case 045,WI 7 h,P,True,1.4458483678735394,0,21187.5,True
+Case 045,WI 7 h,best tested time-based rule,False,1.4458483678735394,0,62080.0,False
+Case 045,WI 7 h,default time-based rule,True,-3.915776567174291,0,3692.5,False
+Case 045,WI 7 h,rectangular-pulse kernel,True,-3.2793130300696567,0,4278.75,False
+Case 045,WI 7 h,fixed 2-h outage kernel,True,-3.3738386527614765,0,2302.5,False
+Case 045,WI 7 h,hourly rescheduling,True,1.4458483678735394,0,21187.5,True
+Case 045,WI 7 h,hourly rescheduling with pressure feedback,True,1.4458483678735394,0,23532.5,True
+Case 045,WI 7 h,default pressure-based rule,True,-2.313069088388604,0,10482.5,False
+Case 045,WI 7 h,best tested pressure-based rule with 3 monitors per zone,True,1.4155430026348903,0,24782.5,True
+Case 045,WI 7 h,best tested pressure-based rule with all load nodes monitored,True,1.4458483678735394,0,26528.75,True
+Case 045,WI 7 h,upper envelope of four kernels,,,,,
+Case 045,household population 1,P,True,0.5225586308980116,0,21187.5,False
+Case 045,household population 1,best tested time-based rule,False,1.7808840289261445,0,62080.0,False
+Case 045,household population 1,default time-based rule,True,-4.168372672027727,0,3692.5,False
+Case 045,household population 1,rectangular-pulse kernel,True,-3.6887139785001364,0,4278.75,False
+Case 045,household population 1,fixed 2-h outage kernel,True,-4.237924973808906,0,2302.5,False
+Case 045,household population 1,hourly rescheduling,True,0.5225586308980116,0,21187.5,False
+Case 045,household population 1,hourly rescheduling with pressure feedback,True,0.9727011180005799,0,24620.0,False
+Case 045,household population 1,default pressure-based rule,True,-1.9438260220567907,0,14972.5,False
+Case 045,household population 1,best tested pressure-based rule with 3 monitors per zone,False,1.6907466743091866,0,52236.25,False
+Case 045,household population 1,best tested pressure-based rule with all load nodes monitored,False,2.0164707445989047,0,55212.5,False
+Case 045,household population 1,upper envelope of four kernels,,,,,
+Case 045,household population 2,P,True,1.180486660530905,0,21187.5,False
+Case 045,household population 2,best tested time-based rule,False,1.2199198720782223,0,62080.0,False
+Case 045,household population 2,default time-based rule,True,-5.172369489510985,0,3692.5,False
+Case 045,household population 2,rectangular-pulse kernel,True,-4.7112782480828,0,4278.75,False
+Case 045,household population 2,fixed 2-h outage kernel,True,-4.920974956932291,0,2302.5,False
+Case 045,household population 2,hourly rescheduling,True,1.180486660530905,0,21187.5,False
+Case 045,household population 2,hourly rescheduling with pressure feedback,True,1.2199198720782223,0,36582.5,False
+Case 045,household population 2,default pressure-based rule,True,-2.3236091836598334,0,18217.5,False
+Case 045,household population 2,best tested pressure-based rule with 3 monitors per zone,False,1.2199198720782223,0,59167.5,False
+Case 045,household population 2,best tested pressure-based rule with all load nodes monitored,False,1.2199198720782223,0,59167.5,False
+Case 045,household population 2,upper envelope of four kernels,,,,,
+Case 045,household population 3,P,True,-0.7143344115421867,0,21187.5,False
+Case 045,household population 3,best tested time-based rule,False,-0.7143344115421867,0,62080.0,False
+Case 045,household population 3,default time-based rule,True,-6.007351664925685,0,3692.5,False
+Case 045,household population 3,rectangular-pulse kernel,True,-5.544028092507709,0,4278.75,False
+Case 045,household population 3,fixed 2-h outage kernel,True,-6.33138112483648,0,2302.5,False
+Case 045,household population 3,hourly rescheduling,True,-0.7143344115421867,0,21187.5,False
+Case 045,household population 3,hourly rescheduling with pressure feedback,False,-0.7143344115421867,0,160560.0,False
+Case 045,household population 3,default pressure-based rule,True,-1.6902776489176572,0,22426.25,False
+Case 045,household population 3,best tested pressure-based rule with 3 monitors per zone,False,-0.7143344115421867,0,101440.0,False
+Case 045,household population 3,best tested pressure-based rule with all load nodes monitored,False,-0.7143344115421867,0,101440.0,False
+Case 045,household population 3,upper envelope of four kernels,,,,,
+Case 045,household population 4,P,True,-0.41900692775143233,0,21187.5,False
+Case 045,household population 4,best tested time-based rule,False,1.011839841615536,0,62080.0,False
+Case 045,household population 4,default time-based rule,True,-5.246240116529999,0,3692.5,False
+Case 045,household population 4,rectangular-pulse kernel,True,-5.110043987222346,0,4278.75,False
+Case 045,household population 4,fixed 2-h outage kernel,True,-5.1704497272846615,0,2302.5,False
+Case 045,household population 4,hourly rescheduling,True,-0.41900692775143233,0,21187.5,False
+Case 045,household population 4,hourly rescheduling with pressure feedback,True,0.8488794179609849,0,30750.0,False
+Case 045,household population 4,default pressure-based rule,True,-3.953797108345019,0,17283.75,False
+Case 045,household population 4,best tested pressure-based rule with 3 monitors per zone,False,-0.47281917845164434,0,57818.75,False
+Case 045,household population 4,best tested pressure-based rule with all load nodes monitored,False,-0.47281917845164434,0,59021.25,False
+Case 045,household population 4,upper envelope of four kernels,,,,,
+Case 045,household population 5,P,True,0.34842482630232624,0,21187.5,False
+Case 045,household population 5,best tested time-based rule,False,1.5508474263461427,0,62080.0,False
+Case 045,household population 5,default time-based rule,True,-4.728230461628943,0,3692.5,False
+Case 045,household population 5,rectangular-pulse kernel,True,-4.522816646995103,0,4278.75,False
+Case 045,household population 5,fixed 2-h outage kernel,True,-4.428604605830615,0,2302.5,False
+Case 045,household population 5,hourly rescheduling,True,0.34842482630232624,0,21187.5,False
+Case 045,household population 5,hourly rescheduling with pressure feedback,True,1.2239149664741604,0,29141.25,False
+Case 045,household population 5,default pressure-based rule,True,-3.5595341401803466,0,17186.25,False
+Case 045,household population 5,best tested pressure-based rule with 3 monitors per zone,False,0.49193726431376505,0,54726.25,False
+Case 045,household population 5,best tested pressure-based rule with all load nodes monitored,False,0.49193726431376505,0,57342.5,False
+Case 045,household population 5,upper envelope of four kernels,,,,,
+Case 045,nominal,P,True,1.403780097967163,0,21187.5,True
+Case 045,nominal,best tested time-based rule,False,1.8651106864650995,0,62080.0,False
+Case 045,nominal,default time-based rule,True,-3.9930845970008275,0,3692.5,False
+Case 045,nominal,rectangular-pulse kernel,True,-3.765529427624248,0,4278.75,False
+Case 045,nominal,fixed 2-h outage kernel,True,-4.001854276552679,0,2302.5,False
+Case 045,nominal,hourly rescheduling,True,1.403780097967163,0,21187.5,True
+Case 045,nominal,hourly rescheduling with pressure feedback,True,1.403780097967163,0,21187.5,True
+Case 045,nominal,default pressure-based rule,True,-1.821938168239103,0,15576.25,False
+Case 045,nominal,best tested pressure-based rule with 3 monitors per zone,False,1.6280823007037684,0,53807.5,False
+Case 045,nominal,best tested pressure-based rule with all load nodes monitored,False,1.6280823007037684,0,55688.75,False
+Case 045,nominal,upper envelope of four kernels,,,,,
+Case 046,IL 27 h,P,True,-0.18147307291554313,0,36372.5,False
+Case 046,IL 27 h,best tested time-based rule,False,-0.18147307291554313,0,62080.0,False
+Case 046,IL 27 h,default time-based rule,True,-4.451992815667059,0,23048.75,False
+Case 046,IL 27 h,rectangular-pulse kernel,True,-1.7988471165157929,0,28827.5,False
+Case 046,IL 27 h,fixed 2-h outage kernel,True,-4.451992815667059,0,23810.0,False
+Case 046,IL 27 h,hourly rescheduling,False,6.978297354819962,0,178320.0,False
+Case 046,IL 27 h,hourly rescheduling with pressure feedback,False,6.978297354819962,0,178320.0,False
+Case 046,IL 27 h,default pressure-based rule,True,-4.228186645104436,0,31688.75,False
+Case 046,IL 27 h,best tested pressure-based rule with 3 monitors per zone,False,-0.18147307291554313,0,74111.25,False
+Case 046,IL 27 h,best tested pressure-based rule with all load nodes monitored,False,-0.18147307291554313,0,74201.25,False
+Case 046,IL 27 h,upper envelope of four kernels,,,,,
+Case 046,WI 47 h,P,True,1.4744064669671815,0,36372.5,True
+Case 046,WI 47 h,best tested time-based rule,False,1.7436539743480177,0,62080.0,False
+Case 046,WI 47 h,default time-based rule,True,-0.3129578774090772,0,23048.75,False
+Case 046,WI 47 h,rectangular-pulse kernel,True,0.6229986637472424,0,28827.5,False
+Case 046,WI 47 h,fixed 2-h outage kernel,True,-0.014461600809413019,0,23810.0,False
+Case 046,WI 47 h,hourly rescheduling,False,6.978297354819962,0,178320.0,False
+Case 046,WI 47 h,hourly rescheduling with pressure feedback,False,6.978297354819962,0,178320.0,False
+Case 046,WI 47 h,default pressure-based rule,True,-0.3129578774090772,0,33905.0,False
+Case 046,WI 47 h,best tested pressure-based rule with 3 monitors per zone,False,2.189911115787401,0,93195.0,False
+Case 046,WI 47 h,best tested pressure-based rule with all load nodes monitored,False,2.189911115787401,0,93195.0,False
+Case 046,WI 47 h,upper envelope of four kernels,,,,,
+Case 046,WI 7 h,P,True,1.4458483678735394,0,36372.5,True
+Case 046,WI 7 h,best tested time-based rule,False,1.4458483678735394,0,62080.0,False
+Case 046,WI 7 h,default time-based rule,True,-1.6243103968539163,0,23048.75,False
+Case 046,WI 7 h,rectangular-pulse kernel,True,0.46087840031092364,0,28827.5,False
+Case 046,WI 7 h,fixed 2-h outage kernel,True,-1.2763173021083352,0,23810.0,False
+Case 046,WI 7 h,hourly rescheduling,False,6.978297354819962,0,178320.0,False
+Case 046,WI 7 h,hourly rescheduling with pressure feedback,False,6.978297354819962,0,178320.0,False
+Case 046,WI 7 h,default pressure-based rule,True,-1.6243103968539163,0,29480.0,False
+Case 046,WI 7 h,best tested pressure-based rule with 3 monitors per zone,False,1.4458483678735394,0,50823.75,False
+Case 046,WI 7 h,best tested pressure-based rule with all load nodes monitored,False,1.4458483678735394,0,51562.5,False
+Case 046,WI 7 h,upper envelope of four kernels,,,,,
+Case 046,household population 1,P,True,0.9839600432644177,0,36372.5,False
+Case 046,household population 1,best tested time-based rule,False,1.7808840289261445,0,62080.0,False
+Case 046,household population 1,default time-based rule,True,-0.9305672345916104,0,23048.75,False
+Case 046,household population 1,rectangular-pulse kernel,True,0.27041932987369743,0,28827.5,False
+Case 046,household population 1,fixed 2-h outage kernel,True,-0.7514137065926385,0,23810.0,False
+Case 046,household population 1,hourly rescheduling,False,6.978297354819962,0,178320.0,False
+Case 046,household population 1,hourly rescheduling with pressure feedback,False,6.978297354819962,0,178320.0,False
+Case 046,household population 1,default pressure-based rule,True,-0.9305672345916104,0,33905.0,False
+Case 046,household population 1,best tested pressure-based rule with 3 monitors per zone,False,2.0267677748904678,0,77033.75,False
+Case 046,household population 1,best tested pressure-based rule with all load nodes monitored,False,2.0267677748904678,0,77840.0,False
+Case 046,household population 1,upper envelope of four kernels,,,,,
+Case 046,household population 2,P,True,0.4412012856825372,0,36372.5,False
+Case 046,household population 2,best tested time-based rule,False,1.2199198720782223,0,62080.0,False
+Case 046,household population 2,default time-based rule,True,-2.2420335101594002,0,23048.75,False
+Case 046,household population 2,rectangular-pulse kernel,True,-0.8724604963872488,0,28827.5,False
+Case 046,household population 2,fixed 2-h outage kernel,True,-1.9883189477206549,0,23810.0,False
+Case 046,household population 2,hourly rescheduling,False,6.978297354819962,0,178320.0,False
+Case 046,household population 2,hourly rescheduling with pressure feedback,False,6.978297354819962,0,178320.0,False
+Case 046,household population 2,default pressure-based rule,True,-2.2420335101594002,0,35365.0,False
+Case 046,household population 2,best tested pressure-based rule with 3 monitors per zone,False,1.2199198720782223,0,92680.0,False
+Case 046,household population 2,best tested pressure-based rule with all load nodes monitored,False,1.2199198720782223,0,92680.0,False
+Case 046,household population 2,upper envelope of four kernels,,,,,
+Case 046,household population 3,P,True,-0.7143344115421867,0,36372.5,False
+Case 046,household population 3,best tested time-based rule,False,-0.7143344115421867,0,62080.0,False
+Case 046,household population 3,default time-based rule,True,-3.6864818209072006,0,23048.75,False
+Case 046,household population 3,rectangular-pulse kernel,True,-1.5704004091155097,0,28827.5,False
+Case 046,household population 3,fixed 2-h outage kernel,True,-2.618034921907812,0,23810.0,False
+Case 046,household population 3,hourly rescheduling,False,6.978297354819962,0,178320.0,False
+Case 046,household population 3,hourly rescheduling with pressure feedback,False,6.978297354819962,0,178320.0,False
+Case 046,household population 3,default pressure-based rule,True,-3.6864818209072006,0,36023.75,False
+Case 046,household population 3,best tested pressure-based rule with 3 monitors per zone,False,-0.7143344115421867,0,99587.5,False
+Case 046,household population 3,best tested pressure-based rule with all load nodes monitored,False,-0.7143344115421867,0,99587.5,False
+Case 046,household population 3,upper envelope of four kernels,,,,,
+Case 046,household population 4,P,True,0.5698313472421174,0,36372.5,False
+Case 046,household population 4,best tested time-based rule,False,1.011839841615536,0,62080.0,False
+Case 046,household population 4,default time-based rule,True,-1.834986120846838,0,23048.75,False
+Case 046,household population 4,rectangular-pulse kernel,True,-0.7978197710105164,0,28827.5,False
+Case 046,household population 4,fixed 2-h outage kernel,True,-1.3562076494736754,0,23810.0,False
+Case 046,household population 4,hourly rescheduling,False,6.978297354819962,0,178320.0,False
+Case 046,household population 4,hourly rescheduling with pressure feedback,False,6.978297354819962,0,178320.0,False
+Case 046,household population 4,default pressure-based rule,True,-1.834986120846838,0,34870.0,False
+Case 046,household population 4,best tested pressure-based rule with 3 monitors per zone,False,0.9665394604085452,0,78851.25,False
+Case 046,household population 4,best tested pressure-based rule with all load nodes monitored,False,0.9665394604085452,0,92407.5,False
+Case 046,household population 4,upper envelope of four kernels,,,,,
+Case 046,household population 5,P,True,1.2272015098588929,0,36372.5,False
+Case 046,household population 5,best tested time-based rule,False,1.5508474263461427,0,62080.0,False
+Case 046,household population 5,default time-based rule,True,-1.1839077420614508,0,23048.75,False
+Case 046,household population 5,rectangular-pulse kernel,True,-0.45228909500358483,0,28827.5,False
+Case 046,household population 5,fixed 2-h outage kernel,True,-1.11223576285526,0,23810.0,False
+Case 046,household population 5,hourly rescheduling,False,6.978297354819962,0,178320.0,False
+Case 046,household population 5,hourly rescheduling with pressure feedback,False,6.978297354819962,0,178320.0,False
+Case 046,household population 5,default pressure-based rule,True,-1.1839077420614508,0,34426.25,False
+Case 046,household population 5,best tested pressure-based rule with 3 monitors per zone,False,1.6379750660732404,0,78302.5,False
+Case 046,household population 5,best tested pressure-based rule with all load nodes monitored,False,1.6379750660732404,0,92072.5,False
+Case 046,household population 5,upper envelope of four kernels,,,,,
+Case 046,nominal,P,True,1.40977981030391,0,36372.5,True
+Case 046,nominal,best tested time-based rule,False,1.8651106864650995,0,62080.0,False
+Case 046,nominal,default time-based rule,True,-0.8489805128950781,0,23048.75,False
+Case 046,nominal,rectangular-pulse kernel,True,0.1468243735168245,0,28827.5,False
+Case 046,nominal,fixed 2-h outage kernel,True,-0.639562338755501,0,23810.0,False
+Case 046,nominal,hourly rescheduling,False,6.978297354819962,0,178320.0,False
+Case 046,nominal,hourly rescheduling with pressure feedback,False,6.978297354819962,0,178320.0,False
+Case 046,nominal,default pressure-based rule,True,-0.8489805128950781,0,33905.0,False
+Case 046,nominal,best tested pressure-based rule with 3 monitors per zone,False,1.9341084765886336,0,77820.0,False
+Case 046,nominal,best tested pressure-based rule with all load nodes monitored,False,1.9341084765886336,0,77910.0,False
+Case 046,nominal,upper envelope of four kernels,,,,,

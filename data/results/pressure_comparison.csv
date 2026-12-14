@@ -1,0 +1,13 @@
+case_id,network,max_model_minus_simulated_kpa
+Case 055,uniform-diameter tree,-1.4423270272567734e-06
+Case 056,uniform-diameter tree,-1.4772447889943585e-06
+Case 057,uniform-diameter tree,-1.9933610123645806e-06
+Case 058,uniform-diameter tree,-2.04401726378034e-06
+Case 059,uniform-diameter tree,-2.8054381678854767e-06
+Case 060,uniform-diameter tree,-2.8804653884328957e-06
+Case 061,looped,0.863456590081766
+Case 062,looped,0.4611831367550612
+Case 063,looped,1.2172540556725528
+Case 064,looped,0.6447850699045201
+Case 065,looped,1.7497368685790757
+Case 066,looped,0.9171636122590532
